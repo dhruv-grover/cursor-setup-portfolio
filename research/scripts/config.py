@@ -32,6 +32,12 @@ PROMPTS_DIR = RESEARCH_DIR / "prompts"
 EXTRACT_PROMPT = PROMPTS_DIR / "extract_prompt.txt"
 SYNTHESIZE_PROMPT = PROMPTS_DIR / "synthesize_prompt.txt"
 
+# Master synthesis prompt
+MASTER_PLAYBOOK_PROMPT = PROMPTS_DIR / "master_playbook_prompt.txt"
+
+# Final output
+MASTER_PLAYBOOK = ROOT_DIR / "B2B_SaaS_Cold_Outreach_Playbook.md"
+
 # ==========================================================
 # GEMINI SETTINGS
 # ==========================================================
