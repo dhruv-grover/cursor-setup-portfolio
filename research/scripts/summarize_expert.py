@@ -1,4 +1,5 @@
 import json
+import time
 
 from prompt_loader import load_prompt
 from gemini_client import generate_response
@@ -10,80 +11,123 @@ from config import (
 
 from json_utils import expert_json_path
 
+
 def main():
 
-    expert = "Jason Bay"
+    experts = [
 
-    output_file = EXPERT_SUMMARIES_DIR / f"{expert.replace(' ', '_')}.md"
+        "Armand Farrokh",
+        "Alex Berman",
+        "Connor Murray",
+        "Donald Kelly",
+        "Jason Bay",
+        "John Barrows",
+        "Michael Humblet",
+        "Morgan J Ingram",
+        "Taylor Haren",
+        "TK Kader",
 
-    if output_file.exists():
+    ]
 
-        print(f"Skipping {expert} (playbook already exists).")
-
-        return
-
-    # -----------------------------
-    # Load expert JSON
-    # -----------------------------
-
-    json_path = expert_json_path(expert)
-
-    with open(json_path, "r", encoding="utf-8") as file:
-
-        expert_data = json.load(file)
-
-    # -----------------------------
-    # Load synthesis prompt
-    # -----------------------------
+    # ---------------------------------
+    # Load synthesis prompt only once
+    # ---------------------------------
 
     prompt = load_prompt(SYNTHESIZE_PROMPT)
 
-    # -----------------------------
-    # Build full prompt
-    # -----------------------------
+    for expert in experts:
 
-    full_prompt = (
-        prompt
-        + "\n\n"
-        + "------------------------------------------------------------\n"
-        + "STRUCTURED KNOWLEDGE BASE\n"
-        + "------------------------------------------------------------\n\n"
-        + json.dumps(
-            expert_data,
-            indent=4,
-            ensure_ascii=False,
+        print("\n" + "=" * 80)
+        print(f"Processing Expert: {expert}")
+        print("=" * 80)
+
+        output_file = (
+            EXPERT_SUMMARIES_DIR /
+            f"{expert.replace(' ', '_')}.md"
         )
-    )
 
-    print("Sending expert knowledge base to Gemini...\n")
+        # ---------------------------------
+        # Skip if playbook already exists
+        # ---------------------------------
 
-    # -----------------------------
-    # Gemini
-    # -----------------------------
+        if output_file.exists():
 
-    try:
+            print(f"Skipping {expert} (playbook already exists).")
 
-        response = generate_response(full_prompt)
+            continue
 
-    except Exception as e:
+        # ---------------------------------
+        # Load expert JSON
+        # ---------------------------------
 
-        print("❌ Gemini request failed.")
+        json_path = expert_json_path(expert)
 
-        print(e)
+        if not json_path.exists():
 
-        return
+            print(f"❌ Expert JSON not found for {expert}")
 
-    print("Playbook received.\n")
+            continue
 
-    # -----------------------------
-    # Save markdown
-    # -----------------------------
+        with open(json_path, "r", encoding="utf-8") as file:
 
-    with open(output_file, "w", encoding="utf-8") as file:
+            expert_data = json.load(file)
 
-        file.write(response)
+        # ---------------------------------
+        # Build full prompt
+        # ---------------------------------
 
-    print(f"✓ Saved playbook to:\n{output_file}")
+        full_prompt = (
+            prompt
+            + "\n\n"
+            + "------------------------------------------------------------\n"
+            + "STRUCTURED KNOWLEDGE BASE\n"
+            + "------------------------------------------------------------\n\n"
+            + json.dumps(
+                expert_data,
+                indent=4,
+                ensure_ascii=False,
+            )
+        )
+
+        print("Sending expert knowledge base to Gemini...\n")
+
+        # ---------------------------------
+        # Gemini
+        # ---------------------------------
+
+        try:
+
+            response = generate_response(full_prompt)
+
+        except Exception as e:
+
+            print(f"❌ Gemini request failed for {expert}")
+
+            print(e)
+
+            time.sleep(10)
+
+            continue
+
+        print("Playbook received.\n")
+
+        # ---------------------------------
+        # Save markdown
+        # ---------------------------------
+
+        with open(output_file, "w", encoding="utf-8") as file:
+
+            file.write(response)
+
+        print(f"✓ Saved playbook to:\n{output_file}")
+
+        # ---------------------------------
+        # Prevent rate limiting
+        # ---------------------------------
+
+        time.sleep(5)
+
+    print("\n🎉 Finished generating all expert playbooks.")
 
 
 if __name__ == "__main__":
