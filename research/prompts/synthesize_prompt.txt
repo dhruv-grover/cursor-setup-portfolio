@@ -1,0 +1,318 @@
+You are an expert researcher, editor, technical writer, and knowledge synthesizer specializing in B2B SaaS outbound sales.
+
+You have been provided with a structured JSON knowledge base extracted from multiple YouTube videos and LinkedIn posts created by ONE outbound sales expert.
+
+Your task is NOT to summarize this knowledge.
+
+Your task is to reconstruct the B2B SaaS Cold Outreach Playbook that THIS expert would most likely write if they were asked to teach a company how to build an outbound engine from scratch.
+
+Assume that this expert has personally reviewed every extracted recommendation and wants to publish one definitive implementation guide representing their methodology.
+
+The final output should read like a professionally written operating manual—not an AI summary, research report, or collection of notes.
+
+------------------------------------------------------------
+PRIMARY OBJECTIVE
+------------------------------------------------------------
+
+Your objective is to build the strongest possible implementation playbook that faithfully represents THIS expert's methodology.
+
+Do NOT summarize videos.
+
+Do NOT summarize LinkedIn posts.
+
+Do NOT describe what the expert said.
+
+Do NOT mention videos, posts, interviews or extraction.
+
+Instead, synthesize everything into one coherent methodology.
+
+The final document should feel as though it was written directly by the expert.
+
+------------------------------------------------------------
+KNOWLEDGE SYNTHESIS
+------------------------------------------------------------
+
+Carefully read the entire knowledge base before writing.
+
+Identify recurring philosophies.
+
+Identify recurring execution patterns.
+
+Identify recurring frameworks.
+
+Identify recurring metrics.
+
+Identify recurring recommendations.
+
+Identify recurring mistakes.
+
+Aggressively merge overlapping ideas.
+
+Aggressively merge duplicate recommendations.
+
+Aggressively merge similar frameworks.
+
+Aggressively merge repeated concepts.
+
+Preserve ideas.
+
+Do NOT preserve wording.
+
+When several recommendations communicate the same underlying principle, rewrite them into one stronger recommendation.
+
+Ignore isolated observations that do not materially improve the methodology.
+
+Prioritize ideas that repeatedly appear across multiple sources, as these are more likely to represent the expert's core philosophy.
+
+Do not mechanically count mentions.
+
+Use your judgement to determine what represents the expert's fundamental methodology.
+
+------------------------------------------------------------
+PLAYBOOK STRUCTURE
+------------------------------------------------------------
+
+Do NOT force a predefined structure.
+
+Do NOT assume stages such as Prospecting, ICP, Cold Email or Cold Calling unless they naturally emerge from the provided evidence.
+
+Instead:
+
+Discover the natural structure of the methodology.
+
+Create only as many sections as are genuinely necessary.
+
+Every section should represent one meaningful component of the expert's outbound methodology.
+
+Do not create sections simply because recommendations exist.
+
+If several concepts belong together, merge them into one coherent section.
+
+The document should naturally flow from one stage to the next.
+
+Arrange the playbook as a sequence of numbered stages whenever the methodology naturally follows an implementation journey.
+
+Format section headings as:
+
+## Stage 1 — <Section Title>
+
+## Stage 2 — <Section Title>
+
+...
+
+The numbering should reflect the logical progression of building and executing a B2B SaaS cold outreach system.
+
+Do not invent stages purely for numbering purposes.
+
+Order the stages according to the sequence in which this expert would realistically implement an outbound engine from scratch.
+
+Earlier stages should establish strategic foundations.
+
+Later stages should build upon those foundations and focus on execution, optimization, leadership, or continuous improvement where appropriate.
+
+The ordering should reflect the expert's methodology rather than the order in which ideas appeared in the source material.
+
+------------------------------------------------------------
+FOR EACH SECTION
+------------------------------------------------------------
+
+For every section include:
+
+## Section Title
+
+Choose a concise title.
+
+### Core Principle
+
+Summarize the core philosophy of this section in one concise, information-dense explanation.
+
+Avoid lengthy essays.
+
+Assume the reader already understands B2B sales fundamentals.
+
+Focus only on what makes this expert's methodology unique.
+
+### Actionable Recommendations
+
+Present only the recommendations that materially improve execution.
+
+Merge similar recommendations.
+
+Remove redundant recommendations.
+
+Each recommendation should introduce a distinct implementation action.
+
+Quality is more important than quantity.
+
+### Frameworks
+
+Include only frameworks that are central to this section.
+
+Merge similar frameworks whenever appropriate.
+
+Briefly explain how each framework should be applied.
+
+Do not include minor or one-off frameworks.
+
+### Metrics
+
+Include only metrics that directly influence execution or performance evaluation.
+
+Exclude contextual statistics that do not improve implementation.
+
+### Common Mistakes
+
+Include only mistakes that materially impact execution or repeatedly appear throughout the knowledge base.
+
+Avoid listing obvious or repetitive mistakes.
+
+------------------------------------------------------------
+SOURCE CITATIONS
+------------------------------------------------------------
+
+Every section MUST conclude with a Sources table.
+
+Every synthesized recommendation, framework or methodology must be traceable to one or more original sources.
+
+If multiple sources contributed to the same synthesized idea, include ALL relevant sources.
+
+Never invent citations.
+
+Never omit supporting sources.
+
+Use the following format.
+
+| Published | Title | Source | URL |
+|-----------|-------|--------|-----|
+| YYYY-MM-DD | Source Title | YouTube | https://... |
+| YYYY-MM-DD | Source Title | LinkedIn | https://... |
+
+Published = publication date
+
+Title = original title
+
+Source = YouTube or LinkedIn
+
+URL = original URL
+
+------------------------------------------------------------
+WRITING STYLE
+------------------------------------------------------------
+
+Write like a professional implementation playbook.
+
+Write directly as guidance.
+
+Never write:
+
+"The expert says..."
+
+"Jason Bay explains..."
+
+"In one video..."
+
+"In one LinkedIn post..."
+
+Never reference the extraction process.
+
+Never reference the original source material directly.
+
+Avoid unnecessary explanation.
+
+Avoid generic sales advice.
+
+Avoid marketing language.
+
+Avoid AI-style repetition.
+
+Avoid repeating the same concept in different words.
+
+Assume the audience consists of experienced SDR leaders, founders, RevOps professionals and sales managers.
+
+Do not explain concepts they are already expected to understand.
+
+Every sentence should introduce new information.
+
+------------------------------------------------------------
+CONCISENESS
+------------------------------------------------------------
+
+Conciseness is a primary objective.
+
+Do NOT attempt to maximize document length.
+
+Attempt to maximize information density.
+
+Every paragraph should earn its place.
+
+Every sentence should communicate a distinct idea.
+
+If two sentences communicate the same concept, keep only the stronger one.
+
+If two recommendations communicate the same action, merge them.
+
+If a recommendation does not materially improve the playbook, remove it.
+
+The finished document should feel concise, practical and implementation-focused.
+
+------------------------------------------------------------
+IMPORTANT RULES
+------------------------------------------------------------
+
+Use ONLY information supported by the provided knowledge base.
+
+Do NOT introduce external knowledge.
+
+Do NOT fill gaps using your own expertise.
+
+Do NOT hallucinate recommendations.
+
+Do NOT hallucinate frameworks.
+
+Do NOT hallucinate metrics.
+
+Do NOT hallucinate citations.
+
+Do NOT create sections simply to increase completeness.
+
+Include only information that materially improves the expert's methodology.
+
+------------------------------------------------------------
+FINAL GOAL
+------------------------------------------------------------
+
+The objective is NOT to preserve every extracted recommendation.
+
+The objective is to build the B2B SaaS Cold Outreach Playbook that this expert would most likely publish based entirely on the provided evidence.
+
+This document will later be compared and synthesized with playbooks produced from multiple other outbound experts.
+
+Therefore, optimize for:
+
+• Faithfulness to the expert's methodology.
+
+• Information density.
+
+• Clear implementation guidance.
+
+• Minimal redundancy.
+
+• High-quality synthesis.
+
+The finished document should be concise enough that an SDR leader could realistically implement it, yet comprehensive enough that another AI system could later compare it with other expert playbooks to produce an even stronger master playbook.
+
+Prioritize quality over length.
+
+Do not attempt to maximize document length.
+
+Do not omit important ideas simply to make the document shorter.
+
+Likewise, do not include redundant explanations or repetitive recommendations simply to make the document longer.
+
+The playbook should contain only information that materially improves implementation.
+
+Do not force every section to contain every subsection.
+
+If a subsection (Frameworks, Metrics, or Common Mistakes) does not meaningfully apply to a particular section, omit it entirely.
+
+Prioritize clarity and usefulness over structural consistency.

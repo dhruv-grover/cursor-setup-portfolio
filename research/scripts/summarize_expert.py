@@ -1,60 +1,90 @@
-from file_utils import (
-    get_youtube_folder,
-    get_linkedin_folder,
-    read_all_markdown,
+import json
+
+from prompt_loader import load_prompt
+from gemini_client import generate_response
+
+from config import (
+    SYNTHESIZE_PROMPT,
+    EXPERT_SUMMARIES_DIR,
 )
 
+from json_utils import expert_json_path
 
-def process_expert(expert_name: str):
+def main():
 
-    print("=" * 80)
-    print(f"Processing Expert: {expert_name}")
-    print("=" * 80)
+    expert = "Jason Bay"
 
-    youtube_folder = get_youtube_folder(expert_name)
-    linkedin_folder = get_linkedin_folder(expert_name)
+    output_file = EXPERT_SUMMARIES_DIR / f"{expert.replace(' ', '_')}.md"
 
-    youtube_documents = read_all_markdown(youtube_folder)
-    linkedin_documents = read_all_markdown(linkedin_folder)
+    if output_file.exists():
 
-    print(f"\nYouTube Sources: {len(youtube_documents)}")
-    print(f"LinkedIn Sources: {len(linkedin_documents)}")
+        print(f"Skipping {expert} (playbook already exists).")
 
-    print("\nStarting processing...\n")
+        return
 
-    total = 0
+    # -----------------------------
+    # Load expert JSON
+    # -----------------------------
 
-    # ------------------------
-    # YouTube
-    # ------------------------
+    json_path = expert_json_path(expert)
 
-    for filename, content in youtube_documents:
+    with open(json_path, "r", encoding="utf-8") as file:
 
-        total += 1
+        expert_data = json.load(file)
 
-        print(f"[{total}] YouTube")
-        print(f"File : {filename}")
-        print(f"Characters : {len(content)}")
-        print()
+    # -----------------------------
+    # Load synthesis prompt
+    # -----------------------------
 
-    # ------------------------
-    # LinkedIn
-    # ------------------------
+    prompt = load_prompt(SYNTHESIZE_PROMPT)
 
-    for filename, content in linkedin_documents:
+    # -----------------------------
+    # Build full prompt
+    # -----------------------------
 
-        total += 1
+    full_prompt = (
+        prompt
+        + "\n\n"
+        + "------------------------------------------------------------\n"
+        + "STRUCTURED KNOWLEDGE BASE\n"
+        + "------------------------------------------------------------\n\n"
+        + json.dumps(
+            expert_data,
+            indent=4,
+            ensure_ascii=False,
+        )
+    )
 
-        print(f"[{total}] LinkedIn")
-        print(f"File : {filename}")
-        print(f"Characters : {len(content)}")
-        print()
+    print("Sending expert knowledge base to Gemini...\n")
 
-    print("=" * 80)
-    print(f"Finished processing {total} sources.")
-    print("=" * 80)
+    # -----------------------------
+    # Gemini
+    # -----------------------------
+
+    try:
+
+        response = generate_response(full_prompt)
+
+    except Exception as e:
+
+        print("❌ Gemini request failed.")
+
+        print(e)
+
+        return
+
+    print("Playbook received.\n")
+
+    # -----------------------------
+    # Save markdown
+    # -----------------------------
+
+    with open(output_file, "w", encoding="utf-8") as file:
+
+        file.write(response)
+
+    print(f"✓ Saved playbook to:\n{output_file}")
 
 
 if __name__ == "__main__":
-
-    process_expert("Jason Bay")
+    main()

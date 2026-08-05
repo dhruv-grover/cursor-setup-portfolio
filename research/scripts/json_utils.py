@@ -131,14 +131,14 @@ def build_source_object(
 # ----------------------------
 
     match = re.search(
-        r"\*?\*?(?:Video URL|Post URL):\*?\*?\s*(https?://\S+)",
+        r"\*?\*?(?:Video URL|Post URL|URL):\*?\*?\s*(https?://\S+)",
         markdown_content,
         re.IGNORECASE,
     )
 
     if match:
         url = match.group(1).strip()
-
+        
     return {
 
         "filename": filename,
