@@ -1,0 +1,2352 @@
+{
+    "expert": "Jason Bay",
+    "generated_at": "2026-08-05T13:36:30.776927",
+    "sources": [
+        {
+            "filename": "01 - Outbound Masterclass The ultimate guide to building qualified pipeline in 2026.md",
+            "source_type": "YouTube",
+            "title": "Outbound Masterclass: The ultimate guide to building qualified pipeline in 2026 (Full Course)",
+            "published": "2026-04-30",
+            "url": "https://www.youtube.com/watch?v=jx9wDRmzcHs",
+            "processed": true,
+            "processed_at": "2026-08-05T18:01:59.153802",
+            "extracted": {
+                "summary": "This outbound sales masterclass teaches B2B sales professionals, SDRs, AEs, and leaders how to build qualified pipeline in 2026. It covers upgrading fundamentals, narrowing ICPs using a martini-glass pipeline model, shifting from product-centric to customer-centric messaging, crafting strong offers and triggers, leveraging AI for account research, building omni-channel sequences, mastering cold calls, handling objections, navigating assistants/gatekeepers, writing high-converting emails, and organizing weekly time management via task batching.",
+                "key_topics": [
+                    "ICP",
+                    "Messaging",
+                    "Personalization",
+                    "Cold Email",
+                    "Cold Calling",
+                    "Objection Handling",
+                    "Follow-up",
+                    "AI",
+                    "Time Management",
+                    "Prospecting",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Use the martini-glass pipeline model to shrink the top of the funnel by saying no to low-fit accounts so you can go narrow and deep on high-potential opportunities.",
+                        "category": "ICP",
+                        "why_it_works": "Treating accounts like an assembly line wastes weeks or months on opportunities that will never take a meeting, whereas fixating on low-hanging fruit increases pipeline generation.",
+                        "supporting_evidence": "Focusing SDRs on top industry verticals increased pipeline by 22% over 90 days for Armis."
+                    },
+                    {
+                        "recommendation": "Narrow down to a maximum of two buyer personas to target per ICP.",
+                        "category": "ICP",
+                        "why_it_works": "Reduces cognitive load and allows reps to hyper-focus messaging on the specific roles that experience the most day-to-day pain.",
+                        "supporting_evidence": "Helps sales reps wrap their head around multiple industry verticals and personas without feeling overwhelmed."
+                    },
+                    {
+                        "recommendation": "Build a one-page messaging matrix using customer voice by mapping out four key components: priorities, current solutions, problems, and aspirations.",
+                        "category": "Messaging",
+                        "why_it_works": "Problem-based language and priority-based messaging align with the buyer's world rather than centering the conversation on product features (conversational narcissism).",
+                        "supporting_evidence": "Gong analysis of 300 million cold calls showed problem-based language is nearly three times more effective than using buzzwords."
+                    },
+                    {
+                        "recommendation": "Avoid using buzzwords like AI, platform, and ROI in cold emails.",
+                        "category": "Cold Email",
+                        "why_it_works": "Buzzwords signal a generic pitch and trigger skepticism in modern buyers who are inundated with software options.",
+                        "supporting_evidence": "Recent Gong study on cold emails found buzzwords can decrease reply rates by up to 57%."
+                    },
+                    {
+                        "recommendation": "Feed AI tools sales call transcripts, top-performing emails, and product information to generate account research and messaging matrix drafts, then use a red pen to edit them.",
+                        "category": "AI",
+                        "why_it_works": "Spoon-feeding high-context intel enables AI to do 80-90% of the heavy lifting, saving hours of manual document review.",
+                        "supporting_evidence": "Reps at an AI fire-detection camera company cut report analysis time from 10-15 hours down to 5-10 minutes per account."
+                    },
+                    {
+                        "recommendation": "Use the 'blind date' offer in outbound outreach by hyping up the specific expertise, background, or logos closed by the person the buyer will be meeting with.",
+                        "category": "Messaging",
+                        "why_it_works": "Buyers are reluctant to take a demo or talk about products, but they will agree to a meeting if they know they will gain valuable insights from an expert.",
+                        "supporting_evidence": "Path Robotics successfully utilized the blind date offer to engage senior manufacturing and operations professionals."
+                    },
+                    {
+                        "recommendation": "Combine company-level personalization with hard triggers like hiring job descriptions or new product launches in your outreach.",
+                        "category": "Personalization",
+                        "why_it_works": "Answering 'why me' with specific company context proves relevance and timeliness rather than sending generic industry blasts.",
+                        "supporting_evidence": "Gong study shows personalization / adding relevance can increase reply rates by 5x (from 2% to 10%), with company-level personalization hitting a 9% reply rate for director-plus personas."
+                    },
+                    {
+                        "recommendation": "Deploy multi-day (3-4 weeks), multi-touch (12-15 touches), multi-channel (phone, email, social) sequences.",
+                        "category": "Follow-up",
+                        "why_it_works": "Average reps stop after 3-5 touches, whereas multi-channel combinations establish a familiar presence across the buyer's smartphone.",
+                        "supporting_evidence": "Salesloft data shows combo prospecting (phone + email + social executed simultaneously) increases contact rates by 3.1x."
+                    },
+                    {
+                        "recommendation": "Execute double and simultaneous triple taps (calling, emailing, and messaging on LinkedIn on the same day).",
+                        "category": "Prospecting",
+                        "why_it_works": "Creates an omni-channel experience that reinforces your message across the communication channels a buyer checks on their mobile device.",
+                        "supporting_evidence": "Salesloft data demonstrates a 3.1x increase in contact rates."
+                    },
+                    {
+                        "recommendation": "Leave voicemails that point directly to your email without asking for a callback.",
+                        "category": "Cold Calling",
+                        "why_it_works": "Checking an email requires lower effort from the buyer than returning a phone call, while still generating brand recognition through transcripts.",
+                        "supporting_evidence": "Gong data shows email reply rates increase by 2.1x when leaving voicemails; ORM data shows future pickup rates are 25.8% higher."
+                    },
+                    {
+                        "recommendation": "Follow prospect engagement signals (email opens, link clicks, LinkedIn profile views) by disproportionately increasing outreach effort on those active accounts.",
+                        "category": "Follow-up",
+                        "why_it_works": "Capitalizes on active interest and moves warm accounts down the pipeline faster.",
+                        "supporting_evidence": "Signals of life indicate the buyer is prioritizing the topic addressed in recent touches."
+                    },
+                    {
+                        "recommendation": "Use bump emails within the same email thread rather than drafting brand-new long messages.",
+                        "category": "Cold Email",
+                        "why_it_works": "Reduces cognitive load for the buyer and maintains the conversation history in one thread.",
+                        "supporting_evidence": "Bump emails can increase reply rates by up to 89% when used effectively."
+                    },
+                    {
+                        "recommendation": "Practice box breathing, standing up, or pacing during cold calling sessions to manage physical anxiety and call reluctance.",
+                        "category": "Cold Calling",
+                        "why_it_works": "Oxygenates the brain, regulates cortisol and the nervous system, and improves vocal energy and confidence.",
+                        "supporting_evidence": "Navy SEAL breathing protocols and practical sales coaching insights."
+                    },
+                    {
+                        "recommendation": "Lower your speaking pace by 25% (talk at 0.75x speed) and smile when making cold calls.",
+                        "category": "Cold Calling",
+                        "why_it_works": "Prospects are usually interrupted mid-task; speaking too fast forces repetition and causes immediate objections.",
+                        "supporting_evidence": "Tone and pacing directly correlate with keeping a cold call alive past the initial 80-second threshold."
+                    },
+                    {
+                        "recommendation": "Open cold calls with a Permission-Based Opener (PBO) or Front-Loaded Relevance, followed immediately by a reverse pitch stating peer problem hypotheses instead of a product pitch.",
+                        "category": "Cold Calling",
+                        "why_it_works": "Acknowledges that the prospect did not expect the call while immediately engaging them with relevant peer problems.",
+                        "supporting_evidence": "Gong data shows problem-based language converts 3x more meetings than buzzwords."
+                    },
+                    {
+                        "recommendation": "Secure calendar invites live on the phone and execute a triple confirmation (send invite while on the phone, restate the agenda, and schedule a follow-up/reminder).",
+                        "category": "Cold Calling",
+                        "why_it_works": "Eliminates friction, ensures correct email addresses are used, and prevents meeting no-shows.",
+                        "supporting_evidence": "Ensures show rates remain above 80%."
+                    },
+                    {
+                        "recommendation": "Handle instinctive objections ('not interested', 'I'm busy', 'send me an email') by providing empathy and validation before using an exit/offer pivot like 'before I let you go...'",
+                        "category": "Objection Handling",
+                        "why_it_works": "Instinctive objections are emotional reactions to being cold-called, not rejections of you or your product, and require acknowledgment rather than aggressive defense.",
+                        "supporting_evidence": "More than 75% of initial cold call objections are instinctive brush-offs."
+                    },
+                    {
+                        "recommendation": "Handle calculated objections ('we already have a solution', 'no budget', 'bad timing') by using the objection itself as the reason to meet.",
+                        "category": "Objection Handling",
+                        "why_it_works": "Validates the buyer's reality while positioning your solution as a way to solve that exact constraint (e.g., lack of time or budget).",
+                        "supporting_evidence": "Converts roadblocks into logical invitations to compare alternatives or review custom pricing."
+                    },
+                    {
+                        "recommendation": "Treat assistants and gatekeepers like human peers by asking for their help politely and leveraging social proof rather than lying or pitching products.",
+                        "category": "Cold Calling",
+                        "why_it_works": "Assistants control access to decision makers and will shut down pushy or deceptive sales tactics instantly.",
+                        "supporting_evidence": "Honest requests using local or peer social proof increase transfer rates."
+                    },
+                    {
+                        "recommendation": "Keep cold emails between 50 and 100 words, structured in three to four single-sentence paragraphs for mobile optimization.",
+                        "category": "Cold Email",
+                        "why_it_works": "College-educated adults scan text quickly, and chunky multi-sentence paragraphs get deleted immediately on mobile devices.",
+                        "supporting_evidence": "Gong data shows reply rates are highest for emails under 100 words."
+                    },
+                    {
+                        "recommendation": "Use short, boring, all-lowercase subject lines (one to five words) that look like internal communications from a colleague.",
+                        "category": "Cold Email",
+                        "why_it_works": "Creative or long subject lines trigger spam filters and mental skepticism, whereas internal camouflage looks familiar and drives opens.",
+                        "supporting_evidence": "Data shows subject lines over 5 words or featuring punctuation/buzzwords drop open rates by up to 17%; one-word subject lines like 'welders' achieved 92% open rates."
+                    },
+                    {
+                        "recommendation": "Implement task batching by separating target selection, call blocks, sequence writing, and administrative tasks into distinct time-blocked periods.",
+                        "category": "Time Management",
+                        "why_it_works": "Multitasking lowers cognitive output and creates decision fatigue; batching similar mental tasks maximizes efficiency during peak buyer hours.",
+                        "supporting_evidence": "Structured weekly schedules separate non-revenue admin tasks from morning peak-hour calling blocks."
+                    },
+                    {
+                        "recommendation": "Time-block your calendar for 30 to 60 minutes of undistracted 'Get Done Mode' (GSD) by muting Slack/Teams notifications and putting your phone out of reach.",
+                        "category": "Productivity",
+                        "why_it_works": "Eliminates constant digital context-switching and preserves willpower for high-ROI revenue activities.",
+                        "supporting_evidence": "Studies show interrupted focus takes significant time to recover from."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "The Outbound Equation",
+                        "purpose": "To provide a structured methodology for pipeline generation across three organizational layers.",
+                        "steps": [
+                            "Foundation: Strategy (ICP, personas, sales math, messaging, compensation), Process (playbooks, documentation), and Tech (sales engagement platforms, LinkedIn Sales Navigator, AI).",
+                            "Org Execution: Frontline manager coaching, get-done sessions, measurement/dashboards, and executive participation in a culture of doing the work.",
+                            "Rep Execution: Productivity (weekly rhythm), Prioritization (targeting and discipline), and Soft Skills (AI usage, email, phone, social mastery)."
+                        ]
+                    },
+                    {
+                        "name": "Martini Glass-Shaped Pipeline",
+                        "purpose": "To prioritize outbound efforts by shrinking the top of the funnel and focusing deeply on fewer, high-fit accounts.",
+                        "steps": [
+                            "Analyze historical data on ease of sale (win rates, deal size, sales cycle speed).",
+                            "Define narrow demographics (sub-industries, revenue bands, tech stack, employee growth).",
+                            "Say no to broad, assembly-line account lists and commit fully to a short list of ideal accounts."
+                        ]
+                    },
+                    {
+                        "name": "Messaging Matrix (Customer Voice Framework)",
+                        "purpose": "To build messaging from the outside in based on buyer priorities rather than product features.",
+                        "steps": [
+                            "Priorities: Identify what the buyer is worried about or trying to achieve on a whiteboard.",
+                            "Current Solutions: Map out people, processes, or technology currently used to get the job done.",
+                            "Problems: Detail how current solutions fail and the negative impact they cause.",
+                            "Aspirations: Define the 6 to 12-month post-purchase outcome required to feel strong ROI."
+                        ]
+                    },
+                    {
+                        "name": "Hierarchy of Relevance",
+                        "purpose": "To structure targeting criteria for maximum personalization impact.",
+                        "steps": [
+                            "Industry level targeting",
+                            "Persona level targeting",
+                            "Company level targeting",
+                            "Individual level targeting"
+                        ]
+                    },
+                    {
+                        "name": "Cold Calling Framework",
+                        "purpose": "To navigate the first 60 seconds of a cold call, engage the buyer, and secure a meeting.",
+                        "steps": [
+                            "Intro: Deliver a Permission-Based Opener (PBO) or Front-Loaded Relevance, followed by an opt-in request and a problem-based reverse pitch.",
+                            "Hook: Ask 'money questions', 'spotlight questions', or pervasive problem questions to prompt the buyer to share stories.",
+                            "Close: Summarize the conversation, share a brief customer success story, use an assumptive close to request calendar availability, and execute a triple confirmation."
+                        ]
+                    },
+                    {
+                        "name": "EVO Objection Handling Framework",
+                        "purpose": "To respond effectively to cold call objections without arguing or over-defending.",
+                        "steps": [
+                            "Empathize: Acknowledge the buyer's perspective and emotional state (e.g., busy, caught off guard).",
+                            "Validate: Validate their current reality or objection with a short phrase like 'all good' or 'fair question'.",
+                            "Offer: Pivot immediately to a relevant reason to continue talking using 'before I let you go' or connecting the objection back to peer challenges."
+                        ]
+                    },
+                    {
+                        "name": "The Reply Method (Cold Email Framework)",
+                        "purpose": "To write short, skimmable, mobile-optimized emails that drive double-digit reply rates.",
+                        "steps": [
+                            "Subject Line: Use a short, boring, obvious subject line (or internal camouflage) in lowercase.",
+                            "Line 1 (Reason): Personalize with a company-level trigger or observation about their world without introducing yourself.",
+                            "Line 2 (Problem): State a specific peer problem and why change is required.",
+                            "Line 3 (Value & Social Proof): Share a specific outcome achieved by a recognizable peer without pitching your product.",
+                            "Line 4 (CTA): End with a low-friction offer or interest-based call to action."
+                        ]
+                    },
+                    {
+                        "name": "Task Batching & GSD Schedule",
+                        "purpose": "To optimize weekly time management and prevent multitasking fatigue by separating outbound tasks.",
+                        "steps": [
+                            "Target Selection: Spend 60 minutes on Mondays/Fridays selecting accounts and building contact lists.",
+                            "Call Blocks: Dedicate 60 to 90-minute blocks during peak morning hours (Tuesday-Thursday) strictly to cold calling.",
+                            "Sequence/Cadence Execution: Write and queue personalized emails outside of calling blocks.",
+                            "Whitespace Blitzes: Pre-prepare lists to quickly work through calendar openings, no-shows, and email opens.",
+                            "Daily Wrap-up: Save CRM hygiene and admin updates for the final 30 minutes of the day."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Pipeline increase",
+                        "value": "More than 20%",
+                        "context": "Average customer increase in qualified pipeline within a 90-day period of working with Outbound Squad."
+                    },
+                    {
+                        "metric": "Pipeline increase (Armis)",
+                        "value": "22%",
+                        "context": "Increase in pipeline during a 90-day period after narrowing outreach to top two industry verticals."
+                    },
+                    {
+                        "metric": "Buyer regret statistic",
+                        "value": "56%",
+                        "context": "Percentage of buyers according to Gartner who experience buyer regret months or a year after purchasing a solution."
+                    },
+                    {
+                        "metric": "Email reply rate decrease (Buzzwords)",
+                        "value": "Up to 57%",
+                        "context": "Reduction in cold email reply rates caused by using buzzwords like AI, platform, and ROI."
+                    },
+                    {
+                        "metric": "Email reply rate increase (Compelling Offer)",
+                        "value": "More than 28%",
+                        "context": "Increase in cold email reply rates when a compelling offer is present."
+                    },
+                    {
+                        "metric": "Email reply rate increase (Personalization)",
+                        "value": "5x",
+                        "context": "Increase in reply rates (from 2% baseline to 10%) achieved by adding company-level relevance and personalization."
+                    },
+                    {
+                        "metric": "Cold email reply rate by personalization type",
+                        "value": "9% company vs 6% individual vs 6% industry vs 2% baseline",
+                        "context": "Gong study results across 85 million cold emails for director-plus personas."
+                    },
+                    {
+                        "metric": "Contact rate multiplier (Combo Prospecting)",
+                        "value": "3.1x",
+                        "context": "Increase in contact rate when executing phone calls, emails, and social touches simultaneously (Salesloft data)."
+                    },
+                    {
+                        "metric": "Email reply rate multiplier (Voicemails)",
+                        "value": "2.1x",
+                        "context": "Increase in email reply rates when sequence steps include leaving voicemails (Gong data)."
+                    },
+                    {
+                        "metric": "Future phone pickup rate increase",
+                        "value": "25.8%",
+                        "context": "Higher pickup rates when voicemails are left during sequences (ORM data)."
+                    },
+                    {
+                        "metric": "Cold call connection rate (Average vs Top 25%)",
+                        "value": "5.4% vs 13.3%",
+                        "context": "Difference in prospect pickup rates between average reps and top performers across 300 million cold calls."
+                    },
+                    {
+                        "metric": "Cold call set rate (Average vs Top 25%)",
+                        "value": "4.6% vs 16.7%",
+                        "context": "Percentage of live cold call conversations converted into meetings by average reps versus top 25% performers."
+                    },
+                    {
+                        "metric": "Average cold call duration",
+                        "value": "Around 80 seconds",
+                        "context": "Average length of a cold call according to Chorus data."
+                    },
+                    {
+                        "metric": "Email reply rate increase (Social Proof)",
+                        "value": "41%",
+                        "context": "Increase in cold email reply rates when social proof is properly integrated."
+                    },
+                    {
+                        "metric": "Email reply rate decrease (Asking for time)",
+                        "value": "44%",
+                        "context": "Reduction in reply rates when reps repeatedly ask for '15 minutes of your time' across consecutive emails."
+                    },
+                    {
+                        "metric": "Subject line open rate (One-word subject line)",
+                        "value": "92%",
+                        "context": "Open rate achieved by a client using a single-word subject line ('welders')."
+                    },
+                    {
+                        "metric": "Email reply rate increase (Bump emails)",
+                        "value": "As much as 89%",
+                        "context": "Increase in reply rates when bump emails are utilized effectively within threads."
+                    },
+                    {
+                        "metric": "Optimal email length",
+                        "value": "50 to 100 words",
+                        "context": "Word count range where cold email reply rates are highest."
+                    }
+                ],
+                "common_mistakes": [
+                    "Treating accounts like an assembly line by working account lists in alphabetical order with identical effort.",
+                    "Building messaging from the inside out (product-centric/conversational narcissism) instead of outside in.",
+                    "Using buzzwords like AI, platform, and ROI in cold emails and call tracks.",
+                    "Asking 'Did I catch you at a bad time?' or wasting opening real estate asking how the prospect's day is going.",
+                    "Product pitching within the first 30 to 60 seconds of a cold call instead of using a problem hypothesis.",
+                    "Treating cold call brush-offs as personal rejections rather than recognizing them as instinctive reactions to being cold called.",
+                    "Lying to assistants or gatekeepers (e.g., claiming you have a scheduled meeting when you do not).",
+                    "Writing long-winded, chunky cold emails (over 150 words) that fail mobile optimization.",
+                    "Using creative, long, or capitalized subject lines containing question marks or buzzwords.",
+                    "Sending consecutive long emails instead of using short, single-sentence bump emails within the same thread.",
+                    "Multitasking and failing to protect undistracted time blocks for revenue-generating activities."
+                ]
+            }
+        },
+        {
+            "filename": "02 - Outbound Masterclass The ultimate guide to building qualified pipeline in 2026.md",
+            "source_type": "YouTube",
+            "title": "Outbound Masterclass: The ultimate guide to building qualified pipeline in 2026",
+            "published": "2026-05-04",
+            "url": "https://www.youtube.com/watch?v=jT123K0R6co",
+            "processed": true,
+            "processed_at": "2026-08-05T18:40:02.881236",
+            "extracted": {
+                "summary": "This source teaches a modern B2B outbound sales strategy designed to combat low reply and pickup rates in the AI era. Expert Jason Bay outlines the 'Too Good to Ignore' framework, which focuses on three core pillars: ruthlessly disqualifying bad-fit accounts, making compelling consultative offers, and using the 'Trigger, Tension, Trust' messaging framework to provoke action.",
+                "key_topics": [
+                    "ICP",
+                    "Cold Email",
+                    "Cold Calling",
+                    "Messaging",
+                    "Personalization",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Shrink account lists and focus on fewer opportunities by filtering based on account-level fit (highest win rates, largest deal sizes, shortest sales cycles) and contact-level fit.",
+                        "category": "ICP",
+                        "why_it_works": "When reps are given fewer accounts, they get better results because they work those accounts much deeper.",
+                        "supporting_evidence": "Interviewed Adam Block (CRO of Motive), who stated he has never not seen reps get better results when given fewer accounts."
+                    },
+                    {
+                        "recommendation": "Offer a 'blind date' by hyping up the expertise, experience, or solutions expert that the prospect will meet with on the sales call.",
+                        "category": "Messaging",
+                        "why_it_works": "It gives buyers a compelling reason to take the meeting by highlighting the specific value and insights they will gain.",
+                        "supporting_evidence": "Top performers make consultative and strategic gifts to buyers early to earn their time."
+                    },
+                    {
+                        "recommendation": "Use the 'Trigger, Tension, Trust' framework for every outbound message across cold calls, cold emails, and LinkedIn DMs.",
+                        "category": "Messaging",
+                        "why_it_works": "It combines a timely trigger, industry pressure/tension, and relevant social proof to compel the buyer to take action.",
+                        "supporting_evidence": "Studies with Gong show proper use of social proof increases reply rates by as much as 52%."
+                    },
+                    {
+                        "recommendation": "Avoid using rich media, images, logos, or multiple hyperlinks in the first cold email.",
+                        "category": "Cold Email",
+                        "why_it_works": "It prevents emails from being flagged by spam filters and going to spam or promotions folders.",
+                        "supporting_evidence": "Average cold email reply rates are less than 1% and messages are easily blocked by spam filters."
+                    },
+                    {
+                        "recommendation": "Tailor company-based personalization rather than individual-based personalization when targeting directors, VPs, or C-suite executives.",
+                        "category": "Personalization",
+                        "why_it_works": "Senior leaders are more connected to high-level business issues and get less value from superficial individual-level flattery.",
+                        "supporting_evidence": "Gong data shows you get three times the reply rate with a director, VP, or C-suite executive if you use company-level personalization."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Too Good to Ignore Framework",
+                        "purpose": "To stand out amongst AI-generated outbound spam and compel buyers to request meetings.",
+                        "steps": [
+                            "Disqualify ruthlessly by shrinking account lists and going deep on the right opportunities.",
+                            "Offer consultative and strategic value to buyers early to earn their time.",
+                            "Provoke buyers with a strong point of view using the Trigger, Tension, Trust framework."
+                        ]
+                    },
+                    {
+                        "name": "Trigger, Tension, Trust Framework",
+                        "purpose": "To structure outbound messaging consistently across cold calls, emails, and DMs.",
+                        "steps": [
+                            "Trigger: State a timely event happening inside the target company to answer 'why now'.",
+                            "Tension: Introduce a relevant problem or pressure to answer 'why change'.",
+                            "Trust: Provide specific social proof showing experience with similar companies in similar situations."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Average cold email reply rate",
+                        "value": "less than 1%",
+                        "context": "Gong benchmark stat showing the difficulty of modern outbound."
+                    },
+                    {
+                        "metric": "Average cold call pickup rate",
+                        "value": "5.4%",
+                        "context": "Gong benchmark stat, though observed as low as 1.3% with heavy dialers."
+                    },
+                    {
+                        "metric": "Top performer email/meeting metrics",
+                        "value": "Twice opens, 4x replies, 8x meetings",
+                        "context": "Based on a Gong study of 85 million cold emails comparing top performers to average reps."
+                    },
+                    {
+                        "metric": "Meeting ask impact on reply rates",
+                        "value": "Tanks reply rate by up to 44%",
+                        "context": "Gong study finding on cold emails that immediately ask for a meeting."
+                    },
+                    {
+                        "metric": "Social proof impact",
+                        "value": "Increases reply rates by up to 52%",
+                        "context": "Gong study finding on properly leveraging social proof in cold emails."
+                    },
+                    {
+                        "metric": "Company-based personalization impact",
+                        "value": "3x higher reply rate",
+                        "context": "Achieved with directors, VPs, and C-suites when using company-level personalization instead of individual-level personalization."
+                    }
+                ],
+                "common_mistakes": [
+                    "Pursuing bad fit accounts widely instead of shrinking down and working accounts deep.",
+                    "Relying on generic value props and corporate speak that make all vendors sound identical.",
+                    "Constantly asking for a meeting or pushing for a demo immediately at the end of a cold email.",
+                    "Using heavy individual-based flattery when targeting VPs and C-suite executives who care more about high-level business issues.",
+                    "Including images, logos, or multiple hyperlinks in the first outbound email, triggering spam blockers."
+                ]
+            }
+        },
+        {
+            "filename": "03 - Armand Farrokh on building an outbound machine + creative ways to build pipeline.md",
+            "source_type": "YouTube",
+            "title": "Armand Farrokh on building an outbound machine + creative ways to build pipeline",
+            "published": "2026-05-12",
+            "url": "https://www.youtube.com/watch?v=B6ttjBRnLqY",
+            "processed": true,
+            "processed_at": "2026-08-05T18:40:11.045209",
+            "extracted": {
+                "summary": "This source teaches how to build a high-performing outbound sales engine and manage sales teams effectively. It covers turning around underperforming SDR organizations, restructuring hiring processes for attitude and coachability, establishing minimum viable frameworks, and implementing creative pipeline generation plays such as marketing-aligned ABM campaigns, executive-driven referral programs, and pre-booked event strategies.",
+                "key_topics": [
+                    "Prospecting",
+                    "ICP",
+                    "Cold Email",
+                    "Cold Calling",
+                    "Messaging",
+                    "Personalization",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Use a flip two, fire two, hire two staffing approach to quickly turn around an underperforming SDR organization.",
+                        "category": "Other",
+                        "why_it_works": "It removes toxic, apathetic, or resistant employees who burn teams down from the inside while immediately installing champions of change and hungry new talent.",
+                        "supporting_evidence": "When taking over an inbound-focused team with low attainment, firing two underperformers, flipping two young guns into change agents, and hiring two hungry reps shifted momentum quickly."
+                    },
+                    {
+                        "recommendation": "Incorporate a mandatory mock cold call into the interview process for sales roles.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It allows hiring managers to directly test a candidate's real-world skill, ability to operate in ambiguity, and capacity for coaching.",
+                        "supporting_evidence": "Candidates who show a drastic change between call one and call two after receiving coaching go far, whereas those who do not change anything typically fail within 3 months."
+                    },
+                    {
+                        "recommendation": "Prioritize candidate proactivity and career background over prior SDR experience during hiring.",
+                        "category": "Other",
+                        "why_it_works": "Work experience is overrated; top performers often come from career changers or college grads who demonstrate strong writing, communication, learning propensity, or extracurricular proactivity.",
+                        "supporting_evidence": "Of the top 5 to 10 SDRs ever hired by the expert, not a single one had prior SDR experience."
+                    },
+                    {
+                        "recommendation": "Schedule daily team-wide dial blitzes at the exact same time and require reps to post their booked meetings in a public sales channel.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It hardwires daily habits, fosters hard-earned camaraderie, and gets Account Executives publicly cheering on the SDRs to bridge the gap between silos.",
+                        "supporting_evidence": "Publicly posting wins, company names, and tagging AES in a global channel caused activity and meeting book rates to skyrocket."
+                    },
+                    {
+                        "recommendation": "Use 'shuttle runs' to slow down account research and review accounts with reps in small batches before allowing them to sequence.",
+                        "category": "Research",
+                        "why_it_works": "It prevents reps from compounding 17 sequential mistakes across bad accounts, bad personas, and wrong triggers all the way down the line.",
+                        "supporting_evidence": "Reviewing accounts in small batches (e.g., finding five accounts based on exact criteria, checking them, and correcting mistakes) ensures reps learn how to find good accounts before moving forward."
+                    },
+                    {
+                        "recommendation": "Disqualify accounts based on specific business triggers and timing data rather than hammering the entire TAM.",
+                        "category": "ICP",
+                        "why_it_works": "A company may fit firmographic criteria like employee count and funding stage, but fail to buy due to lack of a buying window or stale business metrics.",
+                        "supporting_evidence": "At Carta, startups fitting the size and stage criteria still would not buy if they had a stale cap table with flatlining headcount growth or hadn't been funded in three years."
+                    },
+                    {
+                        "recommendation": "Coordinate targeted ABM campaigns with marketing where over-the-top ads, physical direct mail (like pies), and executive outreach match the SDR messaging.",
+                        "category": "Prospecting",
+                        "why_it_works": "Hitting high-value target accounts from every single channel simultaneously creates extreme breakthrough rates compared to standard cold email.",
+                        "supporting_evidence": "Running synchronized campaigns on a list of 20 to 25 target accounts yielded breakthrough rates of 10% on an okay campaign and up to 20% on a great campaign."
+                    },
+                    {
+                        "recommendation": "Run monthly executive introduction campaigns where company executives and department leaders act as SDRs to tap into their first-degree networks.",
+                        "category": "Prospecting",
+                        "why_it_works": "It leverages existing trusted networks of company leaders, providing warm introductions rather than starting completely cold.",
+                        "supporting_evidence": "Assigning SDRs to executives to pull clean spreadsheets of their connections resulted in generating 10 to 20 executive-sourced introductions every single month."
+                    },
+                    {
+                        "recommendation": "Pre-book meetings before attending industry conferences and ignore the physical booth.",
+                        "category": "Prospecting",
+                        "why_it_works": "The money at events is made entirely before arriving; stacking the calendar with 30 pre-arranged meetings ensures maximum ROI.",
+                        "supporting_evidence": "Requiring reps to secure 30 pre-booked meetings going into events like HR Transform or Dreamforce left them with fully stacked calendars and no downtime."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Flip Two, Fire Two, Hire Two",
+                        "purpose": "To quickly restructure and turn around an underperforming sales team.",
+                        "steps": [
+                            "Identify two young team members without bad habits to act as change agents and set cultural expectations.",
+                            "Immediately let go of two underperformers who resist the new culture or refuse to work hard.",
+                            "Hire two new hungry, proactive reps through a rigorous interview process."
+                        ]
+                    },
+                    {
+                        "name": "Shuttle Runs Account Research",
+                        "purpose": "To train reps on proper account selection and prevent compounding targeting mistakes.",
+                        "steps": [
+                            "Have reps find a small batch of accounts (e.g., five accounts) based on specific criteria.",
+                            "Review the accounts together to verify ICP fit and check the rep's reasoning.",
+                            "Repeat the process until the rep successfully identifies good accounts before moving on to personas or messaging."
+                        ]
+                    },
+                    {
+                        "name": "First is Best Trigger Framework",
+                        "purpose": "To categorize buyer situations and structure message personalization using conditional logic.",
+                        "steps": [
+                            "Identify a list of five to ten critical business triggers (e.g., recent funding, employee growth rate, upcoming audit cycles).",
+                            "Create dedicated trigger-based email templates mapped to each situation.",
+                            "Have reps identify the matching trigger on an account and apply the corresponding template as a quick pivot personalization."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Rep clawback",
+                        "value": "$20,000",
+                        "context": "Incurred as a college student selling insurance at Northwestern Mutual, which caused the expert to temporarily quit sales."
+                    },
+                    {
+                        "metric": "Part-time earnings",
+                        "value": "$200 a week",
+                        "context": "Earned like clockwork as a college intern selling insurance at Northwestern Mutual."
+                    },
+                    {
+                        "metric": "Average team attainment",
+                        "value": "40% to 50%",
+                        "context": "Average quota attainment on the mid-market AE team at Carta when transitioning from inbound to outbound, with only one person hitting quota."
+                    },
+                    {
+                        "metric": "Personal quota attainment",
+                        "value": "250%+",
+                        "context": "Achieved as a mid-market AE at Carta within 6 to 9 months of adopting an outbound cold call opener and problem pitch."
+                    },
+                    {
+                        "metric": "ARR growth",
+                        "value": "0 to $13 million",
+                        "context": "Grown in two years at PAVE where the expert served as head of sales and eventual VP of sales."
+                    },
+                    {
+                        "metric": "Target account breakthrough rate",
+                        "value": "10% to 20%",
+                        "context": "Achieved when running synchronized marketing, direct mail, and SDR outreach campaigns on target account lists of 20 to 25 accounts."
+                    }
+                ],
+                "common_mistakes": [
+                    "Feasting exclusively off inbound leads and refusing to pick up the phone when inbound flow flattens.",
+                    "Keeping underperforming or apathetic employees who drag their feet and burn team culture down from the inside.",
+                    "Running sales interview processes that fail to include hands-on practical demonstrations like mock cold calls or mock emails.",
+                    "Relying entirely on AI or chat-based tools without the ability to write or think independently.",
+                    "Treating outbound as a mandate to hammer the entire TAM instead of disqualifying 85-90% of accounts based on data, triggers, and timing.",
+                    "Relying on physical trade show booths without pre-booking meetings prior to the event.",
+                    "Holding onto unrealistic revenue targets and headcount during market downturns, forcing teams to operate in a losing locker room environment."
+                ]
+            }
+        },
+        {
+            "filename": "04 - Scaling unconventional outbound with Sr Dir of Sales Development at Rippling.md",
+            "source_type": "YouTube",
+            "title": "Scaling unconventional outbound with Sr Dir of Sales Development at Rippling",
+            "published": "2026-06-01",
+            "url": "https://www.youtube.com/watch?v=o7Tc5n8LrU8",
+            "processed": true,
+            "processed_at": "2026-08-05T18:40:16.505533",
+            "extracted": {
+                "summary": "This source features a discussion with Ken Amar, Sr Dir of Sales Development at Rippling, detailing his journey from starting as an SDR at Outreach to leadership. It covers practical cold calling strategies, managing rookie teams using situational leadership, scaling unconventional outbound tactics like groundswell and targeted gifting, and perspectives on the future of the SDR model and AI in sales.",
+                "key_topics": [
+                    "Cold Calling",
+                    "Prospecting",
+                    "Personalization",
+                    "AI",
+                    "Productivity",
+                    "Time Management"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Call prospects within 30 seconds of them opening your email notification.",
+                        "category": "Cold Email",
+                        "why_it_works": "They are actively engaged and looking at your message, making them more likely to pick up and book a meeting.",
+                        "supporting_evidence": "Sequencing and emailing notifications allow real-time tracking for timely phone follow-ups."
+                    },
+                    {
+                        "recommendation": "Offer a monetary gift card (like DoorDash or Uber Eats) to below-the-line prospects in exchange for a short discovery call.",
+                        "category": "Prospecting",
+                        "why_it_works": "Below-the-line staff are more willing to take a meeting for a small incentive and share frustrations about their tech stack, providing intel to multi-thread up to decision-makers.",
+                        "supporting_evidence": "This method yielded a connect-to-meeting book rate that is five times more effective than a traditional cold call."
+                    },
+                    {
+                        "recommendation": "Send high-value, highly researched gifts to executive prospects (such as a leather notebook with Broadway tickets based on personal interests).",
+                        "category": "Personalization",
+                        "why_it_works": "Leverages the psychological principle of reciprocity, making prospects more likely to respond when given something thoughtful.",
+                        "supporting_evidence": "Generated a multi-million dollar opportunity from a single CHRO who replied out of the blue."
+                    },
+                    {
+                        "recommendation": "Use event invites, such as suite rentals for popular sports teams, as an email outreach angle.",
+                        "category": "Messaging",
+                        "why_it_works": "Provides high-value tangible offerings instead of directly asking for a meeting, yielding strong open and positive reply rates.",
+                        "supporting_evidence": "Achieved a 70% open rate and a 40-41% reply rate."
+                    },
+                    {
+                        "recommendation": "Spin up email aliases for executives to execute one-to-one outreach on their behalf.",
+                        "category": "Personalization",
+                        "why_it_works": "Leverages the authority and recognition of well-known executives to break through with technical buyers who otherwise ignore standard SDR outreach.",
+                        "supporting_evidence": "Achieved an 80% hit rate on responses."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Situational Leadership",
+                        "purpose": "To develop and coach sales reps appropriately based on their experience level and autonomy.",
+                        "steps": [
+                            "Understand the rep's core motivations by asking layered questions.",
+                            "Adjust leadership style (ranging from directive to supportive) based on the individual's needs.",
+                            "Put problem-solving at the point of context by asking reps what they would do instead of giving direct answers."
+                        ]
+                    },
+                    {
+                        "name": "Project Alpha (Tiger Team)",
+                        "purpose": "To scale unconventional outbound tactics by testing non-standard methods.",
+                        "steps": [
+                            "Have a pilot team execute the bare minimum in standard KPIs.",
+                            "Dedicate extra time to running unconventional and non-scalable experiments.",
+                            "Meet on a regular cadence to analyze experiment results."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Connect rate",
+                        "value": "7%",
+                        "context": "Ken Amar's average connect rate back at Outreach."
+                    },
+                    {
+                        "metric": "Meeting book rate",
+                        "value": "41-42%",
+                        "context": "Ken Amar's meeting booking rate from connects due to heavy practice."
+                    },
+                    {
+                        "metric": "Dials per day",
+                        "value": "300 to 400",
+                        "context": "Averaged daily dials old-school style without an advanced dialer."
+                    },
+                    {
+                        "metric": "Email open rate for event invites",
+                        "value": "70%",
+                        "context": "Performance of the custom NBA suite invite email cadence."
+                    },
+                    {
+                        "metric": "Email reply rate for event invites",
+                        "value": "40-41%",
+                        "context": "Performance of the custom NBA suite invite email cadence."
+                    },
+                    {
+                        "metric": "Reply rate increase with offers",
+                        "value": "28%",
+                        "context": "Increase in reply rates based on a Gong study of 85 million cold emails when an offer is present."
+                    },
+                    {
+                        "metric": "Reply rate decrease with meeting asks",
+                        "value": "44%",
+                        "context": "Decrease in average reply rates based on a Gong study when directly asking for a meeting."
+                    }
+                ],
+                "common_mistakes": [
+                    "Getting into sales management for the wrong reasons, such as trying to escape the grind of being an SDR rather than coaching others.",
+                    "Rambling at reps and demanding they copy your exact style without accounting for individual differences or allowing them to find their own path.",
+                    "Inviting prospects to marketing events far in the future instead of focusing on booking a meeting if a connect happens.",
+                    "Treating AI tools as a magic bullet for pipeline generation when they often just create standardized noise."
+                ]
+            }
+        },
+        {
+            "filename": "05 - The Outbound Equation A proven methodology to secure high-quality meetings in.md",
+            "source_type": "YouTube",
+            "title": "The Outbound Equation: A proven methodology to secure high-quality meetings in 2026",
+            "published": "2026-01-28",
+            "url": "https://www.youtube.com/watch?v=v3DIZLYgGrE",
+            "processed": true,
+            "processed_at": "2026-08-05T18:40:22.999000",
+            "extracted": {
+                "summary": "Jason Bay from Outbound Squad introduces the Outbound Equation, a proven sales methodology for 2026. The source covers the current difficult state of outbound sales, invisible buyer scripts, organizational strategies, the importance of offers and messaging over product features, team reinforcement, and leveraging AI tools like Perplexity and custom GPTs to build targeted messaging matrices and improve pipeline generation.",
+                "key_topics": [
+                    "Prospecting",
+                    "ICP",
+                    "Messaging",
+                    "Personalization",
+                    "Cold Email",
+                    "Cold Calling",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Hype up the person the prospect is meeting with by selling the blind date, focusing on their experience and relevant past client work.",
+                        "category": "Messaging",
+                        "why_it_works": "It provides a compelling reason to take the meeting and builds trust by highlighting expertise rather than just pitching a product.",
+                        "supporting_evidence": "Path Robotics leveraged SDRs hyping up experienced account executives' backgrounds, resulting in increased meeting engagement."
+                    },
+                    {
+                        "recommendation": "Assemble a cross-functional messaging team of top SDRs, account executives, and leadership to dictate customer-centric outreach.",
+                        "category": "Messaging",
+                        "why_it_works": "It ensures the team speaks in customer language focusing on priorities and problems rather than product features.",
+                        "supporting_evidence": "GoGuardian's BDR and AE teams increased qualified meeting sets by 42% quarter-over-quarter using this approach."
+                    },
+                    {
+                        "recommendation": "Create a customer snippet bank organized by customer, industry, and a short summary of the problem and solution.",
+                        "category": "Research",
+                        "why_it_works": "It allows reps to easily reference relevant customer success stories during account research and email creation.",
+                        "supporting_evidence": "Gong utilized a structured customer snippet bank to improve rep efficiency."
+                    },
+                    {
+                        "recommendation": "Build custom GPT projects or Gemini gems to streamline account research and generate messaging matrices.",
+                        "category": "AI",
+                        "why_it_works": "It prevents repetitive copy-pasting and leverages AI efficiently using custom project files and tailored prompts.",
+                        "supporting_evidence": "AI prompts help generate a messaging matrix based on customer voice in 10 to 15 minutes per persona."
+                    },
+                    {
+                        "recommendation": "Call prospects immediately after they accept a LinkedIn connection request or engage with outreach.",
+                        "category": "Cold Calling",
+                        "why_it_works": "Timing is crucial and immediate follow-up capitalizes on active attention.",
+                        "supporting_evidence": "Jason Bay explicitly advises reaching out right away when engagement occurs."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "The Outbound Equation",
+                        "purpose": "A methodology divided into a foundational layer, organizational execution, and rep productivity to structure outbound sales.",
+                        "steps": [
+                            "Establish strategy (ICPs, personas, account scoring, sales math, offer, messaging, compensation)",
+                            "Define process and tech stack (playbooks, data, AI, sales engagement tools)",
+                            "Ensure org execution through reinforcement, measurement, and leadership participation",
+                            "Execute rep productivity and soft skills across phone, email, social, and AI channels"
+                        ]
+                    },
+                    {
+                        "name": "Messaging Matrix Creation Process",
+                        "purpose": "To structure outbound messaging around customer priorities and problems rather than product features.",
+                        "steps": [
+                            "Identify specific buyer personas and their core priorities",
+                            "Map out the challenges and pain points standing in the way of those priorities",
+                            "Feed customer transcripts and persona data into AI tools using structured prompts",
+                            "Generate a finalized messaging matrix using customer voice"
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "buyer preference for rep-free buying",
+                        "value": "75%",
+                        "context": "According to Gartner, three-quarters of buyers prefer a rep-free buying experience."
+                    },
+                    {
+                        "metric": "wasted meeting perception",
+                        "value": "58%",
+                        "context": "According to Rain Group, 58% of buyers feel that over half of the meetings they hop on are a complete waste of time."
+                    },
+                    {
+                        "metric": "lack of buyer role understanding",
+                        "value": "91%",
+                        "context": "According to Gong, 91% of buyers do not feel sales reps actually understand their role, what they do, or what their company does."
+                    },
+                    {
+                        "metric": "sales cycle length increase",
+                        "value": "40% longer",
+                        "context": "Sales cycles take 40% longer to close since 2022."
+                    },
+                    {
+                        "metric": "stakeholder increase in deals",
+                        "value": "25% more",
+                        "context": "There are 25% more stakeholders involved in deals since 2023."
+                    },
+                    {
+                        "metric": "deal size decrease",
+                        "value": "22%",
+                        "context": "Deal sizes have shrunk year-over-year by 22%."
+                    },
+                    {
+                        "metric": "cold call pickup rate for average reps",
+                        "value": "5.4%",
+                        "context": "Based on a study of 300 million cold calls with Gong."
+                    },
+                    {
+                        "metric": "cold call booking rate for average reps",
+                        "value": "4.6%",
+                        "context": "The booking rate of people who say hello versus people who book a meeting for average reps."
+                    },
+                    {
+                        "metric": "cold email meeting booking rate (average reps)",
+                        "value": "3 meetings per 1,000 sent",
+                        "context": "Based on a study of 85 million cold emails by Outbound Squad, Gong, and 30 Minutes to President's Club."
+                    },
+                    {
+                        "metric": "cold email meeting booking rate (top 10%)",
+                        "value": "23 meetings per 1,000 sent",
+                        "context": "Based on a study of 85 million cold emails by Outbound Squad, Gong, and 30 Minutes to President's Club."
+                    },
+                    {
+                        "metric": "asking for a meeting impact on reply rate",
+                        "value": "-44%",
+                        "context": "Asking if the buyer is free at a specific time decreased reply rates in cold emails."
+                    },
+                    {
+                        "metric": "asking if buyer has a problem impact on reply rate",
+                        "value": "-29%",
+                        "context": "Asking open-ended questions about challenges decreased reply rates in cold emails."
+                    },
+                    {
+                        "metric": "asking for interest impact on reply rate",
+                        "value": "7% boost",
+                        "context": "Asking if something is running across their radar increased reply rates."
+                    },
+                    {
+                        "metric": "offer presence impact on reply rate",
+                        "value": "28% increase",
+                        "context": "Having an offer present in cold emails increased reply rates."
+                    }
+                ],
+                "common_mistakes": [
+                    "Starting outbound enablement with reps and cold calling scripts instead of beginning with foundational strategy and processes.",
+                    "Speaking in product voice (focusing on shiny objects and solution features) instead of customer voice.",
+                    "Expecting account executives to do outbound without providing them licenses for sales engagement tools and data.",
+                    "Treating AI as a plug-and-play tool without properly onboarding, training, and feeding it good prompts.",
+                    "Leaders sitting out of outbound execution instead of leading from the front and participating in call blocks."
+                ]
+            }
+        },
+        {
+            "filename": "06 - State of Outbound (Guest appearance on Mike Weinberg's podcast).md",
+            "source_type": "YouTube",
+            "title": "State of Outbound (Guest appearance on Mike Weinberg's podcast)",
+            "published": "2026-05-05",
+            "url": "https://www.youtube.com/watch?v=EZpyWRru0IM",
+            "processed": true,
+            "processed_at": "2026-08-05T18:40:30.035020",
+            "extracted": {
+                "summary": "This source is a podcast episode featuring sales expert Jason Bay discussing the current state of outbound sales, pipeline generation, and predictable revenue models. The discussion covers the evolution of outbound sales from 2011 to 2026, the failure of mass-blasting and traditional SDR models, and a modern framework to make sales reps too good to ignore through disqualification, compelling offers, and provocation.",
+                "key_topics": [
+                    "Prospecting",
+                    "ICP",
+                    "Cold Email",
+                    "Cold Calling",
+                    "Messaging",
+                    "Personalization",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Analyze the last 6 months of closed-won and closed-lost data to identify the specific industries, sub-industries, and buyer personas where win rates are highest, deals close fastest, and the best results are achieved.",
+                        "category": "ICP",
+                        "why_it_works": "Narrowing focus to high-performing pockets increases pipeline generation and allows reps to speak the specific language of target buyers without requiring individual research for every touch.",
+                        "supporting_evidence": "Doing this analysis and narrowing focus resulted in a 30% plus increase in qualified opportunities in 60 days for a client."
+                    },
+                    {
+                        "recommendation": "Disqualify 80% of poor-fit accounts in a territory and focus time, energy, and attention exclusively on the right-fit accounts with active triggers.",
+                        "category": "Prospecting",
+                        "why_it_works": "With average touch requirements being 12 to 15 across channels, spreading effort thin across a large list leads to dead effort, whereas a focused martini-glass approach increases traction.",
+                        "supporting_evidence": "It takes 12 to 15 touches across email, phone, and social to get in touch with a prospect, making a broad mass-blast approach unsustainable."
+                    },
+                    {
+                        "recommendation": "Include a compelling offer in cold outreach that answers what value the prospect will get out of the meeting even if they do not buy the product or service.",
+                        "category": "Messaging",
+                        "why_it_works": "Buyers are jaded and experience buyer's regret; offering specific expertise, benchmarking data, or insights makes the buyer feel irresponsible for saying no.",
+                        "supporting_evidence": "A Gong study on 85 million cold emails showed that including an offer in the call to action makes outreach 28% more likely to get a positive reply that converts into a meeting."
+                    },
+                    {
+                        "recommendation": "Structure outreach messaging around the three T's: Trigger (why now), Tension (the problem/challenge), and Trust (why you / customer story).",
+                        "category": "Messaging",
+                        "why_it_works": "It addresses the core questions of why a buyer should change, why now, and why they should trust a cold caller, creating an emotional and visceral response.",
+                        "supporting_evidence": "Applying trigger, tension, and trust successfully hooks prospects and prompts engagement by directly connecting with their business reality."
+                    },
+                    {
+                        "recommendation": "Sell the blind date by promoting the specific expertise and peer experience of the specialist or senior person the prospect will meet with during the sales call.",
+                        "category": "Messaging",
+                        "why_it_works": "It assures the prospect that they will not be subjected to an hour-long unstructured pitch and highlights relevant past experience with similar companies.",
+                        "supporting_evidence": "Prospects respond positively when they know the meeting will focus on solving their specific challenges using relevant industry expertise."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Disqualify, Offer, Provoke Framework",
+                        "purpose": "To stand out in outbound sales, make reps too good to ignore, and generate high-quality pipeline.",
+                        "steps": [
+                            "Disqualify: Narrow the focus to a finite set of high-fit accounts and ignore poor-fit prospects.",
+                            "Offer: Provide a compelling reason for the meeting, such as selling the blind date expertise, a one-to-many marketing insight, or a custom audit.",
+                            "Provoke: Use the three T's (Trigger, Tension, Trust) to create an emotional response and address why now, why change, and why trust."
+                        ]
+                    },
+                    {
+                        "name": "The Three T's Messaging Structure",
+                        "purpose": "To construct compelling outbound messages for emails, cold calls, or in-person visits.",
+                        "steps": [
+                            "Trigger: Identify what is happening in the business or industry to answer 'why now'.",
+                            "Tension: Highlight the challenge or problem the prospect might be wrestling with.",
+                            "Trust: Establish credibility using customer stories and past experience to answer 'why you'."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "cold call pick-up rate",
+                        "value": "3%",
+                        "context": "The average pick-up rate for random cold calls."
+                    },
+                    {
+                        "metric": "email reply rate",
+                        "value": "less than 1%",
+                        "context": "The average reply rate to cold outbound emails."
+                    },
+                    {
+                        "metric": "email booking rate",
+                        "value": "0.3%",
+                        "context": "The average booking rate based on total emails sent, requiring roughly 330 emails to book a meeting."
+                    },
+                    {
+                        "metric": "phone booking rate",
+                        "value": "0.2%",
+                        "context": "The average booking rate for cold calling, requiring roughly 500 calls to book a meeting."
+                    },
+                    {
+                        "metric": "buyer waste perception",
+                        "value": "58%",
+                        "context": "Percentage of meetings attended with sales reps that B2B buyers reported as a complete waste of time."
+                    },
+                    {
+                        "metric": "buyer regret rate",
+                        "value": "56% (or 53%)",
+                        "context": "Percentage of B2B buyers who experience buyer's regret after purchasing something."
+                    },
+                    {
+                        "metric": "offer conversion lift",
+                        "value": "28%",
+                        "context": "Increase in likelihood of getting a positive reply that converts into a meeting when an offer is included in a cold email call to action."
+                    },
+                    {
+                        "metric": "qualified opportunity increase",
+                        "value": "30% plus",
+                        "context": "Increase in quarterly sourced qualified opportunities within 60 days after narrowing focus to specific high-win industries and personas."
+                    }
+                ],
+                "common_mistakes": [
+                    "Relying on massive volume and mass-blasting emails or dialers to overcome low response rates.",
+                    "Living in a fantasy world with fake, dead pipeline sitting in early stages for 12 plus months.",
+                    "Responding to pipeline shortages by forcing reps to make excessive manual calls without strategy or proper tooling/playbooks.",
+                    "Treating outbound as an afterthought relegated to a generic talk track, script, and raw list without a proper methodology.",
+                    "Pitching software features or demos instead of offering tangible value and expertise during initial outreach meetings."
+                ]
+            }
+        },
+        {
+            "filename": "07 - Cold Calling Give me 23 minutes and I'll eliminate your fear of the phones.md",
+            "source_type": "YouTube",
+            "title": "Cold Calling: Give me 23 minutes and I'll eliminate your fear of the phones (Mini Course)",
+            "published": "2026-04-28",
+            "url": "https://www.youtube.com/watch?v=QaUlzVeCnt0",
+            "processed": true,
+            "processed_at": "2026-08-05T18:40:35.566137",
+            "extracted": {
+                "summary": "This source teaches sales professionals how to master cold calling through a structured framework consisting of an introduction, hook, and close. It covers managing call reluctance, using permission-based openers, delivering a problem-based reverse pitch instead of product pitching, asking engaging money questions, and securing and confirming meetings to maximize show rates.",
+                "key_topics": [
+                    "Cold Calling",
+                    "Prospecting",
+                    "Messaging",
+                    "Personalization",
+                    "Objection Handling",
+                    "Discovery",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Use box breathing (4 seconds in, hold for 4 seconds, 4 seconds out) and get physical (standing up, pacing, or taking a lap outside) to manage pre-call nerves and oxygenate your brain.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It helps manage physiological stress, lowers cortisol, and improves your energy and presence when speaking on the phone.",
+                        "supporting_evidence": "Navy SEALs talk about box breathing and standing up helps energy compared to sitting hunched over."
+                    },
+                    {
+                        "recommendation": "Dial down your speaking pace by 25% (speak at 0.75x speed) when starting a cold call.",
+                        "category": "Cold Calling",
+                        "why_it_works": "Prospects are usually in the middle of something else when they pick up, and speaking too fast causes them to not understand you and results in more objections.",
+                        "supporting_evidence": "Talking at a slower pace ensures clarity when the prospect is interrupted."
+                    },
+                    {
+                        "recommendation": "Use a permission-based opener (PBO) or front-loaded relevance instead of asking 'How's it going?' or 'Did I catch you at a bad time?'",
+                        "category": "Cold Calling",
+                        "why_it_works": "Asking 'How's it going?' is insincere since you do not know them, and asking 'Did I catch you at a bad time?' routinely prompts prospects to say yes.",
+                        "supporting_evidence": "Gong data and decades of cold calling practice show that generic bad-time questions trigger immediate rejections."
+                    },
+                    {
+                        "recommendation": "Deliver a reverse pitch using problem-based language instead of pitching your product.",
+                        "category": "Messaging",
+                        "why_it_works": "Problem-based language converts significantly more meetings because it shows you understand their world and peer challenges rather than pushing your own agenda.",
+                        "supporting_evidence": "Data shows problem-based language will convert three times more meetings than buzzwords."
+                    },
+                    {
+                        "recommendation": "Perform a triple confirmation at the end of a cold call by sending the invite live on the call, restating the agenda, and opening a group text/touching base before the meeting.",
+                        "category": "Follow-up",
+                        "why_it_works": "It prevents calendar invites from landing in spam and ensures high attendance rates for booked meetings.",
+                        "supporting_evidence": "The expert notes that getting someone to show up requires effort and you want 80 plus percent show rates."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Cold Calling Framework (Intro, Hook, Close)",
+                        "purpose": "To provide a simple, repeatable conversational structure to secure meetings with prospects on cold calls.",
+                        "steps": [
+                            "Intro: Get an opt-in using a permission-based opener and execute a reverse pitch sharing common peer problems instead of a product pitch.",
+                            "Hook: Use money questions to engage the buyer around a common problem.",
+                            "Close: Summarize what you heard, secure time using an assumptive close, and execute a triple confirmation to ensure meeting attendance."
+                        ]
+                    },
+                    {
+                        "name": "Permission-Based Openers (PBO) and Openers Suite",
+                        "purpose": "To initiate a cold call respectfully and capture the executive's attention without triggering instant hang-ups.",
+                        "steps": [
+                            "Classic PBO: Acknowledge they weren't expecting the call and ask for a quick moment to share why you called specifically.",
+                            "Front-load relevance: Mention the trigger or reason for the call at the very beginning before introducing yourself.",
+                            "Heard the name tossed around: Weave in local social proof or company names to establish immediate local context.",
+                            "J-base opener: Combine context, social proof, and a short problem statement."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Connect rate (average vs top 25% reps)",
+                        "value": "5.4% vs 13.3%",
+                        "context": "Analysis of 300 million cold calls by Gong and 30 minutes to President's Club."
+                    },
+                    {
+                        "metric": "Set rate from live conversations (average vs top 25% reps)",
+                        "value": "4.6% vs 16.7%",
+                        "context": "Percentage of live conversations booked into meetings based on an analysis of 300 million cold calls."
+                    },
+                    {
+                        "metric": "Average cold call duration",
+                        "value": "~80 seconds",
+                        "context": "Chorus data showing how long the average cold call lasts, which is noted as not long enough to book a meeting."
+                    },
+                    {
+                        "metric": "Problem-based language conversion multiplier",
+                        "value": "3x",
+                        "context": "Problem-based language converts three times more meetings than buzzwords."
+                    }
+                ],
+                "common_mistakes": [
+                    "Showing up to cold calls in a way that is not confident, causing prospects to shut you down in the first 30 to 60 seconds.",
+                    "Asking 'Did I catch you at a bad time?' which typically prompts prospects to answer yes.",
+                    "Wasting initial real estate on a call asking 'How's it going?' when you do not genuinely care about their day.",
+                    "Product pitching immediately instead of using a reverse pitch based on customer problems.",
+                    "Asking questions that require the prospect to admit weakness to a complete stranger instead of displacing the problem.",
+                    "Focusing too heavily on the outcome (e.g., booking a meeting) rather than the activity and inputs, which creates desperation."
+                ]
+            }
+        },
+        {
+            "filename": "08 - Tito Bohrt on building a world-class sales development org.md",
+            "source_type": "YouTube",
+            "title": "Tito Bohrt on building a world-class sales development org",
+            "published": "2026-06-29",
+            "url": "https://www.youtube.com/watch?v=uGxRzZPBzAo",
+            "processed": true,
+            "processed_at": "2026-08-05T18:40:41.116337",
+            "extracted": {
+                "summary": "Tito Bohrt discusses building world-class sales development organizations, covering cold calling optimization, pickup rates, caller ID technology, the SDR framework of behaviors, systems, messaging, and skills, the economics of sales machine building compared to Apple's manufacturing model, and how AI should be used as enablement rather than fully replacing human reps.",
+                "key_topics": [
+                    "Cold Calling",
+                    "Prospecting",
+                    "ICP",
+                    "Messaging",
+                    "AI",
+                    "Productivity",
+                    "Objection Handling"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Rotate calling numbers and match the area code to the target persona and geography (e.g., calling financial executives in Chicago from a New York number rather than a local dial).",
+                        "category": "Cold Calling",
+                        "why_it_works": "Certain personas pick up at significantly higher rates when called from specific out-of-state area codes rather than local numbers.",
+                        "supporting_evidence": "Constantly checking connection rates on a per-persona and per-time-zone basis reveals specific optimal dialing strategies per state."
+                    },
+                    {
+                        "recommendation": "Implement person plus company caller ID technology so outbound calls display your actual name and company on major mobile carrier networks (AT&T, Verizon, T-Mobile).",
+                        "category": "Cold Calling",
+                        "why_it_works": "It makes calls look and feel different, prompting prospects to check your LinkedIn profile and email address.",
+                        "supporting_evidence": "It works on about 92% of phone numbers in the US and about 99% of phone numbers assigned to Fortune 500 executives."
+                    },
+                    {
+                        "recommendation": "Avoid parallel dialing when targeting executives with call screeners.",
+                        "category": "Cold Calling",
+                        "why_it_works": "Parallel dialing skips the opportunity to talk to call screeners entirely, resulting in a very low connect rate.",
+                        "supporting_evidence": "Power dialing one number at a time allows reps to talk to all call screeners and get through at a high clip."
+                    },
+                    {
+                        "recommendation": "Analyze SDR behaviors, systems, messaging, and skills in that exact sequential order before training reps on objection handling.",
+                        "category": "Productivity",
+                        "why_it_works": "Bad messaging creates unhandleable objections; bad systems (low connect rates or poor email deliverability) render good messaging useless; bad behaviors (fake dials, slow response times) ruin systems.",
+                        "supporting_evidence": "Reps often struggle because their messaging is poor or systems are broken, not because they lack objection-handling skills."
+                    },
+                    {
+                        "recommendation": "Turn AI into internal sales enablement by having AI analyze every call, suggest next steps, score calls against company methodologies, and pre-draft personalized follow-up emails.",
+                        "category": "AI",
+                        "why_it_works": "It enables human reps with great judgment to produce insane results and drastically reduces administrative tasks for AEs.",
+                        "supporting_evidence": "AI can summarize calls, highlight top improvement areas, and auto-create CRM entries and follow-ups in seconds instead of hours."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "BSMS Framework (Behaviors, Systems, Messaging, Skills)",
+                        "purpose": "A step-by-step inspection and troubleshooting process for evaluating SDR team bottlenecks.",
+                        "steps": [
+                            "Examine behaviors (e.g., checking for fake dials, slow response times to inbound replies, time spent on tasks)",
+                            "Examine systems (e.g., checking connect rates, email deliverability, dialer setup)",
+                            "Examine messaging (e.g., repositioning the pitch to pre-handle objections rather than relying on reactive objection handling)",
+                            "Examine skills (e.g., training reps only after behaviors, systems, and messaging are completely optimized)"
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Connect-to-meeting conversion rate",
+                        "value": "30% (high-end) and 7-10% (excellent)",
+                        "context": "Varies by industry for mature, heavily iterated cold calling scripts."
+                    },
+                    {
+                        "metric": "Cold calling connect rate",
+                        "value": "6%",
+                        "context": "Achieved using power dialing one number at a time and navigating call screeners instead of parallel dialing."
+                    },
+                    {
+                        "metric": "Voicemail leave rate",
+                        "value": "12%",
+                        "context": "The rate at which voicemails are left using a strategic approach."
+                    },
+                    {
+                        "metric": "Account-to-meeting ratio",
+                        "value": "17%",
+                        "context": "Yield generated per 100 accounts worked by SDRs."
+                    },
+                    {
+                        "metric": "SDR monthly meeting yield",
+                        "value": "8 to 12 meetings per month",
+                        "context": "Produced per SDR working roughly 50 to 100 accounts a month."
+                    }
+                ],
+                "common_mistakes": [
+                    "Writing a single cold calling script, handing it to a customer or rep, and expecting it to work without continuous live iteration and objection analysis.",
+                    "Using parallel dialing when calling executives with call screeners.",
+                    "Training SDRs on objection handling when the root cause of the objections is poor messaging.",
+                    "Fixing messaging before ensuring underlying systems (like connect rates and email deliverability) are functioning properly.",
+                    "Logging fake calls or taking over 72 hours to reply to prospects who respond to automated sequences.",
+                    "Hiring a large volume of young, hungry SDRs before figuring out and proving the outbound process and playbook.",
+                    "Relying entirely on selfish, unpersonalized AI-generated emails that lack genuine effort or human care."
+                ]
+            }
+        },
+        {
+            "filename": "09 - The Outbound Equation How to Secure High Quality Meetings.md",
+            "source_type": "YouTube",
+            "title": "The Outbound Equation: How to Secure High Quality Meetings",
+            "published": "2026-03-31",
+            "url": "https://www.youtube.com/watch?v=tviRXPfN2Xk",
+            "processed": true,
+            "processed_at": "2026-08-05T18:40:48.957764",
+            "extracted": {
+                "summary": "This source teaches how to secure high-quality B2B outbound sales meetings in a challenging macroeconomic environment. Experts Jason Bay and Calvin Flax discuss overcoming buyer fatigue, refining target accounts using a martini glass approach, disqualifying bad-fit prospects, implementing buyer-centric messaging with compelling value-based offers, and maintaining relentless optimization through team training, practice, and inspection.",
+                "key_topics": [
+                    "Prospecting",
+                    "ICP",
+                    "Cold Email",
+                    "Cold Calling",
+                    "Messaging",
+                    "Personalization",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Analyze closed-one and closed-loss deals from the previous six months to identify high-performing patterns in employee count, industry, and subniches, then focus outbound efforts exclusively on those aligned segments.",
+                        "category": "ICP",
+                        "why_it_works": "It narrows your total addressable market to focus attention only on accounts and personas proven most likely to respond and buy, increasing meeting volume overnight.",
+                        "supporting_evidence": "A cybersecurity client focused outreach solely on manufacturing and medtech after analyzing past data, increasing meetings by 25% overnight."
+                    },
+                    {
+                        "recommendation": "Use customer voice instead of product voice when talking to buyers by framing outreach around their business problems rather than describing features and company pedigree.",
+                        "category": "Messaging",
+                        "why_it_works": "It addresses a problem directly through the lens of the customer, establishing immediate relevance and engagement.",
+                        "supporting_evidence": "Buyers experience buyer remorse 56% of the time and feel 91% of salespeople do not understand them, making customer-centric framing critical."
+                    },
+                    {
+                        "recommendation": "Incorporate a compelling offer into outbound messaging that answers what the buyer will learn by taking a call even if they do not purchase.",
+                        "category": "Messaging",
+                        "why_it_works": "It provides a clear reason to meet that goes beyond a standard product demo, helping messages punch through inbox and phone noise.",
+                        "supporting_evidence": "Data shows 58% of buyers feel sales meetings are a waste of time, so a strong value-based offer overcomes resistance."
+                    },
+                    {
+                        "recommendation": "Adopt the F-shaped email structure by keeping copy short, placing relevant personalization and reason for outreach in the first line, followed by a problem statement, social proof, and a clear call to action.",
+                        "category": "Cold Email",
+                        "why_it_works": "Readers scan emails rather than reading dense paragraphs line-by-line; short structures and social proof boost reply rates significantly.",
+                        "supporting_evidence": "Dropping an effective social proof statement in an email can increase reply rates by 40+ percent."
+                    },
+                    {
+                        "recommendation": "Train AI tools by uploading successful sales calls or historical data so the AI speaks to buyer challenges and uses their terminology.",
+                        "category": "AI",
+                        "why_it_works": "Generic AI prompts produce generic copy; training the tool on real customer conversations ensures outputs match high-performing messaging.",
+                        "supporting_evidence": "Reps who feed dozens of winning call examples into AI train the tool to write effectively in their specific voice."
+                    },
+                    {
+                        "recommendation": "Practice cold call openers by replacing your company name with something you love, like a hobby or favorite food, to naturally generate an enthusiastic tone.",
+                        "category": "Cold Calling",
+                        "why_it_works": "Since cold calls lack body language, vocal enthusiasm and smiling tonality are palpable and contagious over the phone.",
+                        "supporting_evidence": "Replacing company names with words you love forces a smile, which changes vocal delivery."
+                    },
+                    {
+                        "recommendation": "Execute a multi-channel, multi-touch, multi-day sequence spanning 3 to 4 weeks with roughly 12 to 15 touches across phone, email, and social.",
+                        "category": "Follow-up",
+                        "why_it_works": "It balances persistence across multiple communication channels while knowing when to stop pursuing an unresponsive contact.",
+                        "supporting_evidence": "Data shows it takes 12 to 15 touches across channels to make contact with someone."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Disqualify, Offer, and Commit Framework",
+                        "purpose": "To structure outbound targeting, messaging, and meeting creation by focusing only on high-value buyers.",
+                        "steps": [
+                            "Disqualify the majority of your total addressable market to focus only on best-fit accounts and personas.",
+                            "Create a compelling offer of value that gives the buyer a reason to take a meeting.",
+                            "Commit the prospect to a meeting by hyping up the value of the interaction."
+                        ]
+                    },
+                    {
+                        "name": "Martini Glass Pipeline Strategy",
+                        "purpose": "To concentrate outbound effort deeply on a smaller number of high-quality target accounts.",
+                        "steps": [
+                            "Define a narrow, refined list of target accounts and buyer personas based on historical win data and buying signals.",
+                            "Disqualify approximately 80% of undeserving accounts in your total addressable market.",
+                            "Go deep on the remaining high-fit opportunities with intensive, multi-channel outreach."
+                        ]
+                    },
+                    {
+                        "name": "Reply Method Email Framework",
+                        "purpose": "To structure cold emails for maximum readability and response rates.",
+                        "steps": [
+                            "Write a first line containing relevant information about the prospect connected to the subject line.",
+                            "Include a one-sentence problem statement detailing a challenge they are likely facing.",
+                            "Include a one-sentence social proof or value statement citing a similar peer company.",
+                            "End with a one-sentence call to action or offer."
+                        ]
+                    },
+                    {
+                        "name": "Teach, Practice, Inspect, Coach Framework",
+                        "purpose": "To operationalize frontline sales leadership and continuously improve rep performance.",
+                        "steps": [
+                            "Teach sales concepts, best practices, and playbooks to the team.",
+                            "Facilitate active practice and roleplay sessions to build skill retention.",
+                            "Inspect actual rep execution by listening to calls and reviewing email outreach.",
+                            "Coach reps during 1-on-1s by bringing actionable insights and positive developmental feedback."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Buyer remorse rate",
+                        "value": "56%",
+                        "context": "Statistic showing the percentage of B2B buyers who experience buyer remorse after major purchases."
+                    },
+                    {
+                        "metric": "Average reply rate to an email",
+                        "value": "Around 1%",
+                        "context": "Current marketplace benchmark illustrating how difficult outbound email response rates are."
+                    },
+                    {
+                        "metric": "Success rate on a cold call",
+                        "value": "Around 4.5%",
+                        "context": "Current marketplace benchmark for cold call success rates."
+                    },
+                    {
+                        "metric": "Required touch points to make contact",
+                        "value": "12 to 15 touches",
+                        "context": "Number of touches across email, phone, and social required to make contact with a prospect."
+                    },
+                    {
+                        "metric": "Active buying market percentage",
+                        "value": "3 to 5%",
+                        "context": "Percentage of a target market in active buying mode at any given time."
+                    },
+                    {
+                        "metric": "Inactive market percentage",
+                        "value": "95%",
+                        "context": "Percentage of a market that is not actively looking for solutions but wants to fix business problems."
+                    },
+                    {
+                        "metric": "Knowledge retention loss",
+                        "value": "70%",
+                        "context": "Percentage of information reps forget from training within the first day."
+                    }
+                ],
+                "common_mistakes": [
+                    "Reaching out to every single person in your total addressable market instead of qualifying out bad-fit accounts.",
+                    "Using product voice (describing company features and pedigree) instead of customer voice (focusing on buyer problems).",
+                    "Asking for a meeting solely to run a product demo without a compelling value-based offer.",
+                    "Taking shortcuts with AI by using generic prompts instead of mastering fundamental frameworks and training models on real customer call data.",
+                    "Stopping leadership development at the teaching stage without facilitating practice, inspecting work, and providing active coaching."
+                ]
+            }
+        },
+        {
+            "filename": "10 - “Our BDR booked 7 meetings yesterday” with Paul Salamanca.md",
+            "source_type": "YouTube",
+            "title": "“Our BDR booked 7 meetings yesterday” with Paul Salamanca",
+            "published": "2026-05-25",
+            "url": "https://www.youtube.com/watch?v=dzeS1HGBxIE",
+            "processed": true,
+            "processed_at": "2026-08-05T18:40:53.266133",
+            "extracted": {
+                "summary": "This interview features Paul Salamanca discussing his sales career, the challenges of sales leadership, and founding his company, Simon, which provides AI-powered real-time coaching and technical knowledge support for sales teams. The source covers cold calling, equal business stature, outbound strategies using Orum and Apollo, and managing the AI maturity model in go-to-market teams.",
+                "key_topics": [
+                    "Cold Calling",
+                    "Prospecting",
+                    "Messaging",
+                    "AI",
+                    "Productivity",
+                    "ICP",
+                    "Discovery"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Treat people with respect and use equal business stature when talking to executives, avoiding putting them on a pedestal.",
+                        "category": "Messaging",
+                        "why_it_works": "Executives need to respect you before they like or trust you, and it prevents you from using an unauthentic 'customer service voice.'",
+                        "supporting_evidence": "Lessons learned from the book Selling to Vito and personal enterprise sales experience."
+                    },
+                    {
+                        "recommendation": "Use parallel dialing software like Orum to maximize connect rates during cold calling blocks.",
+                        "category": "Prospecting",
+                        "why_it_works": "It significantly increases the volume of live connects compared to manual dialing.",
+                        "supporting_evidence": "Used personally and by sales teams to efficiently manage cold calling volumes."
+                    },
+                    {
+                        "recommendation": "Have a different representative or SDR re-call a prospect who hung up or stated they were not interested a couple of days later.",
+                        "category": "Prospecting",
+                        "why_it_works": "Prospects often forget a brief rejection or may be caught on a better day, leading to successful meeting bookings.",
+                        "supporting_evidence": "Tested successfully on outbound campaigns."
+                    },
+                    {
+                        "recommendation": "Focus sales conversations on the prospect's pain and problems rather than prematurely jumping into product demos.",
+                        "category": "Discovery",
+                        "why_it_works": "It aligns the conversation with the buyer's actual pain points and qualifies whether the problem is big enough to solve.",
+                        "supporting_evidence": "Adjusting outbound strategy after initial struggles selling to smaller companies."
+                    },
+                    {
+                        "recommendation": "Use AI assistants in real time during live calls to surface technical answers and coaching tips instantly.",
+                        "category": "AI",
+                        "why_it_works": "It bridges knowledge gaps early in the sales cycle without needing a subject matter expert on every call.",
+                        "supporting_evidence": "Implemented via Simon to help SDRs and AEs handle technical questions and objections within 1.5 seconds."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "GTM AI Maturity Model",
+                        "purpose": "To categorize how companies adopt and utilize artificial intelligence in their go-to-market motions.",
+                        "steps": [
+                            "Phase 1: Basic usage such as call recording summaries, prep, and postmortem tasks.",
+                            "Phase 2: Real-time AI assistance integrated live into internal and external calls for instant information retrieval."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Meetings set",
+                        "value": "17 new meetings",
+                        "context": "Booked by just two BDRs using Orum and Simon in a single week."
+                    },
+                    {
+                        "metric": "Meetings set per month",
+                        "value": "Over 40 a month",
+                        "context": "Achieved consistently over a two-month period by two BDRs."
+                    },
+                    {
+                        "metric": "ARR growth",
+                        "value": "From $22 million to $100 million",
+                        "context": "Achieved within 3 years at SecurityScorecard while Paul Salamanca was Senior VP of Sales."
+                    },
+                    {
+                        "metric": "AE to SE ratio",
+                        "value": "4:1",
+                        "context": "The ratio of Account Executives to Sales Engineers at SecurityScorecard."
+                    }
+                ],
+                "common_mistakes": [
+                    "Trying to make every sales rep have the exact same sales style as the manager.",
+                    "Jumping too quickly into product demos during early calls instead of focusing on buyer pain.",
+                    "Stepping in too often as a leader to save deals instead of coaching the reps through them.",
+                    "Relying solely on external training without continuous internal reinforcement by frontline managers.",
+                    "Warming up outbound email domains insufficiently, leading to spam folder issues."
+                ]
+            }
+        },
+        {
+            "filename": "11 - How to Cold Call for Higher Connect Rates, Better Conversations, and Meetings.md",
+            "source_type": "YouTube",
+            "title": "How to Cold Call for Higher Connect Rates, Better Conversations, and Meetings That Actually Show Up",
+            "published": "2026-02-24",
+            "url": "https://www.youtube.com/watch?v=yLK4x_vQRDg",
+            "processed": true,
+            "processed_at": "2026-08-05T18:41:02.620109",
+            "extracted": {
+                "summary": "Jason Bay discusses cold calling effectiveness in 2025, emphasizing that while cold calling is harder and less effective overall, top-performing teams succeed through proper enablement, accurate data, and upgraded offers. The source covers specific tactics like permission-based openers with context, reverse pitches in customer language, objection anticipation, structured weekly cadences, granular metrics tracking, and leveraging AI for account research and role-playing.",
+                "key_topics": [
+                    "Cold Calling",
+                    "Prospecting",
+                    "Messaging",
+                    "Personalization",
+                    "Objection Handling",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Use a permission-based opener combined with immediate relevance and context rather than asking how the prospect's day is going.",
+                        "category": "Cold Calling",
+                        "why_it_works": "According to Gong and Nuks data, permission-based openers with context achieve significantly higher success rates (two to four times more success) and immediately disarm the prospect by establishing credibility.",
+                        "supporting_evidence": "Gong 30 Minutes to President's Club data analysis of 100,000+ cold calls and Nuks data showing 95% of top reps use context in their opener."
+                    },
+                    {
+                        "recommendation": "Deliver a reverse pitch by speaking in the voice of the customer about their problems and priorities rather than pitching product buzzwords or features.",
+                        "category": "Messaging",
+                        "why_it_works": "Gong data shows a 16% success rate for booking meetings when using problem-based language compared to a 5.5% success rate when using product buzzwords.",
+                        "supporting_evidence": "Gong study comparing problem-based language versus product buzzwords on cold calls."
+                    },
+                    {
+                        "recommendation": "Anticipate known objections—such as existing competitors or established solutions—and build them directly into your cold call talk track.",
+                        "category": "Objection Handling",
+                        "why_it_works": "It prevents prospects from instantly dismissing the call by neutralizing common assumptions or automatic objections before they stall the conversation.",
+                        "supporting_evidence": "Examples of handling established video communication solutions by proactively addressing customer challenges with the current tool."
+                    },
+                    {
+                        "recommendation": "Center account executive outbound cold calling blocks around recent customer sales calls to reuse exact customer language and social proof.",
+                        "category": "Prospecting",
+                        "why_it_works": "It demonstrates immediate understanding of the buyer's world, provides social proof, and leverages real-world phrasing used by peers in the same job title.",
+                        "supporting_evidence": "AEs referencing specific challenges discussed with peers or industry competitors yesterday during initial discovery calls."
+                    },
+                    {
+                        "recommendation": "Implement 'habit snacking' by bolting pipe gen and outbound activities into existing weekly meetings like one-on-ones, team meetings, and reviews.",
+                        "category": "Productivity",
+                        "why_it_works": "It establishes a consistent weekly rhythm for outbound execution without creating entirely separate, easily ignored administrative tasks.",
+                        "supporting_evidence": "Structuring prep work where reps bring chosen outbound accounts and messaging ideas directly into weekly 1-on-1s."
+                    },
+                    {
+                        "recommendation": "Conduct a midweek check-in (specifically on Wednesday) for reps who are not yet halfway towards their weekly activity targets.",
+                        "category": "Productivity",
+                        "why_it_works": "It prevents the cycle of waiting until the end of the week to realize targets were missed and allows managers to correct pacing issues early.",
+                        "supporting_evidence": "Standard management coaching cadence recommendation to avoid neglected weekly cycles."
+                    },
+                    {
+                        "recommendation": "Require reps to get prospects to click 'accept' on calendar invites while still on the live call and reconfirm the meeting's agenda and participants.",
+                        "category": "Follow-up",
+                        "why_it_works": "Enterprise accounts often fail to auto-add invites unless accepted directly from email, and humanizing the AE improves show rates.",
+                        "supporting_evidence": "Gong data showing average show rates of 56% versus world-class show rates of 70% to 80% achieved through strict confirmation and AE hype."
+                    },
+                    {
+                        "recommendation": "Use advanced AI models (like ChatGPT or Gemini) via voice mode on mobile to role-play cold calls and practice handling difficult objections out loud.",
+                        "category": "AI",
+                        "why_it_works": "It provides flexible, on-demand repetitions against realistic buyer personas with adjustable difficulty settings compared to rigid or limited software platforms.",
+                        "supporting_evidence": "Jason Bay's recommendation for paying for the advanced version of ChatGPT to practice out loud."
+                    },
+                    {
+                        "recommendation": "Use a structured enterprise account research framework consisting of prompting AI, digging into results, and summarizing outputs for account plans.",
+                        "category": "Research",
+                        "why_it_works": "It reduces manual account planning time from hours to five minutes while extracting relevant company pain points and initiatives from 10-Ks and 10-Qs.",
+                        "supporting_evidence": "The prompt-dig-summarize methodology applied to outbound enterprise account research."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Permission-Based Opener (PBO) with Context",
+                        "purpose": "To immediately secure the prospect's attention and permission to continue within the first minute of a cold call.",
+                        "steps": [
+                            "Introduce yourself quickly without asking pleasantries like 'how are you doing'.",
+                            "Inject immediate relevance or context discovered about the prospect, their website, competitors, or local area.",
+                            "Ask for permission to share the reason for the call (e.g., 'Do you got a minute for me to share why I called you specifically?')."
+                        ]
+                    },
+                    {
+                        "name": "Reverse Pitch",
+                        "purpose": "To disarm the prospect and pivot the conversation away from product pitches toward mutual customer problems.",
+                        "steps": [
+                            "Reference interactions with multiple similar businesses or peers in the same region or industry.",
+                            "Describe the top number-one problem or operational gap they are experiencing using real customer voice.",
+                            "Ask an open-ended question to test if the problem resonates (e.g., 'I'm curious, is that something that you're thinking about or working on right now?')."
+                        ]
+                    },
+                    {
+                        "name": "Question Stacking",
+                        "purpose": "To uncover deep operational gaps and build relational rapport during discovery without launching into a full presentation.",
+                        "steps": [
+                            "Stack contextual observations in front of a problem-based question.",
+                            "Ask a targeted question that highlights a gap or failure in their current process.",
+                            "Follow up on their answer by introducing data points or industry benchmarks to prompt deeper reflection."
+                        ]
+                    },
+                    {
+                        "name": "AI Account Research Prompt-Dig-Summarize Framework",
+                        "purpose": "To rapidly generate enterprise account plans and cold call talking points using AI.",
+                        "steps": [
+                            "Prompt the AI with specific inputs on your product, target persona, pain points, and sources like 10-Ks or 10-Qs.",
+                            "Dig into the AI outputs by filtering relevant information, discarding irrelevant details, and requesting deeper analysis.",
+                            "Summarize the final findings into actionable account plans and personalized email/call talking points."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Average connect rate",
+                        "value": "5.4%",
+                        "context": "According to Gong and 30 Minutes to President's Club data across industries."
+                    },
+                    {
+                        "metric": "Above-average team connect rate",
+                        "value": "13% to 15%+",
+                        "context": "Achieved by reps and organizations using verified mobile data and proper dialer hygiene."
+                    },
+                    {
+                        "metric": "Average meeting set rate",
+                        "value": "4.6%",
+                        "context": "Industry average benchmark for setting meetings from outbound calls."
+                    },
+                    {
+                        "metric": "Above-average meeting set rate",
+                        "value": "16% to 18% (and up to 35% in some success cases)",
+                        "context": "Achieved by high-performing teams with strong enablement, training, and leadership."
+                    },
+                    {
+                        "metric": "Average cold call duration",
+                        "value": "80 seconds",
+                        "context": "According to Chorus data, highlighting that most calls fail in the first minute."
+                    },
+                    {
+                        "metric": "Success rate of permission-based openers with context",
+                        "value": "2 to 4 times higher success",
+                        "context": "According to Gong data analyzing over 100,000 cold calls comparing PBOs to traditional openings."
+                    },
+                    {
+                        "metric": "Top rep usage of context vs permission-based openers",
+                        "value": "95% use context (53% context without PBO, 41% context with PBO)",
+                        "context": "According to Nuks data on top performing reps."
+                    },
+                    {
+                        "metric": "Success rate using problem-based language vs product buzzwords",
+                        "value": "16% success rate for problems vs 5.5% for product buzzwords",
+                        "context": "According to Gong study data on call language."
+                    },
+                    {
+                        "metric": "Average meeting show rate",
+                        "value": "56%",
+                        "context": "According to Gong data for meetings set from cold calls."
+                    },
+                    {
+                        "metric": "World-class meeting show rate",
+                        "value": "70% to 80%+",
+                        "context": "Achieved by top-performing reps through calendar invite acceptance prompts and AE humanization."
+                    }
+                ],
+                "common_mistakes": [
+                    "Relying on unverified mobile phone data and allowing dialers to show up as spam.",
+                    "Overwhelming buyers with pure volume through sales engagement platforms without upgrading the value of the offer.",
+                    "Treating a product demo as a sufficient offer for a buyer's time.",
+                    "Asking 'how are you doing' or starting with pleasantries on a cold call instead of opening immediately with relevance and context.",
+                    "Focusing too heavily on product features, product buzzwords, and solutions during the outbound call rather than customer problems.",
+                    "Failing to anticipate and build known objections (such as existing vendor setups) into the cold call talk track.",
+                    "Spending excessive hours on manual account planning while spending minimal time actually speaking with prospects.",
+                    "Transforming into an unnatural, high-pitched persona when cold calling instead of keeping the conversation casual and human."
+                ]
+            }
+        },
+        {
+            "filename": "12 - Why prospects ignore your cold emails and cold calls (and how to fix it).md",
+            "source_type": "YouTube",
+            "title": "Why prospects ignore your cold emails and cold calls (and how to fix it)",
+            "published": "2026-04-21",
+            "url": "https://www.youtube.com/watch?v=dH4wxDc_e8M",
+            "processed": true,
+            "processed_at": "2026-08-05T18:41:06.485046",
+            "extracted": {
+                "summary": "This source teaches how to fix ineffective outbound cold emails and cold calls by moving from a push method (feature-focused) to a pull method (persona and priority-focused). It outlines a step-by-step process for gathering customer voice data, building a messaging matrix using four key components (priorities, current solutions, problems, and aspirations), and leveraging AI with specific prompts to generate targeted messaging matrices.",
+                "key_topics": [
+                    "Messaging",
+                    "Cold Email",
+                    "Cold Calling",
+                    "ICP",
+                    "Personalization",
+                    "AI",
+                    "Research",
+                    "Discovery"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Use customer voice and problem-based language instead of buzzwords in cold outreach.",
+                        "category": "Messaging",
+                        "why_it_works": "Problem-based language is nearly three times more effective than buzzwords, and using buzzwords or terms like 'AI platform' and 'ROI' can decrease email reply rates by up to 57%.",
+                        "supporting_evidence": "Data analyzed by Gong from 300 million cold calls and a study on cold emails with 30 minutes to President's Club."
+                    },
+                    {
+                        "recommendation": "Gather sales calls and recordings from buyers fitting your ICP and persona before writing messaging.",
+                        "category": "Research",
+                        "why_it_works": "It provides AI with the necessary high-quality intel and customer voice data about buyer problems and goals.",
+                        "supporting_evidence": "AI needs good intel to work with, and sales call recordings contain the gold mine of buyers talking about their problems and goals."
+                    },
+                    {
+                        "recommendation": "Build a one-page messaging matrix using four key components: priorities, current solutions, problems, and aspirations.",
+                        "category": "Messaging",
+                        "why_it_works": "It ensures messaging is built from the outside in, aligning your product with what the persona actually cares about.",
+                        "supporting_evidence": "Messaging built from the inside out falls flat, whereas customer voice and priority-based messaging significantly increase engagement."
+                    },
+                    {
+                        "recommendation": "Red-pen and edit AI-generated messaging rather than relying on it entirely from scratch.",
+                        "category": "AI",
+                        "why_it_works": "AI gets you 80 to 90 percent of the way there, but human oversight ensures the output is accurate and high-quality.",
+                        "supporting_evidence": "AI requires good intel and human editing to know what good looks like."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Four-Component Messaging Matrix",
+                        "purpose": "To create structured persona messaging based on the voice of the customer that translates into talk tracks and emails.",
+                        "steps": [
+                            "Identify buyer priorities by determining what is top of mind, stressful, or on their whiteboard.",
+                            "Identify current solutions used by the buyer (people, process, or technology) to get the job done.",
+                            "Identify problems by analyzing how current solutions make it harder to accomplish priorities and the impact of that.",
+                            "Identify aspirations by determining the exact outcome the buyer wants to achieve 6 to 12 months after purchasing a solution."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Effectiveness of problem-based language vs. buzzwords",
+                        "value": "Almost 3 times more effective",
+                        "context": "Analysis by Gong of 300 million cold calls."
+                    },
+                    {
+                        "metric": "Decrease in cold email reply rates",
+                        "value": "Up to 57%",
+                        "context": "Caused by using buzzwords like 'AI platform' and 'ROI' versus priority-based language, based on a study with 30 minutes to President's Club."
+                    }
+                ],
+                "common_mistakes": [
+                    "Using the push method to push product features and functions onto buyers instead of meeting them in their world.",
+                    "Building messaging from the inside out based on product launches rather than from the outside in based on personas.",
+                    "Using buzzwords, AI platform mentions, and ROI claims in cold emails.",
+                    "Expecting AI to do 100% of the work without human red-penning and editing."
+                ]
+            }
+        },
+        {
+            "filename": "13 - Cold Calling Give me an hour and I'll eliminate your fear of the phones.md",
+            "source_type": "YouTube",
+            "title": "Cold Calling: Give me an hour and I'll eliminate your fear of the phones",
+            "published": "2026-05-04",
+            "url": "https://www.youtube.com/watch?v=3fHXOSrGVKg",
+            "processed": true,
+            "processed_at": "2026-08-05T18:41:13.944060",
+            "extracted": {
+                "summary": "This source teaches B2B sales professionals how to overcome fear of cold calling and close the performance gap between average reps and top performers. It provides a three-step cold calling framework consisting of an intro, hook, and close, alongside data-backed strategies for improving connect rates, leaving voicemails, and maintaining the right mindset.",
+                "key_topics": [
+                    "Cold Calling",
+                    "Messaging",
+                    "Personalization",
+                    "Prospecting",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Use a permission-based opener (PBO) to start cold calls instead of standard pleasantries or asking 'Did I catch you at a bad time?'",
+                        "category": "Cold Calling",
+                        "why_it_works": "It acknowledges that the buyer did not ask for the call and gives them control, avoiding initial resistance.",
+                        "supporting_evidence": "Asking 'Did I catch you at a bad time?' yields a 2% success rate, whereas permission-based and name toss openers convert at higher rates."
+                    },
+                    {
+                        "recommendation": "Pitch problems rather than your solution or product during the reverse pitch portion of the call.",
+                        "category": "Messaging",
+                        "why_it_works": "It demonstrates business acumen, authority, and social proof by focusing on industry challenges.",
+                        "supporting_evidence": "Using problem-based language instead of buzzwords and platform features almost triples the conversion rate into a meeting."
+                    },
+                    {
+                        "recommendation": "Run reporting on your sales engagement platform or dialer to identify pickup rates by day and time, and prioritize calling during high-pickup windows.",
+                        "category": "Productivity",
+                        "why_it_works": "It prevents wasting effort during low-pickup periods.",
+                        "supporting_evidence": "Top 25% reps connect with more buyers on the phone due to workflow choices."
+                    },
+                    {
+                        "recommendation": "Dial direct cell phone numbers rather than generic company lines.",
+                        "category": "Prospecting",
+                        "why_it_works": "It increases the likelihood of reaching the actual decision-maker directly.",
+                        "supporting_evidence": "Top reps connect with more buyers by using optimized workflows and data."
+                    },
+                    {
+                        "recommendation": "Leave voicemails without asking for a call back, instead directing the prospect to check a recently sent email.",
+                        "category": "Follow-up",
+                        "why_it_works": "Asking to check an email creates lower friction for the buyer.",
+                        "supporting_evidence": "Leaving voicemails increases email reply rates by 3.24x and increases future pickup rates by 25.8%."
+                    },
+                    {
+                        "recommendation": "Confirm that the calendar invite was accepted on the call before hanging up.",
+                        "category": "Follow-up",
+                        "why_it_works": "It ensures the invite did not go to spam and successfully hits the calendar.",
+                        "supporting_evidence": "Average reps experience a low meeting show rate of 56%, which can be improved by proper scheduling and confirmation."
+                    },
+                    {
+                        "recommendation": "Use AI tools like Perplexity or ChatGPT to analyze sales call transcripts and extract common buyer problems for use in cold calling scripts.",
+                        "category": "AI",
+                        "why_it_works": "It allows reps to speak accurately about the actual pain points experienced by peers in the industry.",
+                        "supporting_evidence": "Successful cold calls leverage insights gathered from field interactions."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Intro, Hook, Close Framework",
+                        "purpose": "To structure a cold call for maximum effectiveness and control the conversation.",
+                        "steps": [
+                            "Intro: Make a world-class first impression using a permission-based opener.",
+                            "Hook: Align to a problem using engaging questions and social proof.",
+                            "Close: Secure the meeting using an assumptive close and confirm calendar acceptance."
+                        ]
+                    },
+                    {
+                        "name": "Classic Permission-Based Opener",
+                        "purpose": "To navigate the first 30 seconds of a cold call respectfully.",
+                        "steps": [
+                            "State your name and acknowledge they were not expecting your call.",
+                            "Ask permission to share why you are calling specifically."
+                        ]
+                    },
+                    {
+                        "name": "Frontloading Relevance",
+                        "purpose": "To quickly address why you are calling before introducing yourself.",
+                        "steps": [
+                            "Open with a relevant trigger or piece of personalization about the company.",
+                            "Introduce yourself and your company.",
+                            "Ask for a brief moment of their time."
+                        ]
+                    },
+                    {
+                        "name": "Have You Heard Our Name Tossed Around Opener",
+                        "purpose": "To use categorical, geographical, or customer name-dropping at scale.",
+                        "steps": [
+                            "Mention other companies in the category and region that you work with.",
+                            "State your company name.",
+                            "Ask if they have heard your name tossed around."
+                        ]
+                    },
+                    {
+                        "name": "JB's Opener",
+                        "purpose": "To combine context, social proof, and a problem statement in an introduction.",
+                        "steps": [
+                            "Deliver context regarding their hiring or business situation.",
+                            "Drop social proof featuring recognizable customer companies.",
+                            "Deliver a short problem statement and use a permission-based opener."
+                        ]
+                    },
+                    {
+                        "name": "Reverse Pitch",
+                        "purpose": "To pivot from the introduction into problem-based discussion rather than pitching software features.",
+                        "steps": [
+                            "Reference a trigger event or target job title.",
+                            "Share problems faced by similar companies using social proof.",
+                            "Ask how the problem compares to their current world."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Meetings booked by top 25% reps vs average reps",
+                        "value": "3.8x more",
+                        "context": "Study of 300 million cold calls by Gong and 30 Minutes to President's Club."
+                    },
+                    {
+                        "metric": "Meeting show rate for average reps",
+                        "value": "56%",
+                        "context": "Percentage of booked meetings that actually show up for average sales reps."
+                    },
+                    {
+                        "metric": "Average cold call duration",
+                        "value": "80 seconds",
+                        "context": "The typical length of an unoptimized cold call."
+                    },
+                    {
+                        "metric": "Percentage of calls lasting longer than 2 minutes",
+                        "value": "10%",
+                        "context": "Proportion of cold calls that reach extended lengths."
+                    },
+                    {
+                        "metric": "Success rate of asking 'Did I catch you at a bad time?'",
+                        "value": "2%",
+                        "context": "Conversion success rate based on cold calling study data."
+                    },
+                    {
+                        "metric": "Average cold call connect rate for average reps",
+                        "value": "5.4%",
+                        "context": "Percentage of calls resulting in a live conversation."
+                    },
+                    {
+                        "metric": "Cold call connect rate for top reps",
+                        "value": "13.3%",
+                        "context": "Percentage of calls resulting in a live conversation for top-performing reps."
+                    },
+                    {
+                        "metric": "Email reply rate multiplier when leaving voicemails",
+                        "value": "3.24x",
+                        "context": "Increase in email replies when executing a multi-channel approach including voicemails."
+                    },
+                    {
+                        "metric": "Future pickup rate increase after leaving a voicemail",
+                        "value": "25.8%",
+                        "context": "Improvement in the likelihood of a prospect picking up on subsequent calls."
+                    },
+                    {
+                        "metric": "Buyer perception of sales reps' knowledge",
+                        "value": "91%",
+                        "context": "Percentage of B2B executive buyers who felt 9 out of 10 sellers knew nothing about them, their company, or their role."
+                    }
+                ],
+                "common_mistakes": [
+                    "Coming across as desperate or exhibiting 'commission breath'.",
+                    "Showing up unprepared and asking lazy questions like 'What's keeping you up at night?' or 'What's your biggest challenge?'.",
+                    "Sounding like a generic corporate sales rep instead of a respectable peer.",
+                    "Transforming into an unnatural corporate voice, tone, or uptune when speaking to buyers.",
+                    "Using double or triple clutches at the start of a call (asking multiple valueless questions in a row like asking 'How's it going?' or 'Is this [Name]?').",
+                    "Asking 'Did I catch you at a bad time?' at the beginning of the call.",
+                    "Pitches focused on software or product features instead of pitching problems.",
+                    "Asking bad questions early on that require the prospect to put down team members or admit personal weaknesses.",
+                    "Asking 'What don't you like about...' or 'What's your biggest challenge?' in the first 60 seconds of meeting someone."
+                ]
+            }
+        },
+        {
+            "filename": "14 - Too Good To Ignore.md",
+            "source_type": "YouTube",
+            "title": "Too Good To Ignore",
+            "published": "2026-07-06",
+            "url": "https://www.youtube.com/watch?v=gGNrfQ0X2Cw",
+            "processed": true,
+            "processed_at": "2026-08-05T18:41:19.908272",
+            "extracted": {
+                "summary": "Jason Bay, founder and CEO of Outbound Squad, discusses the end of the predictable revenue era and shares his 'Too Good to Ignore' outbound methodology. He emphasizes that average outbound no longer works and outlines a three-part framework consisting of disqualify, offer, and provoke. The conversation covers how to eliminate bloat, leverage AI effectively without losing the human buyer experience, and shift internal mindsets around pipeline generation.",
+                "key_topics": [
+                    "ICP",
+                    "Outbound",
+                    "Prospecting",
+                    "Messaging",
+                    "Cold Email",
+                    "Cold Calling",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Analyze the last 6 months of closed-won and closed-lost data to identify high-velocity and high-value industry verticals, then eliminate lower-performing accounts from outbound focus.",
+                        "category": "ICP",
+                        "why_it_works": "It shrinks the top of the funnel and allows reps to go deep on fewer opportunities with a higher propensity to buy, stacking odds in favor of the team.",
+                        "supporting_evidence": "Client case studies showed that focusing on the top two winning industry verticals out of ten improved deal speed and size."
+                    },
+                    {
+                        "recommendation": "Use the 'selling the blind date' offer approach by pitching the expertise of the account executive, SE, or relevant team member rather than just asking for a meeting.",
+                        "category": "Messaging",
+                        "why_it_works": "It provides a compelling reason for the 97% of the market not actively buying to engage by trading expertise and ideas.",
+                        "supporting_evidence": "Gong study of 85 million cold emails showed that cold emails with an offer have a reply rate 28% higher than simply asking for time."
+                    },
+                    {
+                        "recommendation": "Leverage marketing assets or mystery-shopping insights as one-to-many or one-to-one offers in cold outreach.",
+                        "category": "Messaging",
+                        "why_it_works": "Providing specific, benchmarked insights creates an immediate, visceral response and a teaching moment that captures the buyer's attention.",
+                        "supporting_evidence": "Outbound calls referencing specific benchmarked chat response times compared to competitors consistently prompted immediate, engaged responses."
+                    },
+                    {
+                        "recommendation": "Structure cold messages and calls using the universal 'trigger, tension, trust' framework to provoke action.",
+                        "category": "Messaging",
+                        "why_it_works": "It concisely answers why now (trigger), why change (tension/problem), and why you (trust/social proof) without relying on overly complex or multiple frameworks.",
+                        "supporting_evidence": "Testing across thousands of reps shows it simplifies messaging across phone, email, and social while hitting core buyer decision drivers."
+                    },
+                    {
+                        "recommendation": "Ask for interest or offer-based CTAs instead of directly asking for 30 minutes of time in cold emails.",
+                        "category": "Cold Email",
+                        "why_it_works": "Directly asking for time increases friction and turns off busy prospects.",
+                        "supporting_evidence": "Gong data shows that asking for time directly decreases reply rates by 44%."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Too Good to Ignore Framework",
+                        "purpose": "To structure outbound pipe gen and messaging to stand out in an era where average outbound fails.",
+                        "steps": [
+                            "Disqualify: Set up a system to say no to accounts and opportunities with a low propensity to buy, shrinking the funnel like a martini glass.",
+                            "Offer: Give prospects a compelling reason to meet by providing valuable insights, expertise, or assets rather than just pitching a solution.",
+                            "Provoke: Use the 'trigger, tension, trust' messaging model to answer why change, why now, and why you."
+                        ]
+                    },
+                    {
+                        "name": "Trigger, Tension, Trust Framework",
+                        "purpose": "To standardize messaging across cold calls, cold emails, and social outreach.",
+                        "steps": [
+                            "Trigger: Identify the 'why now' event (e.g., job postings, company growth).",
+                            "Tension: Introduce the core problem bucket or root cause that the buyer is likely experiencing.",
+                            "Trust: Provide a one-sentence customer snippet or social proof demonstrating past success."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Average reply rate to an email",
+                        "value": "Less than 1%",
+                        "context": "Demonstrating how difficult outbound has become in the current market."
+                    },
+                    {
+                        "metric": "Percentage of B2B buyer meetings that are a waste of time",
+                        "value": "58%",
+                        "context": "From a Rain Group study regarding B2B buyers' sentiment toward sales calls."
+                    },
+                    {
+                        "metric": "Percentage of market actively buying at any given time",
+                        "value": "Around 3%",
+                        "context": "Highlighting the need to entice the remaining 97% through compelling offers."
+                    },
+                    {
+                        "metric": "Cold email reply rate increase with an offer",
+                        "value": "28% higher",
+                        "context": "Based on a Gong study analyzing 85 million cold emails."
+                    },
+                    {
+                        "metric": "Decrease in reply rate when asking for time directly",
+                        "value": "44%",
+                        "context": "Based on Gong data evaluating cold email CTAs."
+                    },
+                    {
+                        "metric": "Percentage of what reps forget within 30 days of learning",
+                        "value": "92%",
+                        "context": "Gartner stat used to illustrate a challenger sale perspective on training."
+                    }
+                ],
+                "common_mistakes": [
+                    {
+                        "mistake": "Treating outbound pipeline generation as a junior activity that account executives are above doing."
+                    },
+                    {
+                        "mistake": "Relying entirely on all-AI SDR teams or letting AI agents gate all inbound leads before human interaction."
+                    },
+                    {
+                        "mistake": "Sending highly personalized emails based on trivial personal facts (like favorite color or school attended) that lack any business-relevant offer or give."
+                    },
+                    {
+                        "mistake": "Treating buyers like they are stupid or uneducated about their own businesses."
+                    },
+                    {
+                        "mistake": "Allowing internal sales processes to become bloated over time without evaluating what can be subtracted."
+                    }
+                ]
+            }
+        },
+        {
+            "filename": "15 - How to crush the Director of SDR role with Rippling’s Sr SDR Director.md",
+            "source_type": "YouTube",
+            "title": "How to crush the Director of SDR role with Rippling’s Sr SDR Director",
+            "published": "2026-03-17",
+            "url": "https://www.youtube.com/watch?v=fVY6pWPRPm0",
+            "processed": true,
+            "processed_at": "2026-08-05T18:41:27.238921",
+            "extracted": {
+                "summary": "This source teaches how to scale and manage an outbound SDR function from the ground up, drawing on experiences from Rippling's senior leadership. It covers second-line leadership strategies, cross-functional support systems, manager development paths, data-driven problem diagnosis, and structured weekly operating rhythms.",
+                "key_topics": [
+                    "Prospecting",
+                    "ICP",
+                    "Cold Calling",
+                    "Cold Email",
+                    "Messaging",
+                    "Objection Handling",
+                    "AI",
+                    "Productivity",
+                    "Time Management"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Never force anyone into an outbound SDR role who does not want to be in it.",
+                        "category": "Productivity",
+                        "why_it_works": "Forcing uninterested individuals into outbound roles creates friction and poor performance.",
+                        "supporting_evidence": "Early challenges at Rippling involved taking people comfortable with inbound roles and trying to make them do outbound, which was not an easy process."
+                    },
+                    {
+                        "recommendation": "Warm up additional outbound domains and involve sharp marketers early to optimize deliverability and avoid high bounce rates.",
+                        "category": "Cold Email",
+                        "why_it_works": "Prevents emails from being blocked by new phone filters, AI blockers, and stricter email deliverability standards.",
+                        "supporting_evidence": "Rippling experienced high bounce rates when they initially stood up email marketing without warming up additional domains until marketers helped optimize."
+                    },
+                    {
+                        "recommendation": "Treat peer leaders and executives above you as your 'first team' rather than just your immediate direct reports.",
+                        "category": "Other",
+                        "why_it_works": "Shifts leadership perspective from purely self-serving or team-siloed wins to supporting overall business results and sales efficiency.",
+                        "supporting_evidence": "Based on Patrick Lencioni's framework on first and second teams, which helped the expert realize leadership responsibility extends to the broader business."
+                    },
+                    {
+                        "recommendation": "Provide managers with lead time, explain the 'why' behind new processes, and ensure their buy-in before rolling out operational changes.",
+                        "category": "Productivity",
+                        "why_it_works": "Manager fluency and buy-in ensure that new processes are successfully passed down and executed by their teams without feeling like arbitrary busywork.",
+                        "supporting_evidence": "Explaining the purpose of tracking KPIs in one-on-one docs helps managers see the value in data-driven course correction rather than viewing it as administrative friction."
+                    },
+                    {
+                        "recommendation": "Adopt an exhaustive hypothesis-testing approach when diagnosing struggling reps instead of relying on unverified assumptions.",
+                        "category": "Other",
+                        "why_it_works": "Prevents manager bias, uncovers the root cause of performance dips, and is fairer to reps who are working hard.",
+                        "supporting_evidence": "Assuming a rep's low connect-to-demo rate is purely a lack of effort can demoralize a hard-working rep whose actual bottleneck is messaging or targeting."
+                    },
+                    {
+                        "recommendation": "Maintain a 'brag sheet' with managers to track achievements and highlight areas of coaching needed for career progression.",
+                        "category": "Productivity",
+                        "why_it_works": "Provides a clear, stress-tested roadmap for identifying skill gaps and preparing managers for second-line leadership.",
+                        "supporting_evidence": "Used as a structured tool to evaluate readiness for next-step promotions and ensure targeted coaching."
+                    },
+                    {
+                        "recommendation": "Conduct a weekly business review (WBR) on Mondays to retro the previous week's segment-level KPIs and determine the action plan for the coming week.",
+                        "category": "Productivity",
+                        "why_it_works": "Gives the team a clean slate and a clear, data-backed point of view to set marching orders for the entire week.",
+                        "supporting_evidence": "Allows leaders to catch lagging metrics early, coordinate with enablement, and address operational or list issues promptly."
+                    },
+                    {
+                        "recommendation": "Require managers to submit a monthly SDR forecast based on existing pipeline, historic hold rates, and conversion rates.",
+                        "category": "Other",
+                        "why_it_works": "Brings predictability to outbound performance and provides early visibility into whether the team is pacing toward its goals.",
+                        "supporting_evidence": "Helps leadership establish a predictable model for SDR output similar to AE forecasting."
+                    },
+                    {
+                        "recommendation": "Spend up to 2 hours a day listening to live call blocks on the sales floor.",
+                        "category": "Cold Calling",
+                        "why_it_works": "Enables leaders to catch real-time market changes, emerging objections, and script issues that raw data alone cannot reveal.",
+                        "supporting_evidence": "Listening to calls live allows leaders and managers to update scripts when new objections appear that weren't present previously."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "First and Second Teams Framework",
+                        "purpose": "To realign a leader's loyalty and operational focus from their immediate direct reports to their peer leaders and executives for the good of the broader business.",
+                        "steps": [
+                            "Recognize that leadership responsibility extends beyond winning for yourself and direct reports.",
+                            "Identify your peer leaders and executives as your primary team.",
+                            "Align team goals with overall business results, sales efficiency, and funnel metrics."
+                        ]
+                    },
+                    {
+                        "name": "Exhaustive Hypothesis-Testing Diagnosis",
+                        "purpose": "To accurately diagnose root causes of rep underperformance without relying on unverified assumptions or manager bias.",
+                        "steps": [
+                            "Identify a standing performance gap (e.g., low connect-to-demo rate).",
+                            "Brainstorm an exhaustive list of potential factors (soft skills, line of questioning, incorrect personas, list quality).",
+                            "Review outreach data, shadow processes, and listen to multiple recorded calls.",
+                            "Isolate exact coaching opportunities and communicate findings transparently with the rep."
+                        ]
+                    },
+                    {
+                        "name": "Go and See Principle",
+                        "purpose": "To ensure leaders maintain ground-level operational awareness regardless of their seniority.",
+                        "steps": [
+                            "Inspect ground-level documentation (such as one-on-one prep docs and KPIs).",
+                            "Spot-check data and rep-manager interactions directly.",
+                            "Diagnose ground-level execution to drive company-wide growth and consistency."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "SDR Team Growth Rate at Rippling",
+                        "value": "8-9 to 350+ (US) and more globally",
+                        "context": "Scaled from a foundational team of about 9 former inbound SDRs in late 2022 to closing in on 350 US SDRs over 3.5 years."
+                    }
+                ],
+                "common_mistakes": [
+                    "Forcing individuals into outbound SDR roles who do not want to be in them.",
+                    "Starting outbound email marketing without warming up additional domains, leading to high bounce rates.",
+                    "Operating as a first-time manager with the mindset that only personal and direct-report quotas matter while ignoring broader business efficiency.",
+                    "Creating excessive administrative busywork for managers without explaining the 'why' behind new process changes.",
+                    "Dismissing a struggling rep's performance as a pure lack of effort or hard work without conducting proper due diligence.",
+                    "Enforcing overly rigid parameters that stifle creativity during problem diagnosis."
+                ]
+            }
+        },
+        {
+            "filename": "01 - Cold Email Opening Framework.md",
+            "source_type": "LinkedIn",
+            "title": "Cold Email Opening Framework",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-05T18:54:04.038772",
+            "extracted": {
+                "summary": "Jason Bay explains that the first line of a cold email should drive email opens and build immediate urgency rather than just making the prospect read the second line. Buyers scan emails, and the first line appears in preview text, making it as important as the subject line. He outlines effective opening types like trigger, tension, and trust openers, emphasizing relevance over generic personalization.",
+                "key_topics": [
+                    "Cold Email",
+                    "Personalization",
+                    "Messaging"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Lead with something happening now using a trigger opener.",
+                        "category": "Cold Email",
+                        "why_it_works": "Drives email opens and builds urgency immediately.",
+                        "supporting_evidence": "Buyers rarely read top-to-bottom and scan in an F-pattern; the first line appears in preview text."
+                    },
+                    {
+                        "recommendation": "Highlight a relevant business problem using a tension opener.",
+                        "category": "Cold Email",
+                        "why_it_works": "Builds urgency immediately and makes the first sentence impossible to ignore.",
+                        "supporting_evidence": "The first line appears in preview text and is almost as important as the subject line."
+                    },
+                    {
+                        "recommendation": "Use social proof where appropriate with a trust opener.",
+                        "category": "Cold Email",
+                        "why_it_works": "Builds trust and urgency immediately.",
+                        "supporting_evidence": "Buyers rarely read emails from top to bottom and scan the left side or in an F-pattern."
+                    },
+                    {
+                        "recommendation": "Use relevance instead of generic personalization for the first line.",
+                        "category": "Personalization",
+                        "why_it_works": "Drives the email open and builds urgency immediately.",
+                        "supporting_evidence": "The first line appears in preview text and is almost as important as the subject line."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Cold Email Opening Framework",
+                        "purpose": "Drive email opens, build immediate urgency, and make the first sentence impossible to ignore.",
+                        "steps": [
+                            "Use relevance instead of generic personalization",
+                            "Employ a trigger opener, tension opener, or trust opener",
+                            "Lead with something happening now, highlight a relevant business problem, or use social proof"
+                        ]
+                    }
+                ],
+                "metrics": [],
+                "common_mistakes": [
+                    "Treating the first line of a cold email as if its only purpose is to make the prospect read the second line",
+                    "Using generic personalization instead of relevance"
+                ]
+            }
+        },
+        {
+            "filename": "02 - Cold Call Opener Framework.md",
+            "source_type": "LinkedIn",
+            "title": "Cold Call Opener Framework",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-05T18:54:06.318131",
+            "extracted": {
+                "summary": "Jason Bay outlines a repeatable structure for high-performing cold call openers. The framework consists of a greeting to answer \"Who are you?\", incorporating at least one of the Three Ts (Trigger, Tension, Trust), and asking permission to continue rather than launching into a generic pitch.",
+                "key_topics": [
+                    "Cold Calling",
+                    "Messaging"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Answer the buyer's first question 'Who are you?' using a greeting.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It addresses the buyer's immediate identity question right at the start of the call.",
+                        "supporting_evidence": "Part of the Three-Part Framework for cold call openers."
+                    },
+                    {
+                        "recommendation": "Include at least one of the Three Ts: Trigger, Tension, or Trust.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It anchors the call in real buying signals and establishes credibility quickly.",
+                        "supporting_evidence": "Part of the Three-Part Framework for cold call openers."
+                    },
+                    {
+                        "recommendation": "Ask permission to continue instead of launching into a pitch.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It respects the prospect's time and avoids aggressive pitching.",
+                        "supporting_evidence": "Part of the Three-Part Framework and practical takeaways."
+                    },
+                    {
+                        "recommendation": "Use real buying signals and avoid generic introductions.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It prevents the call from sounding like a typical sales pitch.",
+                        "supporting_evidence": "Practical takeaways section."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Cold Call Opener Framework",
+                        "purpose": "To structure high-performing cold call openers using a repeatable format rather than a script.",
+                        "steps": [
+                            "Greeting (Answer 'Who are you?')",
+                            "Three Ts (Trigger, Tension, Trust - at least one)",
+                            "Permission (Ask permission to continue)"
+                        ]
+                    }
+                ],
+                "metrics": [],
+                "common_mistakes": [
+                    "Using generic introductions",
+                    "Launching directly into a pitch without asking permission"
+                ]
+            }
+        },
+        {
+            "filename": "03 - Modern Outbound Strategy.md",
+            "source_type": "LinkedIn",
+            "title": "Modern Outbound Strategy",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-05T18:54:08.219537",
+            "extracted": {
+                "summary": "Jason Bay explains that traditional outbound activity alone is no longer enough to generate pipeline. Modern outbound strategy requires combining excellent outbound execution—resulting in better conversations, conversion rates, and pipeline—with demand creation activities such as thought leadership, webinars, events, podcasts, partnerships, executive networking, and trigger-based prospecting.",
+                "key_topics": [
+                    "Prospecting",
+                    "Outbound Strategy",
+                    "Demand Generation"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Combine excellent outbound execution with demand generation activities like thought leadership, webinars, events, podcasts, partnerships, executive networking, and trigger-based prospecting.",
+                        "category": "Prospecting",
+                        "why_it_works": "Brand and distribution create leverage, and activity alone will not create pipeline.",
+                        "supporting_evidence": "There are only 2 ways to succeed at outbound: become exceptional at outbound (better conversations, conversion rates, and pipeline) or create demand."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Two Paths to Outbound Success",
+                        "purpose": "To outline the modern strategies required to succeed at outbound when traditional activity alone is insufficient.",
+                        "steps": [
+                            "Become exceptional at outbound to achieve better conversations, better conversion rates, and better pipeline.",
+                            "Create demand through thought leadership, webinars, events, podcasts, partnerships, executive networking, and trigger-based prospecting."
+                        ]
+                    }
+                ],
+                "metrics": [],
+                "common_mistakes": [
+                    "Relying solely on traditional outbound activity to create pipeline"
+                ]
+            }
+        },
+        {
+            "filename": "04 - Building an Outbound Organization.md",
+            "source_type": "LinkedIn",
+            "title": "Building an Outbound Organization",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-05T18:54:10.320483",
+            "extracted": {
+                "summary": "Building a successful outbound organization requires treating outbound as an organizational commitment rather than just an SDR initiative. It relies on leadership participation, manager buy-in, shared methodology, clear qualification criteria, strong offers, problem-centric messaging, high-quality data, continuous coaching, and sales math activity planning.",
+                "key_topics": [
+                    "Prospecting",
+                    "Messaging",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Commit to outbound as an organizational initiative involving leadership participation and front-line manager buy-in rather than leaving it solely to SDRs.",
+                        "category": "Other",
+                        "why_it_works": "Outbound transformation requires leadership and consistent reinforcement matters more than one-time training.",
+                        "supporting_evidence": "Successful outbound is an organizational commitment, not just an SDR initiative."
+                    },
+                    {
+                        "recommendation": "Plan activities using sales math.",
+                        "category": "Productivity",
+                        "why_it_works": "Activity planning using sales math ensures proper execution.",
+                        "supporting_evidence": "Activity planning using sales math is a requirement for building an outbound organization."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Outbound Organization Building Checklist",
+                        "purpose": "To build a scalable outbound sales organization.",
+                        "steps": [
+                            "Secure leadership participation",
+                            "Obtain front-line manager buy-in",
+                            "Implement a shared methodology",
+                            "Establish clear qualification criteria",
+                            "Create strong offers",
+                            "Develop problem-centric messaging",
+                            "Ensure high-quality data",
+                            "Provide continuous coaching",
+                            "Plan activities using sales math"
+                        ]
+                    }
+                ],
+                "metrics": [],
+                "common_mistakes": [
+                    "Treating outbound as just an SDR initiative instead of an organizational commitment",
+                    "Depending on one-time training instead of consistent reinforcement",
+                    "Expecting AI to replace execution"
+                ]
+            }
+        }
+    ]
+}
