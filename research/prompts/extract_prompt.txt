@@ -197,3 +197,25 @@ Every field in the output must be supported by explicit information from the sou
 
     "common_mistakes": []
 }
+
+IMPORTANT
+
+Return ONLY valid JSON.
+
+The response must be directly parsable using Python's json.loads().
+
+Do not use Markdown.
+
+Do not wrap the response inside ```json blocks.
+
+Do not include explanations before or after the JSON.
+
+Do not use bullet points (* or -) anywhere inside arrays.
+
+Every array must contain valid JSON objects or valid JSON strings only.
+
+The output will be parsed automatically by Python.
+
+If the output is not valid JSON, the entire extraction process will fail.
+
+Therefore ensure the response is syntactically valid JSON.

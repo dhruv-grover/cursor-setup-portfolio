@@ -1,0 +1,1004 @@
+{
+    "expert": "Donald Kelly",
+    "generated_at": "2026-08-06T00:58:38.155517",
+    "sources": [
+        {
+            "filename": "01 - The #1 Sales Pipeline Killer & How To Fix It ASAP! Donald Kelly.md",
+            "source_type": "YouTube",
+            "title": "The #1 Sales Pipeline Killer & How To Fix It ASAP! | Donald Kelly",
+            "published": "2024-10-07",
+            "url": "https://www.youtube.com/watch?v=u-N1zQAPkMU",
+            "processed": true,
+            "processed_at": "2026-08-06T00:58:43.135927",
+            "extracted": {
+                "summary": "This source teaches that the number one sales pipeline killer is stopping prospecting. To maintain a healthy pipeline and avoid revenue dips, sales professionals must consistently set aside daily dedicated time for prospecting, warm up leads via LinkedIn and email before calling, gamify outreach goals around meaningful conversations and appointments, and continuously generate gold-like flakes of pipeline opportunities rather than relying on closing alone.",
+                "key_topics": [
+                    "Prospecting",
+                    "Pipeline",
+                    "Cold Calling",
+                    "Cold Email",
+                    "Personalization",
+                    "Research",
+                    "Time Management",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Set aside dedicated calendar time for daily prospecting, aiming for at least two hours per day (e.g., one hour in the morning and one in the afternoon).",
+                        "category": "Productivity",
+                        "why_it_works": "Consistency prevents pipeline depletion and ensures a steady flow of opportunities, avoiding the revenue dips that occur when prospecting stops after closing deals.",
+                        "supporting_evidence": "Personal and client experience shows that easing off prospecting leads to empty pipelines when closed deals clear."
+                    },
+                    {
+                        "recommendation": "Label prospecting time blocks as green on your calendar to signify money-generating activities.",
+                        "category": "Productivity",
+                        "why_it_works": "It makes high-priority activities visually distinct and helps maintain discipline around execution.",
+                        "supporting_evidence": "The expert uses this exact system to ensure time is protected for revenue generation."
+                    },
+                    {
+                        "recommendation": "Perform quick 3x3 research (three things in three minutes) immediately before jumping on a phone call.",
+                        "category": "Research",
+                        "why_it_works": "It provides enough relevant context quickly without wasting valuable dedicated prospecting blocks on deep research.",
+                        "supporting_evidence": "Maximizes the efficiency of the calling window."
+                    },
+                    {
+                        "recommendation": "Warm up cold leads using Sales Navigator and initial emails via Apollo before making phone calls.",
+                        "category": "Cold Email",
+                        "why_it_works": "Calling prospects who have already opened emails or engaged on LinkedIn increases warmth and relevance, making calls more effective.",
+                        "supporting_evidence": "Allows calls to be made to individuals showing prior engagement rather than strictly cold contacts."
+                    },
+                    {
+                        "recommendation": "Gamify prospecting sessions by setting specific quantitative goals, such as achieving 3 to 5 meaningful conversations and at least 1 booked appointment per day.",
+                        "category": "Prospecting",
+                        "why_it_works": "Gamification drives focus and persistence, turning open-ended tasks into structured performance targets.",
+                        "supporting_evidence": "Helps secure meetings and extract valuable organizational intelligence."
+                    },
+                    {
+                        "recommendation": "Ask gatekeepers or receptionists targeted permission-based questions to gather intel (e.g., confirming the correct decision-maker, best contact times, preferred communication channels, or alternative internal referrals like Melinda).",
+                        "category": "Cold Calling",
+                        "why_it_works": "Even if the primary target is unavailable, gatekeepers provide valuable account intelligence that advances the deal.",
+                        "supporting_evidence": "Gathers specific operational details and alternate contacts to keep the sales process moving forward."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "3x3 Research Method",
+                        "purpose": "To quickly gather relevant prospect information right before a call without wasting dedicated prospecting time.",
+                        "steps": [
+                            "Find 3 things about the prospect.",
+                            "Spend a maximum of 3 minutes reviewing them.",
+                            "Immediately jump on the phone call."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Daily prospecting time",
+                        "value": "2 hours per day",
+                        "context": "Recommended split into 1 hour in the morning and 1 hour in the afternoon."
+                    },
+                    {
+                        "metric": "Meaningful conversation goal",
+                        "value": "3 to 5 per session",
+                        "context": "Target set during prospecting blocks to measure engagement and extract account intelligence."
+                    },
+                    {
+                        "metric": "Appointment booking goal",
+                        "value": "1 appointment per day",
+                        "context": "Benchmark for building a consistent and healthy sales pipeline."
+                    },
+                    {
+                        "metric": "Lost deal value example",
+                        "value": "30 to 40K",
+                        "context": "Example of a significant single deal that fell through due to an unrevealed decision-maker, emphasizing the need for pipeline buffer."
+                    }
+                ],
+                "common_mistakes": [
+                    {
+                        "mistake": "Stopping prospecting once current deals start closing and the pipeline looks healthy."
+                    },
+                    {
+                        "mistake": "Spending valuable daily prospecting time doing deep prospect research instead of executing outreach."
+                    },
+                    {
+                        "mistake": "Relying on a single large deal in the pipeline without maintaining backup opportunities."
+                    },
+                    {
+                        "mistake": "Counting a gatekeeper stating a contact is unavailable as a failed interaction rather than an opportunity to gather intelligence."
+                    }
+                ]
+            }
+        },
+        {
+            "filename": "02 - Your Cold Calling Script Is Killing Your Pipeline.md",
+            "source_type": "YouTube",
+            "title": "Your Cold Calling Script Is Killing Your Pipeline",
+            "published": "2025-11-17",
+            "url": "https://www.youtube.com/watch?v=OuCufgfDGZY",
+            "processed": true,
+            "processed_at": "2026-08-06T00:58:51.081603",
+            "extracted": {
+                "summary": "Donald Kelly interviews James Donaldson about how they achieved an 800% increase in booked meetings and 6xed pipeline for a client through cold calling. The conversation covers shifting SDR and leadership mindsets beyond black-and-white outcomes, adopting a structured and repeatable cold calling script, optimizing CRM structures to maintain clean view lists and proper lead statuses, and emphasizing consistent follow-ups and feedback loops.",
+                "key_topics": [
+                    "Cold Calling",
+                    "Pipeline",
+                    "Follow-up",
+                    "Messaging",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Shift the mindset from a black-and-white view of cold calling (meeting vs. no meeting) to embracing gray-area outcomes like future callbacks, referrals, and gathering context.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It allows sellers to build long-term relationships and capture prospects at the right time rather than just hoping to hit them on the exact right day with the right mood.",
+                        "supporting_evidence": "Helped achieve an 800% increase in meetings and 6xed pipeline for a key client."
+                    },
+                    {
+                        "recommendation": "Target a consistent effort over time by calling the same prospect roughly 12 to 15 times across a 3-month period using varied numbers, times, and weeks.",
+                        "category": "Cold Calling",
+                        "why_it_works": "Consistent effort over time builds familiarity and catches prospects when their needs align with your solution.",
+                        "supporting_evidence": "Ensures reps avoid the spray-and-pray approach and gives individual prospects enough effort."
+                    },
+                    {
+                        "recommendation": "Restructure CRM contact-level statuses and timestamps so that every conversation places the prospect into the right window for follow-up rather than relying on a big red list of unreturned tasks.",
+                        "category": "Productivity",
+                        "why_it_works": "It prevents tasks from being pushed indefinitely and creates a compound effect where half of future conversations come from people already spoken to.",
+                        "supporting_evidence": "Recharging CRM contact level statuses and timestamps creates a compound effect on pipeline generation."
+                    },
+                    {
+                        "recommendation": "Structure cold call scripts sequentially: introduction, permission to speak, the problems solved, who you solve them for, a brief 1-sentence description, and an explicit closing question asking if it is relevant enough to put time aside.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It signals your intent clearly and invites the prospect into a two-way conversation without overwhelming them with a full pitch.",
+                        "supporting_evidence": "Gets you into a good two-way conversation nine times out of ten."
+                    },
+                    {
+                        "recommendation": "Optimize your CRM list view so that accounts, contact data, and notes are all visible on the same tab to minimize clicks between dials.",
+                        "category": "Productivity",
+                        "why_it_works": "It reduces friction, increases focus and confidence in the list, and allows reps to log notes and update statuses quickly.",
+                        "supporting_evidence": "Reduces the number of clicks between dials and supports consistent outbound execution."
+                    },
+                    {
+                        "recommendation": "Chunk database lists into manageable batches of 100 accounts at a time before giving reps more data.",
+                        "category": "Prospecting",
+                        "why_it_works": "It avoids spray-and-pray behavior and ensures the team executes consistent work into a specific list.",
+                        "supporting_evidence": "Helps avoid spray-and-pray approaches across massive databases."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Sequential Cold Call Structure",
+                        "purpose": "To guide cold call conversations naturally and secure meeting commitments without overwhelming the prospect.",
+                        "steps": [
+                            "Introduction and permission to speak",
+                            "Mention problems solved and target audience to spark curiosity",
+                            "Deliver a brief one-sentence value description",
+                            "Ask an intent-signaling closing question to see if it is relevant and worth putting time aside"
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Increase in booked meetings",
+                        "value": "800%",
+                        "context": "Achieved by a client utilizing James Donaldson's cold outbound methodology."
+                    },
+                    {
+                        "metric": "Pipeline growth",
+                        "value": "6x",
+                        "context": "Pipeline growth achieved entirely through cold calling."
+                    },
+                    {
+                        "metric": "Target dials per prospect",
+                        "value": "12 to 15 times",
+                        "context": "Recommended dial frequency across a 3-month period."
+                    }
+                ],
+                "common_mistakes": [
+                    "Viewing cold calling as a black-and-white outcome where you either book a meeting immediately or abandon the prospect.",
+                    "Using a spray-and-pray approach across massive target account lists without measuring dial volume per individual prospect.",
+                    "Relying solely on CRM task lists that result in endless rescheduling of unreturned calls.",
+                    "Panicking upon hitting an automated voicemail (like Apple's voicemail) and reciting a rushed, generic pitch instead of leading with brevity and value.",
+                    "Junior sellers sharing too much information all at once due to a scarcity mindset out of fear that the prospect will hang up."
+                ]
+            }
+        },
+        {
+            "filename": "03 - I'm Running Out of Time & My Pipeline Is Weak Donald Kelly.md",
+            "source_type": "YouTube",
+            "title": "I'm Running Out of Time & My Pipeline Is Weak | Donald Kelly",
+            "published": "2026-02-19",
+            "url": "https://www.youtube.com/watch?v=Ix13D3pSdM4",
+            "processed": true,
+            "processed_at": "2026-08-06T00:58:58.877355",
+            "extracted": {
+                "summary": "This source teaches sales representatives how to overcome an unproductive routine and a weak pipeline by shifting their mindset to act like business owners, prioritizing sales and prospecting activities during prime time, minimizing non-essential distractions, and tracking daily outreach metrics to reverse-engineer success.",
+                "key_topics": [
+                    "Prospecting",
+                    "Pipeline",
+                    "Productivity",
+                    "Time Management",
+                    "ICP"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Think of your sales territory like you are the owner of your own business or franchise.",
+                        "category": "Productivity",
+                        "why_it_works": "It changes your perspective and behavior, making you treat the territory with higher stakes so you drive more selling activities and avoid distractions.",
+                        "supporting_evidence": "Once Donald Kelly changed his perspective to think like a franchisee who controlled his territory, he started behaving differently and driving better results."
+                    },
+                    {
+                        "recommendation": "Schedule prospecting on your calendar every single day to constantly feed the pipeline.",
+                        "category": "Prospecting",
+                        "why_it_works": "Failing to discipline yourself to prospect daily leads to an inconsistent and weak pipeline over the next several weeks.",
+                        "supporting_evidence": "Donald Kelly notes that skipping prospecting results in a meager pipeline over the following couple of weeks due to not feeding the beast."
+                    },
+                    {
+                        "recommendation": "Color-code your calendar to visually separate money-generating sales activities from other tasks.",
+                        "category": "Time Management",
+                        "why_it_works": "It allows you to look at your calendar at a glance to see if you are doing things that will help your future self succeed.",
+                        "supporting_evidence": "Donald Kelly uses light green for new business development activities and dark green for client meetings, letting him instantly spot if his schedule supports success."
+                    },
+                    {
+                        "recommendation": "Move non-essential activities like administrative reporting and laundry out of your prime working hours and into your downtime or the last 30 minutes of your day.",
+                        "category": "Time Management",
+                        "why_it_works": "It prevents non-essential tasks from outbeating essential selling activities during your peak energy windows.",
+                        "supporting_evidence": "Pushing reports and distractions to downtime windows stops non-essential tasks from causing pipeline inconsistency."
+                    },
+                    {
+                        "recommendation": "Track daily outreach metrics and performance ratios to reverse-engineer the activity volume needed to hit your targets.",
+                        "category": "Prospecting",
+                        "why_it_works": "It removes complication by clearly showing how many daily calls, outreach efforts, or LinkedIn actions are required to generate conversations, appointments, and opportunities.",
+                        "supporting_evidence": "Using a tracker shows you ratios (e.g., specific numbers of outreach activities leading to conversations and appointments) so you know exactly what volume to put in daily."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "CEO Territory Franchise Framework",
+                        "purpose": "To shift a sales rep's mindset from a passive employee to an active business owner responsible for territory revenue.",
+                        "steps": [
+                            "Treat your assigned territory as your own independent franchise or business.",
+                            "Recognize that your company provides the tools, software, tech, and fulfillment support while you control execution.",
+                            "Prioritize high-value selling activities during prime hours as if you had personally invested significant capital into the territory."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Selling time vs. non-selling time",
+                        "value": "40% vs 60%",
+                        "context": "How sales reps spend their time during an average work week (salesforce state of sales data cited by the expert), where 40% represents selling activities and 60% represents non-selling activities."
+                    },
+                    {
+                        "metric": "Customer meetings / selling time",
+                        "value": "22%",
+                        "context": "Percentage of an average work week spent meeting with customers."
+                    },
+                    {
+                        "metric": "Prospecting",
+                        "value": "18%",
+                        "context": "Percentage of an average work week spent generating net new pipeline."
+                    },
+                    {
+                        "metric": "Creating quotes / proposals",
+                        "value": "17%",
+                        "context": "Percentage of an average work week spent creating quotes or proposals depending on the industry."
+                    },
+                    {
+                        "metric": "Planning",
+                        "value": "16%",
+                        "context": "Percentage of an average work week spent planning."
+                    },
+                    {
+                        "metric": "Manual data entry",
+                        "value": "13%",
+                        "context": "Percentage of an average work week spent on manual data entry."
+                    },
+                    {
+                        "metric": "Updating CRM",
+                        "value": "13%",
+                        "context": "Percentage of an average work week spent updating the CRM."
+                    },
+                    {
+                        "metric": "Training",
+                        "value": "11%",
+                        "context": "Percentage of an average work week spent on training."
+                    },
+                    {
+                        "metric": "Other activities",
+                        "value": "3%",
+                        "context": "Percentage of an average work week spent on other tasks."
+                    }
+                ],
+                "common_mistakes": [
+                    "Getting distracted by non-essential tasks like household chores during work hours",
+                    "Failing to discipline oneself to do prospecting every single day",
+                    "Allowing non-essential activities to outbeat essential selling activities during prime time",
+                    "Doing administrative tasks and manager reports during prime selling windows"
+                ]
+            }
+        },
+        {
+            "filename": "04 - The 3 Types of Cold Emails That Are Landing Meetings in 2025 Donald Kelly.md",
+            "source_type": "YouTube",
+            "title": "The 3 Types of Cold Emails That Are Landing Meetings in 2025 | Donald Kelly",
+            "published": "2025-05-19",
+            "url": "https://www.youtube.com/watch?v=YUpUsE6VOto",
+            "processed": true,
+            "processed_at": "2026-08-06T00:59:05.398485",
+            "extracted": {
+                "summary": "Donald Kelly explains three distinct buckets of cold emails used to land meetings in 2025: probing emails, relevant emails (at scale or precise using intel), and referral emails (internal or external). He discusses the effectiveness of each approach in light of prospects receiving 100 to 200 emails per day, highlighting that referral and precise relevant emails yield better response rates compared to generic probing emails.",
+                "key_topics": [
+                    "Cold Email",
+                    "Personalization",
+                    "Prospecting",
+                    "ICP"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Use LinkedIn Sales Navigator to search for past customers or contacts connected to specific roles like customer service directors to secure direct referrals.",
+                        "category": "Prospecting",
+                        "why_it_works": "Direct referrals from trusted contacts build immediate trust and result in a much higher response rate.",
+                        "supporting_evidence": "Direct referral emails get a way better response rate compared to other types of cold outreach."
+                    },
+                    {
+                        "recommendation": "Identify organizational tech stacks and associated industry-specific challenges using web tools or sales navigator to run relevant email campaigns at scale.",
+                        "category": "Messaging",
+                        "why_it_works": "Speaking directly to a known, specific problem faced by a particular software user or industry makes the email relevant rather than wishy-washy.",
+                        "supporting_evidence": "Relevant emails tied to triggers and specific industry problems perform better than generic probing emails."
+                    },
+                    {
+                        "recommendation": "Call into target accounts and speak with lower-level end users or employees to gather specific intel on operational challenges before emailing decision-makers.",
+                        "category": "Research",
+                        "why_it_works": "Internal intel allows you to customize your messaging with precise details like retention rates or specific feature pain points.",
+                        "supporting_evidence": "Precise relevant emails based on gathered intel result in a greater percentage-wise outcome for appointments and conversations."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Three-Bucket Cold Email Strategy",
+                        "purpose": "To categorize and improve cold email outreach strategies based on the depth of knowledge about the prospect.",
+                        "steps": [
+                            "Probing email: Send broad outreach to the ICP when you do not know if they have a specific problem.",
+                            "Relevant email: Send targeted messages based on tech stack triggers, industry problems (at scale), or specific internal intel gathered from low-level employees (precise).",
+                            "Referral email: Leverage internal sources, previous conversations, or direct introductions from past customers and network contacts."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Daily emails received by prospects",
+                        "value": "100 to 200 emails per day",
+                        "context": "Counting work emails, personal emails, internal team communications, and spam/junk folders."
+                    },
+                    {
+                        "metric": "Generous reply rate for probing emails",
+                        "value": "3%",
+                        "context": "Estimated reply rate when sending generic probing emails to a cold list."
+                    }
+                ],
+                "common_mistakes": [
+                    "Relying entirely on generic probing emails without knowing if the prospect has a specific problem.",
+                    "Continuously increasing the volume of generic automated emails, which annoys prospects and leads to being marked as spam or seeing decreasing returns over time."
+                ]
+            }
+        },
+        {
+            "filename": "05 - Three Unconventional Prospecting Methods That Are Making A Come Back Donald.md",
+            "source_type": "YouTube",
+            "title": "Three Unconventional Prospecting Methods That Are Making A Come Back | Donald Kelly",
+            "published": "2025-09-09",
+            "url": "https://www.youtube.com/watch?v=WD8W0KF8lPU",
+            "processed": true,
+            "processed_at": "2026-08-06T00:59:11.691136",
+            "extracted": {
+                "summary": "Donald Kelly discusses three unconventional prospecting methods making a comeback due to buyer distrust caused by excessive AI and automation noise in cold outreach: industry trade shows and associations, referrals, and channel partners. He emphasizes combining these trust-building strategies with traditional cold outreach methods.",
+                "key_topics": [
+                    "Prospecting",
+                    "Cold Email",
+                    "Cold Calling",
+                    "Personalization",
+                    "AI"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Leverage industry trade shows, associations, and local groups to connect with prospects and build trust.",
+                        "category": "Prospecting",
+                        "why_it_works": "Buyers suffer from outreach fatigue due to AI and automation, driving them toward trusted sources and collective industry groups where insights are validated.",
+                        "supporting_evidence": "Industry events and associations provide direct access to decision-makers (like marketing leaders in manufacturing) in an environment built on trust."
+                    },
+                    {
+                        "recommendation": "Pre-book appointments before attending a trade show by connecting with attendees and event organizers via LinkedIn Sales Navigator and hashtags.",
+                        "category": "Prospecting",
+                        "why_it_works": "Securing meetings beforehand maximizes the ROI of attending the event and puts you directly in front of targeted prospects.",
+                        "supporting_evidence": "Getting 10 appointments before a trade show or conference works heavily in your favor."
+                    },
+                    {
+                        "recommendation": "Actively ask customers and network connections for referrals by identifying mutual first-degree connections on LinkedIn.",
+                        "category": "Prospecting",
+                        "why_it_works": "People enjoy introducing others and feel a sense of support and importance, while buyers prefer working with vendors recommended by trusted sources.",
+                        "supporting_evidence": "Nine out of 10 prospects are willing to give referrals, but only 11% of sellers ask for them."
+                    },
+                    {
+                        "recommendation": "Partner with channel partners or affiliates and offer them high commission percentages (e.g., 20-30%) as an alternative to traditional marketing spend.",
+                        "category": "Prospecting",
+                        "why_it_works": "Channel partners have direct access to the ears of ideal customers, and higher payouts incentivize them to deliver quality referrals, effectively replacing paid marketing costs.",
+                        "supporting_evidence": "Paying a stronger percentage leverages your marketing budget without spending upfront capital, yielding extreme benefits and results."
+                    }
+                ],
+                "frameworks": [],
+                "metrics": [
+                    {
+                        "metric": "Prospect referral willingness",
+                        "value": "9 out of 10",
+                        "context": "Proportion of prospects who are willing to give referrals."
+                    },
+                    {
+                        "metric": "Seller referral asking rate",
+                        "value": "11%",
+                        "context": "Percentage of sellers who actually ask their prospects for referrals."
+                    }
+                ],
+                "common_mistakes": [
+                    "Relying solely on blasting automated inmails, email sequences to large lists, and autodialer cold calling while ignoring trust-based prospecting channels.",
+                    "Attending trade shows without pre-planning or expecting physical presence alone to instantly build trust."
+                ]
+            }
+        },
+        {
+            "filename": "06 - TSE Cold Call vs. Cold Email Which One Actually Works in 2025 Matt Tharp.md",
+            "source_type": "YouTube",
+            "title": "TSE Cold Call vs. Cold Email: Which One Actually Works in 2025? | Matt Tharp",
+            "published": "2025-07-15",
+            "url": "https://www.youtube.com/watch?v=CrHZBmjVsaY",
+            "processed": true,
+            "processed_at": "2026-08-06T00:59:19.027755",
+            "extracted": {
+                "summary": "This source discusses the effectiveness of cold outreach channels in 2025, comparing cold calling and cold email. Matt Tharp, CEO of Hunter.io, and host Donald Kelly explain why decision-makers increasingly prefer cold email over cold calling due to screening technologies and efficiency. They share actionable strategies for list building, maintaining relevance, list segmentation, crafting concise problem-oriented messaging, and treating cold emails as brand impressions rather than trying to close a deal on the first touch.",
+                "key_topics": [
+                    "Cold Email",
+                    "Cold Calling",
+                    "Messaging",
+                    "Personalization",
+                    "ICP",
+                    "Prospecting"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Keep cold email lists small, roughly around 100 people.",
+                        "category": "Cold Email",
+                        "why_it_works": "List performance drops by almost half if the audience size exceeds 100 people, as keeping lists small allows for better tailoring and relevance.",
+                        "supporting_evidence": "Performance drops significantly when a list goes above 100 people, and success comes down to relevance and personalization."
+                    },
+                    {
+                        "recommendation": "Focus the cold email message on one single problem that the buyer cares about.",
+                        "category": "Messaging",
+                        "why_it_works": "Listing multiple problems and calls to action makes the email convoluted and hard for busy prospects to process.",
+                        "supporting_evidence": "Successful emails are concise (e.g., under 40 words) and directly address a single known pain point, which makes it easy for a buyer to click or reply."
+                    },
+                    {
+                        "recommendation": "Tailor the cold email message tone and structure to the specific role of the recipient.",
+                        "category": "Messaging",
+                        "why_it_works": "Different buyer personas prefer different communication styles; for example, CEOs and CFOs prefer direct, simple, and straightforward messages, whereas mid-sized company marketers respond better to personality and cleverness.",
+                        "supporting_evidence": "When reviewing failed campaigns, mismatched messaging styles for specific audiences are a primary reason for low performance."
+                    },
+                    {
+                        "recommendation": "Avoid using generic personalization variables like inserting a prospect's job title just to fake personalization.",
+                        "category": "Personalization",
+                        "why_it_works": "Decision-makers do not need to be told their own title; they care about whether the sender understands the specific problems they face.",
+                        "supporting_evidence": "Prospects recognize fake personalization tools; demonstrating an understanding of their operational challenges is what actually cuts through."
+                    },
+                    {
+                        "recommendation": "Use a secondary, recognizable domain (like gethunter.io) for cold email campaigns instead of burning the primary domain.",
+                        "category": "Cold Email",
+                        "why_it_works": "It protects the main company domain infrastructure while still establishing initial brand credibility when recipients check the sender's URL.",
+                        "supporting_evidence": "Recipients click sender URLs to verify who is emailing, and a recognized sub-domain or redirected domain builds quick trust."
+                    }
+                ],
+                "frameworks": [],
+                "metrics": [
+                    {
+                        "metric": "global business decision-maker preference for cold email vs. cold calling",
+                        "value": "61% prefer cold email; less than 10% prefer cold calling",
+                        "context": "Based on a survey of about 200 business decision-makers worldwide conducted by Hunter."
+                    },
+                    {
+                        "metric": "US market business decision-maker preference for cold email",
+                        "value": "71%",
+                        "context": "Based on a survey of business decision-makers in the US market."
+                    },
+                    {
+                        "metric": "US market business decision-maker preference for LinkedIn outreach",
+                        "value": "29%",
+                        "context": "Ranked second behind cold email in US decision-maker outreach channel preferences."
+                    }
+                ],
+                "common_mistakes": [
+                    "Relying heavily on cold calling when buyer infrastructure and screening technologies (like mobile AI and call screeners) are working against it.",
+                    "Targeting too large of an audience list (above 100 people) in a single cold email campaign.",
+                    "Trying to close the entire deal or say too much in the very first cold email instead of aiming to start a conversation.",
+                    "Using overly playful or 'gotcha' subject lines that trick prospects into opening without establishing actual problem relevance or credibility.",
+                    "Jamming generic personalization variables (like job titles) into the first message under the false assumption that it constitutes true personalization.",
+                    "Rushing the cadence by dropping or abandoning prospects after just one week instead of pacing touchpoints and building a brand impression."
+                ]
+            }
+        },
+        {
+            "filename": "07 - B2B Salespeople Are Doing This Wrong B2C Has the Answer.md",
+            "source_type": "YouTube",
+            "title": "B2B Salespeople Are Doing This Wrong | B2C Has the Answer",
+            "published": "2025-12-02",
+            "url": "https://www.youtube.com/watch?v=yrPavUsyCLo",
+            "processed": true,
+            "processed_at": "2026-08-06T00:59:26.349615",
+            "extracted": {
+                "summary": "Donald Kelly and guest Cam Dani discuss how B2B salespeople can apply B2C sales and marketing strategies—such as pre-qualifying prospects, utilizing video sales letters (VSLs), asking direct emotional questions like the 'doubt question', and being authentic or 'not a culture fit'—to fill pipelines and close deals more effectively.",
+                "key_topics": [
+                    "Prospecting",
+                    "ICP",
+                    "Messaging",
+                    "Discovery",
+                    "Objection Handling",
+                    "AI"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Ask the doubt question during sales calls to uncover the prospect's real motivation and address risks.",
+                        "category": "Discovery",
+                        "why_it_works": "It targets emotional drivers and forces prospects to vocalize why they are actually on the call, reminding them of the problems caused by status quo behavior.",
+                        "supporting_evidence": "Prospects often forget their exact pain points amidst busy schedules; getting them to admit out loud that they need a solution uncovers true intent."
+                    },
+                    {
+                        "recommendation": "Implement a pre-call framing process using video sales letters (VSLs) and upfront resources so prospects conduct due diligence before meeting.",
+                        "category": "Messaging",
+                        "why_it_works": "It ensures prospects arrive on calls already understanding your results and knowing if they want to work with you, cutting down unnecessary discovery time.",
+                        "supporting_evidence": "Cam Dani built a $100,000/month business using a funnel where prospects view results and video assets prior to booking."
+                    },
+                    {
+                        "recommendation": "Qualify prospects financially and operationally through automated chat or setter processes prior to scheduling sales calls.",
+                        "category": "Prospecting",
+                        "why_it_works": "It eliminates tire kickers and prevents awkward budget conversations live on a demo call.",
+                        "supporting_evidence": "No one with the proper budget is turned off by clear financial parameters if they genuinely meet them."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "B2C-Inspired B2B Funnel Process",
+                        "purpose": "To attract, pre-frame, and qualify high-level buyers efficiently before a sales call.",
+                        "steps": [
+                            "Run video ads on targeted platforms (such as Instagram) calling out the specific audience and showing proven results.",
+                            "Engage interested prospects through a setter process (via DMs) to immediately check financial and operational fit.",
+                            "Require prospects to review a video sales letter (VSL) and pre-call resources to complete their due diligence before meeting.",
+                            "Conduct a streamlined sales call with a prospect who is already pre-framed and ready to buy."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Decision maker (S3) to close rate",
+                        "value": "85%",
+                        "context": "Achieved at Cam's last tech company when decision makers were actually involved in the process, proving they are serious buyers."
+                    },
+                    {
+                        "metric": "Return on ad spend (ROAS)",
+                        "value": "80K revenue from $1,500 monthly ad spend",
+                        "context": "Cam's first month running meta ads spending $50 a day while utilizing preframed prospects and high-ticket pricing."
+                    },
+                    {
+                        "metric": "Percentage of companies evaluating multiple vendors",
+                        "value": "98%",
+                        "context": "The proportion of companies that evaluate at least three (and up to twelve) different options when looking for a solution."
+                    }
+                ],
+                "common_mistakes": [
+                    "Selling enterprise products to the mid-market or selling nice-to-haves trying to force them into must-haves.",
+                    "Being overly polite, corporate, and dancing around the conversation instead of practicing direct selling.",
+                    "Hiding or avoiding discussions about competitors because of fear that prospects will choose them.",
+                    "Getting on discovery calls without knowing a prospect's budget or requiring them to fill out qualifying information on calendar forms.",
+                    "Relying heavily on manual cold-calling for buyer personas (like HR professionals) who do not answer the phone."
+                ]
+            }
+        },
+        {
+            "filename": "08 - Is AI Killing The SDR Role Kristie Jones, BJ Allen, and Donald Kelly.md",
+            "source_type": "YouTube",
+            "title": "Is AI Killing The SDR Role? | Kristie Jones, BJ Allen, and Donald Kelly",
+            "published": "2026-02-06",
+            "url": "https://www.youtube.com/watch?v=nlR1d8jGWtU",
+            "processed": true,
+            "processed_at": "2026-08-06T00:59:32.995859",
+            "extracted": {
+                "summary": "This source discusses the evolution of the SDR and BDR roles in B2B SaaS in the age of AI. It explores how buyers are self-educating via AI and web resources, shifting the sales process and forcing companies to ungate content. The expert advises sales leaders and educators to shift away from basic outbound scripts and dialer training, and instead focus on soft skills like trust-building, critical thinking, use cases, product knowledge, and deep collaboration with marketing.",
+                "key_topics": [
+                    "AI",
+                    "ICP",
+                    "Prospecting",
+                    "Messaging",
+                    "Discovery",
+                    "Objection Handling",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Formalize step-by-step instructions across all sales processes—from prospecting to closing and handoff to customer success—before implementing AI tools.",
+                        "category": "AI",
+                        "why_it_works": "AI cannot improve broken, half-baked, or gut-driven processes and will simply add more chaos if built on unformalized workflows.",
+                        "supporting_evidence": "Helping companies go from $1M to $5M by formalizing processes because bringing AI into unformalized processes adds chaos."
+                    },
+                    {
+                        "recommendation": "Ungate website content and act as an educator, providing comprehensive information directly to buyers.",
+                        "category": "Other",
+                        "why_it_works": "Buyers want to educate themselves and compare companies independently using AI and web resources without jumping through hoops like mandatory 30-minute discovery calls just to see a demo.",
+                        "supporting_evidence": "Attendees of six conferences observed that buyers get information independently; gated content irritates buyers."
+                    },
+                    {
+                        "recommendation": "Lean into the art of sales by developing soft skills, including trust-building, negotiation, objection handling, product knowledge, and industry expertise.",
+                        "category": "Other",
+                        "why_it_works": "Buyers reach out to sellers much later in the buying cycle (often when down to the final three options), requiring reps to build trust rapidly and handle objections on the fly.",
+                        "supporting_evidence": "Sellers will need top-tier soft skills to succeed when buyers arrive 80% through the cycle."
+                    },
+                    {
+                        "recommendation": "Integrate marketing and sales closely to build content, answer key use cases, and feed detailed objection-handling data into AI and FAQ pages.",
+                        "category": "Other",
+                        "why_it_works": "Buyers use AI and search engines to research companies and evaluate solutions based on specific problems, requiring companies to provide precise answers and differentiators.",
+                        "supporting_evidence": "Feed pages of objections into tools like Claude to turn them into FAQ pages and ensure marketing answers every question on the website."
+                    }
+                ],
+                "frameworks": [],
+                "metrics": [],
+                "common_mistakes": [
+                    "Relying on broken or half-baked processes when introducing AI tools",
+                    "Gating website content and forcing buyers through unnecessary introductory hoops like mandatory initial discovery calls before showing product information",
+                    "Treating entry-level sales training purely as a hunter/dialer/caller role focused on rigid scripts and sequences",
+                    "Relying on generic email templates and voicemails instead of customized, signal-driven approaches"
+                ]
+            }
+        },
+        {
+            "filename": "09 - The Biggest Reason Why Your Sales Pipeline Is Not Converting As It Should.md",
+            "source_type": "YouTube",
+            "title": "The Biggest Reason Why Your Sales Pipeline Is Not Converting As It Should | Gearoid Cox",
+            "published": "2026-05-16",
+            "url": "https://www.youtube.com/watch?v=bB2cyy40XV4",
+            "processed": true,
+            "processed_at": "2026-08-06T00:59:40.668837",
+            "extracted": {
+                "summary": "This source teaches how to diagnose and fix broken B2B sales pipelines by focusing on sales fundamentals, rigorous deal qualification, and truthful CRM data rather than relying purely on AI-driven volume. Geroid Cox explains how to align outreach with the buyer's actual journey, eliminate dead deals, and adopt a consultative mindset to build genuine trust.",
+                "key_topics": [
+                    "Pipeline",
+                    "CRM",
+                    "Qualification",
+                    "ICP",
+                    "AI",
+                    "Discovery",
+                    "Messaging",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Establish real, mandatory criteria that deals must match before moving to the next stage in the CRM.",
+                        "category": "Prospecting",
+                        "why_it_works": "It prevents dead deals from lingering indefinitely in stages like 'meeting booked' and ensures that sales data reflects reality for accurate forecasting.",
+                        "supporting_evidence": "Many CRMs have 90% of deals stuck in a single stage for too long, completely distorting the pipeline and making forecasting impossible."
+                    },
+                    {
+                        "recommendation": "Separate leads originating from different channels (such as marketing content, lead magnets, webinars, and outbound) into distinct funnels or pipelines.",
+                        "category": "ICP",
+                        "why_it_works": "Different leads reach out for different reasons and require tailored treatments and paths rather than being lumped together incorrectly.",
+                        "supporting_evidence": "Earlier-stage companies often dump every lead into one place, making it almost impossible to teach salespeople how to move them effectively."
+                    },
+                    {
+                        "recommendation": "Ask probing questions during early outreach and discovery instead of rushing directly to book meetings.",
+                        "category": "Discovery",
+                        "why_it_works": "It builds trust and qualifies prospects effectively, resulting in a smaller number of high-quality meetings rather than hundreds of unqualified ones.",
+                        "supporting_evidence": "Focusing on quality over quantity prevents wasting account executives' time and avoids discovering fundamental mistakes months into a sales cycle."
+                    },
+                    {
+                        "recommendation": "Proactively address buyer's remorse near the end of the sales cycle by explicitly telling prospects what happens if things go wrong and designating yourself as their single point of contact.",
+                        "category": "Objection Handling",
+                        "why_it_works": "It gives a path for the buyer's hesitant thoughts, reassuring them that they have a support mechanism if the solution does not work out as planned.",
+                        "supporting_evidence": "Adding this single statement to consulting sales scripts instantly and permanently increased buyer conversion rates."
+                    },
+                    {
+                        "recommendation": "Open up your CRM every morning and ruthlessly remove or update deals that have not had recent contact or have been repeatedly rescheduled.",
+                        "category": "Productivity",
+                        "why_it_works": "It ensures you are focusing your time on near-term, medium-term, and long-term actions that can actually close instead of working on dead leads.",
+                        "supporting_evidence": "The vast majority of CRMs contain 30% to 50% dead deals that will never close and should not be concentrated on."
+                    },
+                    {
+                        "recommendation": "Push your qualification questioning deep enough until the prospect responds with 'I don't know.'",
+                        "category": "Discovery",
+                        "why_it_works": "It ensures you have uncovered the full picture and possess a thorough understanding of the prospect's problem and environment.",
+                        "supporting_evidence": "Salespeople often make the mistake of hearing an answer they like and moving on too quickly without getting the complete context."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Three Trust Buckets",
+                        "purpose": "To evaluate and establish the core pillars of buyer confidence required to close a sale.",
+                        "steps": [
+                            "Determine if the buyer trusts the individual salesperson they are speaking to.",
+                            "Determine if the buyer trusts the brand selling the solution.",
+                            "Verify whether the buyer believes the offering is a legitimate solution to their specific problem."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Stuck deals in CRM",
+                        "value": "90%",
+                        "context": "Percentage of deals found stuck in a specific stage in broken sales systems that do not reflect reality."
+                    },
+                    {
+                        "metric": "Unrealistic CRM pipeline volume",
+                        "value": "30% to 50%",
+                        "context": "Proportion of items found in the vast majority of client CRMs that are not deals that will close."
+                    }
+                ],
+                "common_mistakes": [
+                    "Overcompensating with AI and skipping sales fundamentals like proper qualification.",
+                    "Using old-school 'spray and pray' high-volume outreach tactics instead of targeting qualified buyers.",
+                    "Rushing prospects through pipeline stages without hitting key developmental checkpoints.",
+                    "Failing to share relevant case studies or assets proactively until explicitly asked by the buyer.",
+                    "Revisiting only a broken script's 10% failure point repeatedly without evaluating the broader buyer perspective."
+                ]
+            }
+        },
+        {
+            "filename": "10 - The Committee Buying Problem Nobody's Talking About.md",
+            "source_type": "YouTube",
+            "title": "The Committee Buying Problem Nobody's Talking About",
+            "published": "2025-11-27",
+            "url": "https://www.youtube.com/watch?v=94ZC1eXUciY",
+            "processed": true,
+            "processed_at": "2026-08-06T00:59:48.510735",
+            "extracted": {
+                "summary": "This source explains why the single-point sale is dead and how B2B sales teams must adapt to modern buying committees. Experts Donald Kelly and Katherine Oliver discuss how sellers often fall into lazy habits, such as relying solely on one contact or a single communication channel like email. They outline actionable strategies including account mapping early in the process, tailoring messaging to individual committee members, and combining multiple channels to build trust and pipeline.",
+                "key_topics": [
+                    "Prospecting",
+                    "ICP",
+                    "Messaging",
+                    "Cold Calling",
+                    "Cold Email",
+                    "Personalization",
+                    "Follow-up"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Build ground swell by talking to people who actually use your product and experience practical problems before pitching to management.",
+                        "category": "Prospecting",
+                        "why_it_works": "End-users can provide ammunition and information about daily challenges and internal pain points, which you can then leverage when speaking to their managers and budget holders.",
+                        "supporting_evidence": "Sellers who only talk to one person run into a wall; deals often stumble at the final hurdle because the CFO was not aware of the pain or budget."
+                    },
+                    {
+                        "recommendation": "Tailor your messaging to address what matters most to each individual stakeholder in a buying committee.",
+                        "category": "Messaging",
+                        "why_it_works": "Different roles care about different outcomes (e.g., CFOs care about financial impact, CROs care about revenue, end-users care about daily workflow efficiencies).",
+                        "supporting_evidence": "Buyers are more likely to take initiatives forward if the message speaks directly to their personal or departmental responsibilities rather than generic company-wide benefits."
+                    },
+                    {
+                        "recommendation": "Use a coherent combination of communication channels rather than relying on a single channel like email.",
+                        "category": "Cold Email",
+                        "why_it_works": "Relying 90% on email often lands messages in the spam box where they get deleted, whereas mixing phone, social channels, and voicemail helps establish trust and recognition.",
+                        "supporting_evidence": "Data shows it takes more than 11 attempts to get a hold of someone, and calling remains one of the most successful ways to book meetings."
+                    },
+                    {
+                        "recommendation": "Vary your calling times instead of sticking to rigid, daily call blocks.",
+                        "category": "Cold Calling",
+                        "why_it_works": "Rigid call schedules (like calling every day from 9 to 10) will fail if your prospect has standing meetings during those exact hours.",
+                        "supporting_evidence": "Sellers learn the hard way that static scheduling prevents them from ever reaching prospects who have routine conflicting meetings."
+                    },
+                    {
+                        "recommendation": "Ask for permission to send a text or use alternative communication methods like WhatsApp when appropriate for the region.",
+                        "category": "Follow-up",
+                        "why_it_works": "It allows you to confirm arrangements or stay in touch through channels where buyers are responsive, provided you adapt to regional norms.",
+                        "supporting_evidence": "Successful reps use text messaging or platforms like WhatsApp or Facebook depending on regional business practices."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Committee Selling Strategy",
+                        "purpose": "To avoid single-point sales failures and successfully navigate multi-buyer enterprise and mid-market deals.",
+                        "steps": [
+                            "Perform account mapping to get into the account early.",
+                            "Engage ground-level users to validate pain points and gather internal intel.",
+                            "Escalate the validated pain to managers, department heads, and budget holders like the CFO.",
+                            "Tailor individual messaging to each stakeholder's specific concerns.",
+                            "Utilize multi-channel outreach combining phone, social, and email."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Stalled pipeline single-contact rate",
+                        "value": "More than 80%",
+                        "context": "Analysis of pipeline deals showing that over 80% of stalled deals only had one person attached to them in the system."
+                    },
+                    {
+                        "metric": "Pipeline two-contact rate",
+                        "value": "More than 50%",
+                        "context": "Analysis of pipeline deals showing that more than 50% of deals had only two people attached."
+                    },
+                    {
+                        "metric": "Outreach attempts required",
+                        "value": "More than 11 time attempts",
+                        "context": "Data showing how many attempts it typically takes to get hold of a prospect."
+                    }
+                ],
+                "common_mistakes": [
+                    "Relying on a single point of sale or trying to win deals by talking to only one person.",
+                    "Falling into lazy selling habits by refusing to change old methods that worked 10 years ago.",
+                    "Assuming that talking to 20 people is always required for small deals, or failing to involve multiple functions for large enterprise deals.",
+                    "Fearing that asking buyers to connect with other internal stakeholders will make you look desperate.",
+                    "Sending generic product pitches without translating features into specific impacts for different roles.",
+                    "Relying exclusively on email (e.g., 90% email outreach) and ending up in spam folders.",
+                    "Using overly rigid daily call blocks that collide with a prospect's regular meeting schedule."
+                ]
+            }
+        },
+        {
+            "filename": "AI-Powered Prospecting.md",
+            "source_type": "LinkedIn",
+            "title": "AI-Powered Prospecting with Claude & Apollo MCP",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-06T00:59:53.676464",
+            "extracted": {
+                "summary": "Donald Kelly explains how to use Claude with Apollo.io's MCP connector to automate prospect research, identify decision-makers, enrich contact data, and prepare outreach lists. AI acts as a productivity multiplier to eliminate manual administrative work, allowing sales reps to focus on customer conversations and pipeline generation while relying on strong sales fundamentals.",
+                "key_topics": [
+                    "Prospecting",
+                    "Research",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Use Claude with Apollo.io's MCP connector to build targeted prospect lists, identify decision-makers, enrich contact data, and prepare prospects for outbound sequences.",
+                        "category": "Prospecting",
+                        "why_it_works": "It replaces hours of manual research and tool switching with a streamlined, continuous AI-assisted workflow that automates repetitive operational work.",
+                        "supporting_evidence": "Demonstrated workflow identifies companies matching specific buying criteria, retrieves relevant contacts, and prepares them for outreach within a single AI workflow."
+                    },
+                    {
+                        "recommendation": "Centralize research and enrichment using AI to improve outbound efficiency.",
+                        "category": "Research",
+                        "why_it_works": "It reduces time spent on prospect research and administrative work so sales reps can spend more time selling.",
+                        "supporting_evidence": "Effective AI adoption creates more selling time and stronger pipeline generation by removing repetitive operational work."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "AI-Enabled Prospecting Workflow",
+                        "purpose": "To streamline building targeted prospect lists, identifying decision-makers, enriching contact data, and preparing prospects for outbound sequences.",
+                        "steps": [
+                            "Build targeted prospect lists matching specific buying criteria using Claude and Apollo MCP",
+                            "Identify decision-makers",
+                            "Enrich contact data",
+                            "Prepare prospects for outbound sequences"
+                        ]
+                    }
+                ],
+                "metrics": [],
+                "common_mistakes": [
+                    "Treating AI as a replacement for outbound strategy or sales methodology instead of a productivity multiplier."
+                ]
+            }
+        },
+        {
+            "filename": "Objections Reveal Buying Friction.md",
+            "source_type": "LinkedIn",
+            "title": "Objections Reveal Buying Friction",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-06T00:59:58.482615",
+            "extracted": {
+                "summary": "Donald Kelly explains that sales objections are not signs of a failing deal, but valuable opportunities to understand buyer concerns, priorities, and decision-making processes. Instead of defending the product or negotiating on price, sellers should use open-ended follow-up questions to investigate the real source of hesitation, uncover buying friction, and address actual needs.",
+                "key_topics": [
+                    "Objection Handling",
+                    "Discovery"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Investigate the reason behind the objection using open-ended follow-up questions rather than immediately defending the product or negotiating on price.",
+                        "category": "Objection Handling",
+                        "why_it_works": "It uncovers the real source of hesitation and prevents sellers from solving the wrong problem.",
+                        "supporting_evidence": "Open-ended questions uncover the real source of buyer hesitation and prevent sellers from solving the wrong problem."
+                    },
+                    {
+                        "recommendation": "Seek additional context when buyers raise concerns like pricing or uncertainty by asking questions that clarify budget expectations, perceived value, specific concerns, decision-making criteria, and remaining barriers.",
+                        "category": "Objection Handling",
+                        "why_it_works": "It shifts the conversation from handling objections to understanding the buyer's situation.",
+                        "supporting_evidence": "Shifts the conversation from handling objections to understanding the buyer's situation."
+                    }
+                ],
+                "frameworks": [],
+                "metrics": [],
+                "common_mistakes": [
+                    "Panicking when a buyer pushes back",
+                    "Immediately defending the product when an objection is raised",
+                    "Negotiating on price immediately upon receiving an objection",
+                    "Making assumptions instead of identifying the underlying concern"
+                ]
+            }
+        },
+        {
+            "filename": "Prospecting Is a Daily Discipline.md",
+            "source_type": "LinkedIn",
+            "title": "Prospecting Is a Daily Discipline, Not a Spare-Time Activity",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-06T01:00:03.843464",
+            "extracted": {
+                "summary": "Donald Kelly explains that inconsistent prospecting stems from prioritization issues rather than a lack of time. Salespeople often fall into the 'too busy' trap with administrative tasks while neglecting pipeline generation. By tracking schedules, protecting two daily hours for prospecting, and using AI to accelerate research, salespeople can increase actual selling time and maintain a consistent pipeline.",
+                "key_topics": [
+                    "Prospecting",
+                    "Productivity",
+                    "Time Management",
+                    "AI",
+                    "Research"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Protect two hours every day exclusively for prospecting and pipeline generation.",
+                        "category": "Prospecting",
+                        "why_it_works": "Treating prospecting as a non-negotiable routine ensures that new opportunities consistently enter the pipeline regardless of existing deal activity.",
+                        "supporting_evidence": "Donald committed to protecting two hours every day exclusively for prospecting and pipeline generation to ensure new opportunities consistently entered the pipeline."
+                    },
+                    {
+                        "recommendation": "Use AI to accelerate research by summarizing LinkedIn profiles, gathering company insights, identifying industry trends, and reviewing prospect content and interviews.",
+                        "category": "AI",
+                        "why_it_works": "Reducing research time allows salespeople to spend more time starting meaningful conversations.",
+                        "supporting_evidence": "Reducing research time allows salespeople to spend more time starting meaningful conversations."
+                    },
+                    {
+                        "recommendation": "Track your schedule to measure where time goes and ensure effort aligns with selling priorities.",
+                        "category": "Time Management",
+                        "why_it_works": "It reveals whether effort actually aligns with selling priorities, as being busy does not necessarily mean creating pipeline.",
+                        "supporting_evidence": "Tracking his schedule revealed that very little time was actually spent selling, reinforcing that being busy does not necessarily mean creating pipeline."
+                    }
+                ],
+                "frameworks": [],
+                "metrics": [
+                    {
+                        "metric": "Selling time per week",
+                        "value": "11 hours per week",
+                        "context": "The average salesperson spends only about 11 hours per week in actual selling conversations, according to Salesforce research."
+                    }
+                ],
+                "common_mistakes": [
+                    "Treating prospecting as a spare-time activity instead of a daily discipline",
+                    "Letting administrative work, proposals, meetings, research, and client work replace pipeline-generating activities",
+                    "Confusing being busy with administrative tasks with creating new opportunities"
+                ]
+            }
+        },
+        {
+            "filename": "The Mental RFP.md",
+            "source_type": "LinkedIn",
+            "title": "Winning Before the Sales Conversation Begins",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-06T01:00:08.423935",
+            "extracted": {
+                "summary": "Buyers evaluate vendors and build a mental RFP long before speaking with sales by consuming content during independent research. Sellers must share educational content and thought leadership to shape evaluation criteria, increase visibility in the dark funnel, and position themselves as trusted sources before direct engagement begins.",
+                "key_topics": [
+                    "Messaging",
+                    "Prospecting"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Consistently share industry trends and disruptions, regulatory or market changes, customer challenges, and lessons learned from real-world selling through content.",
+                        "category": "Messaging",
+                        "why_it_works": "It positions the seller as a trusted source before direct engagement begins and helps shape the buyer's evaluation criteria.",
+                        "supporting_evidence": "Educational content has become the earliest touchpoint in the sales process, influencing how prospects evaluate vendors and increasing visibility during the dark funnel."
+                    }
+                ],
+                "frameworks": [],
+                "metrics": [],
+                "common_mistakes": []
+            }
+        }
+    ]
+}

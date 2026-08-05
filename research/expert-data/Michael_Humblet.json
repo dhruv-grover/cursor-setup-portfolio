@@ -1,0 +1,952 @@
+{
+    "expert": "Michael Humblet",
+    "generated_at": "2026-08-06T01:01:50.548327",
+    "sources": [
+        {
+            "filename": "01 - Mastering The Ultimate Cold Outreach Sales Strategy - B2B sales insights with.md",
+            "source_type": "YouTube",
+            "title": "Mastering The Ultimate Cold Outreach Sales Strategy - B2B sales insights with Michael Humblet",
+            "published": "2025-02-04",
+            "url": "https://www.youtube.com/watch?v=2d7NNAAZOpI",
+            "processed": true,
+            "processed_at": "2026-08-06T01:01:53.984267",
+            "extracted": {
+                "summary": "Michael Humblet outlines the ultimate cold outreach sales strategy applicable to LinkedIn and email. The framework involves starting with a referral for instant credibility, focusing on the prospect's potential problem to create unrest and relevance, illustrating impact through use cases or peer examples, and avoiding early closing by instead offering value, inspiration, or education to secure a conversation and build trust.",
+                "key_topics": [
+                    "Prospecting",
+                    "Cold Email",
+                    "Messaging",
+                    "Personalization"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Find a referral mechanism for your outreach, such as mentioning an event you both will attend or have been seen at, to gain instant credibility with executives.",
+                        "category": "Prospecting",
+                        "why_it_works": "Mentioning a referral gives you instant credibility and causes prospects to listen to you.",
+                        "supporting_evidence": "When talking to executives, you only get access when you can say something like a name was given, providing instant credibility."
+                    },
+                    {
+                        "recommendation": "Flip the focus of your outreach away from talking about yourself and instead talk about the prospect's potential problem.",
+                        "category": "Messaging",
+                        "why_it_works": "Talking about the problem makes you relevant to the prospect and creates unrest, prompting them to feel they need to fix it.",
+                        "supporting_evidence": "Sales is all about creating unrest so that your prospect thinks they have to do something and fix this."
+                    },
+                    {
+                        "recommendation": "Discuss the impact of the problem using use cases or examples of how other companies have solved it.",
+                        "category": "Messaging",
+                        "why_it_works": "Talking about how another company has solved the problem gains you immediate attention when you are stuck in sales.",
+                        "supporting_evidence": "Talking about how another company has done this and how they have solved it gets you immediate attention."
+                    },
+                    {
+                        "recommendation": "Do not try to close a deal or a meeting on initial outreach; instead, close only on the next step which is an interaction or conversation.",
+                        "category": "Messaging",
+                        "why_it_works": "Trying to close immediately makes you look too much like a salesperson.",
+                        "supporting_evidence": "The goal of all of that is not to close a deal because deal closing is in the conversation later; your goal is to have a conversation and move it offline where trust is built."
+                    },
+                    {
+                        "recommendation": "Give something of value during outreach, such as inspiration, a use case, education, or business help based on something noticed on their website.",
+                        "category": "Personalization",
+                        "why_it_works": "It prevents you from looking too much like a salesperson and helps build trust.",
+                        "supporting_evidence": "Instead of trying to close immediately, pass down and give something of value like an inspirational use case, education, or help with something noticed on their website."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "The Perfect Cold Outreach Flow",
+                        "purpose": "To structure cold outreach across LinkedIn, email, or other channels to secure a conversation and build trust.",
+                        "steps": [
+                            "Find a referral mechanism (e.g., mentioning a shared event) to gain instant credibility.",
+                            "Focus on the prospect's potential problem to become relevant and create unrest.",
+                            "Discuss the impact of the problem using use cases or examples of how other companies solved it.",
+                            "Avoid closing a deal on initial outreach; instead, offer value (inspiration, education, or website observations) and close only on the next step of having a conversation."
+                        ]
+                    }
+                ],
+                "metrics": [],
+                "common_mistakes": [
+                    "Talking about how important you are instead of focusing on the prospect's potential problem.",
+                    "Trying to close a deal or a meeting on the initial outreach.",
+                    "Looking too much like a pushy salesperson during initial interactions."
+                ]
+            }
+        },
+        {
+            "filename": "02 - This Cold Call Strategy Changed Everything - Michael Humblet B2B sales insights.md",
+            "source_type": "YouTube",
+            "title": "This Cold Call Strategy Changed Everything - Michael Humblet B2B sales insights",
+            "published": "2025-02-25",
+            "url": "https://www.youtube.com/watch?v=SbqiZtlp9D8",
+            "processed": true,
+            "processed_at": "2026-08-06T01:02:01.405776",
+            "extracted": {
+                "summary": "Michael Humblet outlines an ultimate cold call flow designed to convert cold calls into conversations and meetings. The strategy involves a direct opening without asking for time or using manipulative questions, followed by using a referral or context, validating context, identifying and validating a problem, exploring the problem's impact, helping through stories or use cases, validating USPs, and closing by securing a follow-up meeting rather than just sending an email.",
+                "key_topics": [
+                    "Cold Calling"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Dive straight into the call after saying hi, avoiding questions like \"do you have time?\" or \"am I talking to [name]?\".",
+                        "category": "Cold Calling",
+                        "why_it_works": "Asking if they have time gives them an easy out, and asking \"am I talking to...\" smells like sales immediately.",
+                        "supporting_evidence": "If somebody picks up it means they give you time; prospects smell sales from a mile away with manipulative opening questions."
+                    },
+                    {
+                        "recommendation": "Use a referral or context to explain where you found the prospect, such as mentioning an article, a list, or seeing something about them.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It makes the call relevant right away.",
+                        "supporting_evidence": "You have to explain where you got their name and who they are because it makes it relevant."
+                    },
+                    {
+                        "recommendation": "Validate the context by asking a question to figure out if you are in the right spot to talk about a certain problem.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It ensures you are discussing a relevant operational area.",
+                        "supporting_evidence": "You have to validate the context, ask a question, and figure out if you are actually in the right spot to talk about a certain problem."
+                    },
+                    {
+                        "recommendation": "Identify and validate the problem by asking the prospect if they experience that specific issue.",
+                        "category": "Cold Calling",
+                        "why_it_works": "If they say yes, the next step becomes very easy; if they say no, the prospect is not ready to buy yet.",
+                        "supporting_evidence": "If they say yes the next step is very easy; if they say no you are not phoning on the right moment means the prospect is not ready to buy yet."
+                    },
+                    {
+                        "recommendation": "Explore the impact of the problem to create unrest and urgency.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It makes people realize the issue is costing them money, slowing them down, or letting competitors win, triggering the need to take action.",
+                        "supporting_evidence": "That is where sale starts happening because that creates unrest that creates the effect of people thinking I got to do something."
+                    },
+                    {
+                        "recommendation": "Help the prospect by inspiring them, educating them, sharing use cases, and telling stories rather than pushing a hard sale.",
+                        "category": "Cold Calling",
+                        "why_it_works": "Salespeople who tell stories sell way better because they explain how the prospect could solve problems themselves.",
+                        "supporting_evidence": "You basically don't push the sales you explain how to do it how they could solve it themselves."
+                    },
+                    {
+                        "recommendation": "Validate your USPs during the conversation to make yourself unique.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It naturally prompts the prospect to recognize the difficulty of their situation and see your unique value.",
+                        "supporting_evidence": "What I just did is I validated my USBs I made myself unique."
+                    },
+                    {
+                        "recommendation": "Close by securing the next meeting or online/physical interaction, avoiding just sending an email.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It ensures you get them to talk to you again rather than letting the lead go cold.",
+                        "supporting_evidence": "In most cases I would try and avoid to just send an email no I would really try to meet somebody online physically you need to get them to talk again to you."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "The Cold Call Flow",
+                        "purpose": "To convert cold calls into conversations, meetings, and deals.",
+                        "steps": [
+                            "Opening: Dive straight in with a simple 'Hi' without asking for time or using deceptive intro questions.",
+                            "Referral/Context: State where you found their name or who they are (e.g., read an article, saw a list).",
+                            "Validation: Ask a question to validate the context and ensure you are talking about the right problem.",
+                            "Problem Identification: Ask if they experience a specific problem to validate if they are ready to buy.",
+                            "Impact Exploration: Discuss the impact of the problem to create unrest and urgency.",
+                            "Helping: Inspire, educate, and use stories or use cases to explain how problems can be solved without pushing sales.",
+                            "USP Validation: Validate your USPs to establish uniqueness.",
+                            "Close: Secure the next meeting online or physically rather than just sending an email."
+                        ]
+                    }
+                ],
+                "metrics": [],
+                "common_mistakes": [
+                    "Asking 'do you have time?' at the start of a cold call",
+                    "Using deceptive opening questions like 'am I talking to...?'",
+                    "Pushing the sale instead of educating and telling stories",
+                    "Ending a cold call by just sending an email instead of securing an online or physical meeting"
+                ]
+            }
+        },
+        {
+            "filename": "03 - Transform Your B2B Sales Process in 5 Steps - how to build a sales machine by.md",
+            "source_type": "YouTube",
+            "title": "Transform Your B2B Sales Process in 5 Steps - how to build a sales machine by Michael Humblet",
+            "published": "2025-02-18",
+            "url": "https://www.youtube.com/watch?v=jzOFKbXhlQU",
+            "processed": true,
+            "processed_at": "2026-08-06T01:02:07.828580",
+            "extracted": {
+                "summary": "Michael Humblet explains how to build a scalable, effective B2B sales machine in five steps. He covers defining your ideal customer profile, structuring multi-channel cold outreach, executing proper follow-ups, measuring actionable KPIs and forecasting, and merging inbound and outbound models into a nearbound approach.",
+                "key_topics": [
+                    "ICP",
+                    "Cold Outreach",
+                    "Follow-up",
+                    "Productivity",
+                    "AI"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Properly define your ideal customer profile (ICP), speak their language, and mechanically extract data to build target lists.",
+                        "category": "ICP",
+                        "why_it_works": "Prevents the mistake of trying to sell to everyone, which does not work.",
+                        "supporting_evidence": "Founders and salespeople want to say yes to everyone, but you have to properly define who you will target."
+                    },
+                    {
+                        "recommendation": "Build sales cadences and use multiple channels for cold outreach rather than relying on just one way to reach people.",
+                        "category": "Cold Email",
+                        "why_it_works": "Mechanizes and structures the process of how to reach people in a specific order (e.g., trying mail first, then LinkedIn).",
+                        "supporting_evidence": "This can be cold calling, cold emailing, connecting on LinkedIn, chatting, or going to events, and it's probably going to be multiple."
+                    },
+                    {
+                        "recommendation": "Follow up over time by sharing information and going back repeatedly without driving people crazy by emailing every two to three days.",
+                        "category": "Follow-up",
+                        "why_it_works": "Acknowledges that while it might not be the right moment initially, it could be in a few months.",
+                        "supporting_evidence": "Following up not like a madman is one of the fundamental game changers."
+                    },
+                    {
+                        "recommendation": "Measure the actions taken to get somewhere first before measuring the final results.",
+                        "category": "Productivity",
+                        "why_it_works": "Waiting for results can take a long time, whereas measuring actions lets you see if the machine is running early on.",
+                        "supporting_evidence": "I'll first measure the actions to get there once I see the machine is running then I'll properly start measuring the result."
+                    },
+                    {
+                        "recommendation": "Build a nearbound model that merges inbound and outbound by being organically present with information, help, content, and videos while proactively pushing the best information to prospects to secure meetings.",
+                        "category": "Prospecting",
+                        "why_it_works": "Combines inbound and outbound approaches so you are always present with your expertise while proactively reaching out.",
+                        "supporting_evidence": "Nearbound means that you are always present with information with help with content with videos... but on your flip side you push out the best information proactively to your prospects."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Five Steps to Build a Sales Machine",
+                        "purpose": "To build a proper, effective, and efficient sales structure with a process that can scale.",
+                        "steps": [
+                            "Define your Ideal Customer Profile (ICP), speak their language, and mechanically extract data to build lists.",
+                            "Structure your cold outreach using multiple channels and sales cadences.",
+                            "Execute strategic follow-ups over time by sharing information.",
+                            "Measure actions, KPIs, and generate a forecast rather than just looking at a pipeline.",
+                            "Merge inbound and outbound models into a nearbound model."
+                        ]
+                    }
+                ],
+                "metrics": [],
+                "common_mistakes": [
+                    "Saying yes to everyone and trying to sell to everything as a founder or salesperson instead of defining a specific ICP.",
+                    "Following up like a madman and sending an email every two to three days which drives people crazy.",
+                    "Confusing a pipeline (everything that is in there) with a forecast (being able to tell which specific deals will close in a month or quarter)."
+                ]
+            }
+        },
+        {
+            "filename": "04 - What is the best sales model for B2B - sales insights by Michael Humblet.md",
+            "source_type": "YouTube",
+            "title": "What is the best sales model for B2B  - sales insights by Michael Humblet",
+            "published": "2024-10-22",
+            "url": "https://www.youtube.com/watch?v=gLyUsgyFrZ8",
+            "processed": true,
+            "processed_at": "2026-08-06T01:02:13.976724",
+            "extracted": {
+                "summary": "Michael Humblet breaks down B2B sales models ranging from freemium and self-service to inside sales and high-end sales with pre-sales engineering. He explains how each model correlates with specific customer acquisition costs (CAC) and deal sizes, emphasizing that companies must align their sales model with the true cost of acquiring a customer.",
+                "key_topics": [
+                    "Sales Models",
+                    "Cost of Acquisition"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Calculate your customer acquisition cost (CAC) per deal to evaluate your sales model.",
+                        "category": "Other",
+                        "why_it_works": "It helps determine how much it actually costs to sell a deal, ensuring the cost does not outweigh the deal size.",
+                        "supporting_evidence": "At the end of the day you want to know how much does it cost to sell a deal, the cost of acquisition."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "B2B Sales Models Spectrum",
+                        "purpose": "To categorize B2B sales models by complexity, resource requirements, and cost of customer acquisition.",
+                        "steps": [
+                            "Freemium / No touch / Self-service",
+                            "Light touch inside sales",
+                            "High touch inside sales",
+                            "Classic sales",
+                            "Sales plus pre-sales (sales engineer)"
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Freemium / Dropbox customer acquisition cost",
+                        "value": "around €10 per customer",
+                        "context": "The cost when Dropbox gave away their solution in the beginning."
+                    },
+                    {
+                        "metric": "No touch / self-service cost for medium-sized B2B businesses",
+                        "value": "50 to €200 per customer",
+                        "context": "Cost to ship something, process it, find the customer, and do all of that for medium-sized businesses."
+                    },
+                    {
+                        "metric": "Light touch inside sales cost per deal",
+                        "value": "1K to 2K per deal",
+                        "context": "Inside sales model mostly about qualification (right person, right time)."
+                    },
+                    {
+                        "metric": "High touch inside sales cost per deal",
+                        "value": "3 to 8K per deal",
+                        "context": "Inside sales model where someone does calling, emailing, and even a demo before passing it over."
+                    },
+                    {
+                        "metric": "Classic sales model cost per deal",
+                        "value": "15 to 50K per deal",
+                        "context": "Classic sales model per deal calculation."
+                    },
+                    {
+                        "metric": "High-end sales plus pre-sales cost per deal",
+                        "value": "50 and 200k per deal",
+                        "context": "Sales plus pre-sales (sales engineer) model."
+                    },
+                    {
+                        "metric": "Big Data Solutions to Telcos customer acquisition cost example",
+                        "value": "260k per customer",
+                        "context": "Calculated by a company selling Big Data solutions requiring eight meetings and proofs of concept, noted as way too much unless doing very large deals."
+                    }
+                ],
+                "common_mistakes": [
+                    "Assuming freemium models are entirely free to operate without acquisition or delivery costs.",
+                    "Having a customer acquisition cost that is too high relative to the deal size."
+                ]
+            }
+        },
+        {
+            "filename": "06 - How to give effective sales presentations - how to master attention in sales -.md",
+            "source_type": "YouTube",
+            "title": "How to give effective sales presentations - how to master attention in sales - Michael Humblet",
+            "published": "2025-01-14",
+            "url": "https://www.youtube.com/watch?v=pIgppMM-oA0",
+            "processed": true,
+            "processed_at": "2026-08-06T01:02:26.565739",
+            "extracted": {
+                "summary": "This source teaches how to master attention during sales presentations. The expert explains that attention naturally declines over time after an initial peak in the first two to three minutes. To maintain engagement, presenters must focus on the buyer's problems immediately, use physical movement, props, or visual contrast to create attention peaks, and announce the upcoming end of the presentation to regain full focus and drive the next business action.",
+                "key_topics": [
+                    "Presentations",
+                    "Messaging",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Do not talk about yourself at the beginning of a sales conversation; instead, talk about the buyer and their problems.",
+                        "category": "Messaging",
+                        "why_it_works": "It makes you instantly relevant, gives you instant credibility, and creates an element of unrest so people start thinking.",
+                        "supporting_evidence": "The first two to three minutes give you 100% attention, which should be used to talk about the most important person (the customer) and their problem rather than yourself."
+                    },
+                    {
+                        "recommendation": "Use physical movement, drawing, or props to create attention peaks during a presentation.",
+                        "category": "Other",
+                        "why_it_works": "People are naturally drawn to movement (like a cat wanting to catch a mouse) and cannot resist it, while physical objects allow prospects to fiddle around.",
+                        "supporting_evidence": "Stand-up comedians switch storylines to create peaks of attention, and sales professionals can mimic this by standing up, walking around, drawing, or putting a physical device on the table."
+                    },
+                    {
+                        "recommendation": "Vary attention span in slides by using contrast, such as alternating between dark slides and white slides, or including moving elements.",
+                        "category": "Other",
+                        "why_it_works": "It helps combat the natural downward curve of attention over time.",
+                        "supporting_evidence": "Attention goes down after the first few minutes, so varying slide contrast or using movement helps maintain engagement."
+                    },
+                    {
+                        "recommendation": "Announce the end of your call, webinar, keynote, or movie to control an attention peak.",
+                        "category": "Other",
+                        "why_it_works": "It immediately creates an attention peak because people realize they will be asked a question, need to take action, or are moving to next steps.",
+                        "supporting_evidence": "When you announce that you are almost at the end (e.g., 'I only have 3 minutes left'), attention goes back up."
+                    },
+                    {
+                        "recommendation": "Drive business and prospection at the end of your presentation by clearly stating the next action.",
+                        "category": "Other",
+                        "why_it_works": "It capitalizes on the controlled attention peak to either learn something because it is too early, or move forward because you are perfect on time.",
+                        "supporting_evidence": "What you say at the end drives prospection and business by telling them your next action and how you can help."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Attention Span Management Framework",
+                        "purpose": "To manage and control audience attention throughout a sales presentation, call, or meeting.",
+                        "steps": [
+                            "Capture initial 100% attention in the first two to three minutes by discussing the buyer and their problems.",
+                            "Create attention peaks as attention naturally declines by introducing movement, drawing, physical props, or visual slide contrast.",
+                            "Announce the approaching end of the presentation to intentionally spike attention back up.",
+                            "Deliver your call to action or next steps at the final attention peak."
+                        ]
+                    }
+                ],
+                "metrics": [],
+                "common_mistakes": [
+                    "Talking about yourself instead of the buyer in the beginning of a conversation",
+                    "Failing to account for the natural decline of audience attention over time"
+                ]
+            }
+        },
+        {
+            "filename": "07 - The ultimate sales pitch that speeds up every deal - sales pitching with.md",
+            "source_type": "YouTube",
+            "title": "The ultimate sales pitch that speeds up every deal - sales pitching with Michael Humblet",
+            "published": "2025-01-28",
+            "url": "https://www.youtube.com/watch?v=OvOSBQUzGrw",
+            "processed": true,
+            "processed_at": "2026-08-06T01:02:33.748397",
+            "extracted": {
+                "summary": "Michael Humblet explains an eight-step sales pitch flow designed to speed up deals and close more consistently. The approach prioritizes the customer's problems and social proof before introducing the company's product, utilizing a 12 to 14 slide structure that can be delivered in a short time frame.",
+                "key_topics": [
+                    "Messaging",
+                    "Objection Handling"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Start your pitch opening with your name and social proof such as numbers, logos, or human faces.",
+                        "category": "Messaging",
+                        "why_it_works": "People buy from other people, and social proof establishes early credibility.",
+                        "supporting_evidence": "The opening always contains your name and logos or social proof, because people buy from other people."
+                    },
+                    {
+                        "recommendation": "Include a 'why now' slide featuring two or three problems (a big one, a medium one, and a small one).",
+                        "category": "Messaging",
+                        "why_it_works": "It makes you relevant and credible while creating unrest so the prospect wants to buy.",
+                        "supporting_evidence": "This big problem makes you relevant makes you credible and creates unrest so that your prospect wants to buy something."
+                    },
+                    {
+                        "recommendation": "Visually show the impact of the problem using newspapers or pictures to demonstrate what happens if they do not act.",
+                        "category": "Messaging",
+                        "why_it_works": "It visually demonstrates the negative consequences of inaction.",
+                        "supporting_evidence": "You will actually visually show if you do not do this this is what could happen and you could do it by newspapers you could do it by pictures."
+                    },
+                    {
+                        "recommendation": "Introduce what your company does only after establishing the problem, positioning your existence around solving that specific problem.",
+                        "category": "Messaging",
+                        "why_it_works": "It keeps the focus on the customer rather than starting prematurely with yourself.",
+                        "supporting_evidence": "Only then part four you say what you do you live to solve that problem... you don't start with you you start with them."
+                    },
+                    {
+                        "recommendation": "Limit the explanation of how your solution works to two or three slides without going into too much detail.",
+                        "category": "Messaging",
+                        "why_it_works": "Too much detail early on will kill the deal.",
+                        "supporting_evidence": "Typically I would use two three slides not too much detail because that will kill you in the beginning."
+                    },
+                    {
+                        "recommendation": "Speed up the deal by explaining how fast you can solve the problem and detailing all the steps and work you will do for them.",
+                        "category": "Messaging",
+                        "why_it_works": "It relieves the prospect from having to do the work themselves.",
+                        "supporting_evidence": "You need to speed up the deal by explaining how fast you can solve it and all the steps and all the work you will do so that they do not have to do it."
+                    },
+                    {
+                        "recommendation": "Conclude your pitch with a next action that either offers something they can try themselves if they are too early, or offers an expert/availability to solve it today.",
+                        "category": "Messaging",
+                        "why_it_works": "It provides clear pathways for education or immediate engagement depending on the prospect's readiness.",
+                        "supporting_evidence": "The next action is always to if you're too early here is something you can try yourself... or I have an expert or I'm available to solve it today for you."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "The Why Now Sales Pitch Flow",
+                        "purpose": "To structure a sales pitch storyline that closes more deals and speeds up the sales process.",
+                        "steps": [
+                            "Opening: State your name and include social proof (numbers, logos, or faces).",
+                            "Why Now: Present the big, medium, and small problems to create relevance and unrest.",
+                            "Impact of the Problem: Visually show what happens if the problem is not addressed.",
+                            "The Solution: Reveal what your company does specifically to solve that problem.",
+                            "How It Works: Use two to three slides to explain the mechanism without excessive detail.",
+                            "Speed Up the Deal: Explain how fast you can solve it and outline the work you will handle.",
+                            "Use Case: Provide proof that you have achieved results before.",
+                            "Next Action: Provide a self-try option for early prospects or offer immediate expert availability."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Pitch slide count",
+                        "value": "12 to 14 slides maximum",
+                        "context": "The maximum number of slides recommended for the complete 8-step pitch storyline."
+                    }
+                ],
+                "common_mistakes": [
+                    "Starting your pitch by talking about yourself instead of starting with the customer's problems.",
+                    "Putting too much technical detail into the solution explanation early in the pitch.",
+                    "Forgetting to explain how fast you can solve the problem and the work you will do to speed up the deal."
+                ]
+            }
+        },
+        {
+            "filename": "08 - How long does it take to sell in B2B Sales Insights with Michael Humblet.md",
+            "source_type": "YouTube",
+            "title": "How long does it take to sell in B2B? Sales Insights with Michael Humblet",
+            "published": "2024-10-15",
+            "url": "https://www.youtube.com/watch?v=1yiZrPAgdhs",
+            "processed": true,
+            "processed_at": "2026-08-06T01:02:39.775995",
+            "extracted": {
+                "summary": "Michael Humblet explains B2B sales cycle benchmarks across three business types: small businesses (0-3 months), mid-sized businesses (3-9 months), and large corporates (9-18 months up to years). He details the deal sizes, sales models, and staffing requirements for each, noting that larger deals take longer due to corporate hierarchy, increased risk, and more stakeholders. He also suggests asking 'why now' to squeeze the sales cycle.",
+                "key_topics": [
+                    "Time to sell",
+                    "Benchmarks",
+                    "Sales models"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Figure out why your prospect should buy now by asking the 'why now' question to squeeze the sales cycle.",
+                        "category": "Other",
+                        "why_it_works": "It helps squeeze and shorten the sales cycle duration.",
+                        "supporting_evidence": "One of the tricks is always to try and squeeze it by figuring out one question why should your prospect buy it now why now."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "B2B Sales Cycle Segments",
+                        "purpose": "To evaluate optimum sales speed, deal size, and sales models based on business type.",
+                        "steps": [
+                            "Small business sales: 0 to 3 months optimum speed, 2K to 20K deal amounts, using an internet/online sales model with minimal touch.",
+                            "Mid-sized business sales: 3 to 9 months optimum speed, around 50K deal amount (ranging from 20K up to 100K-120K), using an inside sales model separating outreach and closing roles.",
+                            "Large corporate sales: 9 to 18 months (or 2 to 3 years for very large deals), requiring pre-sales, tenders, technical people, and 8 to 12 meetings, executed via sales representatives, executives, or account managers."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Small business optimum sales speed",
+                        "value": "0 to 3 months",
+                        "context": "Time to sell for small businesses"
+                    },
+                    {
+                        "metric": "Small business typical deal amount",
+                        "value": "2K to 20K",
+                        "context": "Deal size for small businesses"
+                    },
+                    {
+                        "metric": "Mid-sized business optimum sales speed",
+                        "value": "3 to 9 months",
+                        "context": "Time to sell for mid-sized businesses"
+                    },
+                    {
+                        "metric": "Mid-sized business optimum deal amount",
+                        "value": "Around 50K (ranging up to 100K-120K)",
+                        "context": "Deal size for mid-sized businesses"
+                    },
+                    {
+                        "metric": "Large corporate optimum sales speed",
+                        "value": "9 to 18 months (up to 2-3 years for m&a / very large deals)",
+                        "context": "Time to sell for large corporates"
+                    },
+                    {
+                        "metric": "Large corporate meetings required",
+                        "value": "8 to 12 meetings",
+                        "context": "Meeting volume needed to close large corporate deals"
+                    }
+                ],
+                "common_mistakes": [
+                    "Underestimating how long large corporate deals will take to sell."
+                ]
+            }
+        },
+        {
+            "filename": "09 - Revolutionize Your B2B Sales Game A Deep Dive Into Cutting-edge B2b Sales.md",
+            "source_type": "YouTube",
+            "title": "Revolutionize Your B2B Sales Game: A Deep Dive Into Cutting-edge B2b Sales Strategies And Insights",
+            "published": "2025-02-11",
+            "url": "https://www.youtube.com/watch?v=9qew_YB8t5A",
+            "processed": true,
+            "processed_at": "2026-08-06T01:02:45.880085",
+            "extracted": {
+                "summary": "Michael Humblet explains the evolution of B2B sales methodologies across three distinct historical eras: solution selling, consultative selling, and provocative selling. He advises mastering multiple approaches to implement a hybrid selling model, which determines the prospect's level of awareness regarding their problems to optimize and shorten the sales cycle.",
+                "key_topics": [
+                    "Messaging",
+                    "Discovery",
+                    "Other"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Figure out the prospect's level of problem awareness by determining if they know exactly what they need, know something is wrong without knowing how to solve it, or have never heard about the problem.",
+                        "category": "Discovery",
+                        "why_it_works": "It allows you to identify the correct sales approach (solution, consultative, or provocative selling) to match the prospect's situation.",
+                        "supporting_evidence": "If you can figure out the answer to that question, you know it's going to be one, two, or three, which forms the basis of hybrid selling."
+                    },
+                    {
+                        "recommendation": "Master at least two or three sales methodologies rather than relying on a single one.",
+                        "category": "Other",
+                        "why_it_works": "Prospects have changed dramatically, and different situations require different sales techniques (solution selling, consultative selling, provocative selling).",
+                        "supporting_evidence": "There is no single one working sales methodology; at least you need to master two or three to properly do B2B sales because your prospects have changed dramatically."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Hybrid Selling Methodology",
+                        "purpose": "To reduce sales cycles by diagnosing the prospect's level of problem awareness and applying the corresponding sales approach.",
+                        "steps": [
+                            "Determine if the prospect understands the problem and solution completely (solution selling).",
+                            "Determine if the prospect knows something is wrong but does not know how to solve it (consultative selling).",
+                            "Determine if the prospect has never heard about the problem (provocative selling).",
+                            "Apply the matching approach to manage the sales cycle."
+                        ]
+                    },
+                    {
+                        "name": "Evolution of B2B Sales Methodologies",
+                        "purpose": "To categorize historical and modern B2B sales approaches based on prospect awareness.",
+                        "steps": [
+                            "Solution Selling: Used when the prospect knows exactly what they need and the problem.",
+                            "Consultative Selling: Used when the prospect knows something is wrong but not how to solve it.",
+                            "Provocative Selling: Used when the prospect has never heard about the problem or innovation."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "sales cycle length (solution selling)",
+                        "value": "1 to 3 months",
+                        "context": "Average time to sell when the prospect understands exactly what they need and what the problem is."
+                    },
+                    {
+                        "metric": "sales cycle length (consultative selling)",
+                        "value": "6 to 18 months",
+                        "context": "Average time to close deals when prospects know something is wrong but do not know how to solve it, requiring proofs of concept, workshops, or analyses."
+                    },
+                    {
+                        "metric": "sales cycle length (provocative selling)",
+                        "value": "6 to 9 months",
+                        "context": "Average sales cycle length when startups introduce a problem the prospect has never heard about."
+                    },
+                    {
+                        "metric": "sales cycle length (hybrid selling)",
+                        "value": "3 to 6 months",
+                        "context": "Average time to close any deal when companies apply a hybrid approach based on the prospect's problem awareness."
+                    }
+                ],
+                "common_mistakes": [
+                    "Relying on a single sales methodology instead of mastering multiple approaches."
+                ]
+            }
+        },
+        {
+            "filename": "10 - The #1 Key To A Successful Sales Presentation (SettleMint Case Study).md",
+            "source_type": "YouTube",
+            "title": "The #1 Key To A Successful Sales Presentation (SettleMint Case Study)",
+            "published": "2025-03-04",
+            "url": "https://www.youtube.com/watch?v=7qCOsagvNlI",
+            "processed": true,
+            "processed_at": "2026-08-06T01:02:52.810638",
+            "extracted": {
+                "summary": "This source teaches how to structure a successful sales presentation for a complex B2B product (like a blockchain platform) by focusing on audience pain points. Michael Humblet uses a SettleMint case study to demonstrate how to visually contrast traditional cost models with profitable alternatives using simple graphs, numbers, cause-and-effect slides, and subtle social proof through logos.",
+                "key_topics": [
+                    "Messaging",
+                    "Personalization"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "State what the audience is currently thinking out loud in your presentation to stand out from generic competitors.",
+                        "category": "Messaging",
+                        "why_it_works": "It acknowledges the audience's inner thoughts and differentiates your presentation from repetitive industry slides.",
+                        "supporting_evidence": "Using a black slide stating 'all iot slides look alike' purposefully called out what people were thinking in a room full of repetitive IoT presentations."
+                    },
+                    {
+                        "recommendation": "Visualize the audience's financial pain points using a simple graph with cause and effect in a single slide.",
+                        "category": "Messaging",
+                        "why_it_works": "It makes abstract concepts and long-term costs tangible and forces the audience to feel the impact of the problem.",
+                        "supporting_evidence": "Using a simple horizontal line and a downward block graph showing that 80% of a building's cost is maintenance made the pain visceral."
+                    },
+                    {
+                        "recommendation": "Include specific numbers in your presentation data to build credibility.",
+                        "category": "Messaging",
+                        "why_it_works": "Numbers make claims believable and give concrete weight to financial arguments.",
+                        "supporting_evidence": "Adding numbers to the maintenance cost and transition models helped convince the audience."
+                    },
+                    {
+                        "recommendation": "Visually transform negative metrics into positive outcomes using clear directional arrows on your graphs.",
+                        "category": "Messaging",
+                        "why_it_works": "It clearly demonstrates how to shift a problem from a cost center to a profit center.",
+                        "supporting_evidence": "Reducing the maintenance cost block and flipping an element above the zero line with an arrow made the transition from negative to positive immediately clear."
+                    },
+                    {
+                        "recommendation": "Include company logos passively on presentation slides as social proof without verbally explaining them.",
+                        "category": "Messaging",
+                        "why_it_works": "It allows viewers to mentally connect the logos to proven success without wasting presentation time.",
+                        "supporting_evidence": "Placing logos on two slides without calling them out infused the viewer's mind with the connection that other companies have done it."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Cause and Effect Presentation Framework",
+                        "purpose": "To clearly explain complex platform utility by contrasting financial pain points with profitable solutions using visual graphs.",
+                        "steps": [
+                            "Call out what the audience is thinking or point out common, repetitive industry tropes on a stark slide.",
+                            "Present a pie chart or baseline metric establishing the heavy traditional cost breakdown (e.g., 20% building vs. 80% maintenance).",
+                            "Visualize the financial pain directly on a slide using a simple graph showing a downward trend (feel the hurt).",
+                            "Rename the subsequent slide title to focus on moving from a cost center to a profit center.",
+                            "Provide supporting numbers to establish credibility.",
+                            "Modify the graph to visually demonstrate the reduction of costs and the upward generation of revenue using arrows.",
+                            "Include unannounced logos on slides to provide passive social proof."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Building construction cost vs. maintenance cost",
+                        "value": "20% building / 80% maintenance",
+                        "context": "Traditional building model cost distribution over a 20 to 25 year timespan."
+                    }
+                ],
+                "common_mistakes": [
+                    "Using repetitive, standard industry slides that look like everyone else's presentations.",
+                    "Verbally over-explaining passive social proof elements like company logos."
+                ]
+            }
+        },
+        {
+            "filename": "Credibility as the New Competitive Advantage.md",
+            "source_type": "LinkedIn",
+            "title": "Credibility as the New Competitive Advantage",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-06T01:02:57.703579",
+            "extracted": {
+                "summary": "Modern B2B sales faces a credibility challenge rather than an attention challenge. While AI enables faster outreach, trust remains the deciding factor for buyer engagement. Marketing captures attention while sales earns trust. High-performing sales teams must build authority, educate prospects, and establish trust before requesting meetings rather than relying solely on increased outreach volume.",
+                "key_topics": [
+                    "Messaging",
+                    "Prospecting",
+                    "AI"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Educate and provide valuable insights to prospects that position your team as trusted advisors throughout the buying journey instead of competing only for buyers ready to purchase.",
+                        "category": "Messaging",
+                        "why_it_works": "It establishes credibility and trust before the first conversation, given that most buyers conduct independent research before engaging sales.",
+                        "supporting_evidence": "Most buyers conduct independent research before engaging sales; credibility must be established before the first conversation."
+                    },
+                    {
+                        "recommendation": "Build authority and trust before asking prospects for meetings.",
+                        "category": "Prospecting",
+                        "why_it_works": "Long-term pipeline growth depends on credibility rather than outreach volume.",
+                        "supporting_evidence": "The highest-performing sales teams will be those that consistently build authority and trust before asking prospects for meetings."
+                    }
+                ],
+                "frameworks": [],
+                "metrics": [],
+                "common_mistakes": [
+                    "Solving declining engagement by increasing outreach volume through automation without establishing credibility",
+                    "Scaling messages without establishing credibility",
+                    "Asking prospects for meetings before building authority and trust"
+                ]
+            }
+        },
+        {
+            "filename": "Five Sales Plays for 2026.md",
+            "source_type": "LinkedIn",
+            "title": "Five Sales Plays for 2026",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-06T01:03:03.150617",
+            "extracted": {
+                "summary": "Michael Humblet outlines five strategic sales priorities for 2026. The playbook emphasizes buyer-led go-to-market strategies, leveraging AI-native sales platforms, developing AI management skills, executing daily cold email outreach, and strengthening personal branding to drive sustainable growth and trust.",
+                "key_topics": [
+                    "Buyer-Led GTM",
+                    "AI",
+                    "Productivity",
+                    "Cold Email",
+                    "Personal Branding"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Adopt a buyer-led GTM approach by enabling buyers with clarity and confidence instead of using aggressive selling techniques.",
+                        "category": "Other",
+                        "why_it_works": "Success comes from combining technology with trust rather than relying on traditional sales tactics alone.",
+                        "supporting_evidence": "Modern B2B SaaS sales requires a combination of buyer-centric selling, AI adoption, consistent outbound execution, and personal brand building."
+                    },
+                    {
+                        "recommendation": "Leverage AI-native sales platforms to automate repetitive tasks and improve sales productivity.",
+                        "category": "AI",
+                        "why_it_works": "It enhances sales execution and improves efficiency.",
+                        "supporting_evidence": "Use specialized AI tools to automate repetitive tasks and improve sales productivity."
+                    },
+                    {
+                        "recommendation": "Develop AI management skills by training sales teams to effectively collaborate with AI agents while maintaining human oversight.",
+                        "category": "AI",
+                        "why_it_works": "AI should enhance sales execution and improve efficiency while keeping humans responsible for strategic decisions rather than replacing human judgment.",
+                        "supporting_evidence": "Train sales teams to effectively collaborate with AI agents while maintaining human oversight."
+                    },
+                    {
+                        "recommendation": "Execute daily cold email outreach to build pipeline through consistent, targeted prospecting.",
+                        "category": "Cold Email",
+                        "why_it_works": "Consistent daily prospecting outperforms occasional large outreach campaigns.",
+                        "supporting_evidence": "Build pipeline through consistent, targeted prospecting rather than infrequent large-scale campaigns."
+                    },
+                    {
+                        "recommendation": "Strengthen personal branding to establish credibility through thought leadership.",
+                        "category": "Other",
+                        "why_it_works": "It builds trust and generates inbound opportunities.",
+                        "supporting_evidence": "Establish credibility through thought leadership to build trust and generate inbound opportunities."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Five Sales Plays for 2026",
+                        "purpose": "To outline strategic priorities for modern sales teams to drive success using technology and trust.",
+                        "steps": [
+                            "Adopt a Buyer-Led GTM Approach",
+                            "Leverage AI-Native Sales Platforms",
+                            "Develop AI Management Skills",
+                            "Execute Daily Cold Email Outreach",
+                            "Strengthen Personal Branding"
+                        ]
+                    }
+                ],
+                "metrics": [],
+                "common_mistakes": [
+                    "Relying on aggressive selling techniques",
+                    "Relying on traditional sales tactics alone",
+                    "Infrequent large-scale outreach campaigns instead of consistent daily prospecting"
+                ]
+            }
+        },
+        {
+            "filename": "The Value Journey in Cold Outreach.md",
+            "source_type": "LinkedIn",
+            "title": "The Value Journey in Cold Outreach",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-06T01:03:08.190691",
+            "extracted": {
+                "summary": "Michael Humblet explains how to improve cold outreach by focusing on relevance and trust rather than immediate pitching. He introduces a three-step framework called the Value Journey: Inspire, Educate, and Present the Solution. By delivering value progressively and educating prospects, organizations can build credibility and improve conversion rates, which is increasingly important as AI makes content creation easier.",
+                "key_topics": [
+                    "Cold Email",
+                    "Messaging",
+                    "AI"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Prioritize relevance before pitching in cold outreach.",
+                        "category": "Cold Email",
+                        "why_it_works": "Buyers are more likely to engage when value is delivered progressively instead of leading with a sales pitch.",
+                        "supporting_evidence": "Successful cold outreach is built on relevance and trust rather than immediately pitching a product."
+                    },
+                    {
+                        "recommendation": "Deliver value in stages using the Inspire, Educate, and Present the Solution sequence.",
+                        "category": "Messaging",
+                        "why_it_works": "It creates a more natural buying experience and builds trust and credibility before discussing the solution.",
+                        "supporting_evidence": "This sequence creates a more natural buying experience than leading with product features."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "The Value Journey",
+                        "purpose": "To increase outbound effectiveness by delivering value progressively and building trust before introducing a product or service.",
+                        "steps": [
+                            "Inspire – Capture attention by highlighting opportunities or challenges that are relevant to the buyer's role.",
+                            "Educate – Share insights that help the prospect better understand the problem and possible solutions, building credibility and trust.",
+                            "Present the Solution – Introduce the product or service only after establishing relevance and demonstrating value."
+                        ]
+                    }
+                ],
+                "metrics": [],
+                "common_mistakes": [
+                    "Shortcutting the sales process by immediately pitching a product in cold outreach.",
+                    "Leading cold outreach with product features instead of relevance and staged value delivery."
+                ]
+            }
+        },
+        {
+            "filename": "05 - How to scale your sales engine The 5th Conference Keynote Michael Humblet.md",
+            "source_type": "YouTube",
+            "title": "How to scale your sales engine  | The 5th Conference Keynote | Michael Humblet",
+            "published": "2025-03-02",
+            "url": "https://www.youtube.com/watch?v=4pEDjvr6Sno",
+            "processed": true,
+            "processed_at": "2026-08-06T01:12:33.702599",
+            "extracted": {
+                "summary": "Michael Humblet explains how to scale sales engines by moving away from low-conversion traditional closing and cold outreach tactics. Instead, he advocates for building a sales engine powered by educational content, personal branding, inside sales roles for prospecting, multi-channel outreach, and personal tooling to generate inbound interest and scale pipeline growth.",
+                "key_topics": [
+                    "Prospecting",
+                    "ICP",
+                    "Cold Email",
+                    "Cold Calling",
+                    "Messaging",
+                    "Personalization",
+                    "AI",
+                    "Productivity",
+                    "Time Management"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Stop trying to close prospects in early meetings and instead focus on closing the next step, such as technical meetings, use cases, or calculations.",
+                        "category": "Discovery",
+                        "why_it_works": "In B2B, 80% of deals close between the 8th and 12th meeting, making early closing attempts ineffective.",
+                        "supporting_evidence": "Eighty percent of deals get closed in B2B between the 8th and 12th meeting."
+                    },
+                    {
+                        "recommendation": "Separate the prospecting function from closing by hiring inside sales roles like Sales Development Reps (SDRs) or Marketing Development Reps (MDRs).",
+                        "category": "Prospecting",
+                        "why_it_works": "It prevents fluctuating revenues caused by sales reps juggling prospecting and closing, and inside sales resources are more cost-effective.",
+                        "supporting_evidence": "You can get two inside sales reps for the price of one salesperson."
+                    },
+                    {
+                        "recommendation": "Build content around your personal brand and expertise rather than relying on company page posts or resharing.",
+                        "category": "Messaging",
+                        "why_it_works": "Personal profile posts drive significantly more organic traffic and engagement than corporate page posts.",
+                        "supporting_evidence": "Google has 27 million followers on LinkedIn with posts getting 3-4 likes, whereas employee personal posts achieve much higher engagement."
+                    },
+                    {
+                        "recommendation": "Dedicate 90% of content creation to educational and inspirational material addressing customer problems rather than promoting your own products.",
+                        "category": "Messaging",
+                        "why_it_works": "It allows you to repeatedly reach out and follow up with prospects over time until they are ready to buy.",
+                        "supporting_evidence": "Educating prospects keeps you top of mind so you can return multiple times until they are ready to purchase."
+                    },
+                    {
+                        "recommendation": "Batch record content by filming 20 to 25 videos in a single day to secure 5 to 6 months of weekly posting material.",
+                        "category": "Productivity",
+                        "why_it_works": "It overcomes time constraints by batching content creation into a single high-efficiency day.",
+                        "supporting_evidence": "Recording 20-25 videos in one single day creates minimum five to six months of weekly content."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Sales Engine Architecture",
+                        "purpose": "To structure a scalable sales operation combining sales fuel (content/leads), the sales machine (processes, teams, channels, tooling), and closing.",
+                        "steps": [
+                            "Generate sales fuel by producing valuable bait and educational content.",
+                            "Capture and qualify leads using inside sales roles (SDR/MDR).",
+                            "Execute multi-channel outreach and personalized engagement.",
+                            "Drive prospects through a structured pipeline focusing on closing the next step rather than the final deal prematurely."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Cold outreach conversion rate",
+                        "value": "2%",
+                        "context": "Typical conversion ratio when going out with a product or service without warming up the audience or addressing an active problem."
+                    },
+                    {
+                        "metric": "Cold calling appointment rate",
+                        "value": "1.5%",
+                        "context": "Expected appointments from doing 100 cold calls."
+                    },
+                    {
+                        "metric": "B2B deal closing milestone",
+                        "value": "8th to 12th meeting",
+                        "context": "The window in which 80% of B2B deals are actually closed."
+                    },
+                    {
+                        "metric": "Average deal win rate",
+                        "value": "Up to 15%",
+                        "context": "Percentage of deals closed out of 100 total deals in average Belgian companies."
+                    },
+                    {
+                        "metric": "MRR growth timeframe",
+                        "value": "7 weeks",
+                        "context": "The duration in which software company Regroup tripled their monthly recurring revenue using the outlined sales and content strategy."
+                    }
+                ],
+                "common_mistakes": [
+                    {
+                        "mistake": "Trying to close the deal on the very first meeting instead of closing the next logical step."
+                    },
+                    {
+                        "mistake": "Relying on a single-channel outbound approach like cold calling or cold emailing exclusively."
+                    },
+                    {
+                        "mistake": "Posting content exclusively on corporate company pages instead of leveraging personal expert profiles."
+                    },
+                    {
+                        "mistake": "Spending 90% of content creation time talking about company products and delivery instead of customer problems, inspiration, and education."
+                    },
+                    {
+                        "mistake": "Allowing single sales representatives to manage both prospecting and closing, leading to fluctuating revenues."
+                    }
+                ]
+            }
+        }
+    ]
+}

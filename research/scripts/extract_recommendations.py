@@ -1,4 +1,5 @@
 import json
+import time
 
 from file_utils import (
     get_youtube_folder,
@@ -80,6 +81,8 @@ def process_sources(
 
             print(e)
 
+            time.sleep(10)
+
             continue
 
         print("Gemini response received.")
@@ -125,24 +128,48 @@ def process_sources(
 
         print(f"✓ Saved: {filename}")
 
+        # Prevent hitting Gemini rate limits
+        time.sleep(3)
+
 
 def main():
 
-    expert = "Jason Bay"
+    experts = [
 
-    process_sources(
-        expert=expert,
-        folder=get_youtube_folder(expert),
-        source_type="YouTube",
-    )
+        "Armand Farrokh",
+        "Alex Berman",
+        "Connor Murray",
+        "Donald Kelly",
+        "Jason Bay",
+        "John Barrows",
+        "Michael Humblet",
+        "Morgan J Ingram",
+        "Taylor Haren",
+        "TK Kader"
 
-    process_sources(
-        expert=expert,
-        folder=get_linkedin_folder(expert),
-        source_type="LinkedIn",
-    )
+    ]
 
-    print("\n🎉 Finished processing all sources.")
+    for expert in experts:
+
+        print("\n" + "=" * 80)
+        print(f"Processing Expert: {expert}")
+        print("=" * 80)
+
+        process_sources(
+            expert=expert,
+            folder=get_youtube_folder(expert),
+            source_type="YouTube",
+        )
+
+        process_sources(
+            expert=expert,
+            folder=get_linkedin_folder(expert),
+            source_type="LinkedIn",
+        )
+
+        print(f"\n✓ Finished {expert}")
+
+    print("\n🎉 Finished processing all experts.")
 
 
 if __name__ == "__main__":

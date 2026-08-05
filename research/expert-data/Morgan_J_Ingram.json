@@ -1,0 +1,1944 @@
+{
+    "expert": "Morgan J Ingram",
+    "generated_at": "2026-08-06T01:03:11.303683",
+    "sources": [
+        {
+            "filename": "01 - LinkedIn Sales Navigator The Ultimate Guide to B2B Lead Generation in 2026.md",
+            "source_type": "YouTube",
+            "title": "LinkedIn Sales Navigator: The Ultimate Guide to B2B Lead Generation in 2026",
+            "published": "2026-02-19",
+            "url": "https://www.youtube.com/watch?v=vno7VsbAbFk",
+            "processed": true,
+            "processed_at": "2026-08-06T01:03:17.192735",
+            "extracted": {
+                "summary": "This source teaches a complete LinkedIn Sales Navigator system for B2B lead generation and outbound prospecting. It covers specific search filters to identify decision-makers, strategies for stacking filters, techniques for creating saved search inbound engines, messaging frameworks for profile views and past-company connections, lead list organization, and leveraging Account IQ company growth data for outreach.",
+                "key_topics": [
+                    "Prospecting",
+                    "ICP",
+                    "Messaging",
+                    "Personalization"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Filter leads by 'posted on LinkedIn in the last 30 days' to identify active platform users before sending connection requests.",
+                        "category": "Prospecting",
+                        "why_it_works": "It targets active users, which increases the likelihood of them accepting connection requests and responding.",
+                        "supporting_evidence": "Increases chances for connection request acceptance and response rates based on recent platform activity."
+                    },
+                    {
+                        "recommendation": "Target leads who have been at their company for four to ten months (less than one year) rather than those who recently changed jobs or have been there a long time.",
+                        "category": "ICP",
+                        "why_it_works": "At four months, they know the lay of the land, understand company problems, and are in a position to bring in solutions, whereas brand-new hires are overwhelmed and flooded with noise from other sales reps.",
+                        "supporting_evidence": "Avoids the heavy noise and bombardment that brand-new job changers receive from other sales reps."
+                    },
+                    {
+                        "recommendation": "Filter by leads who follow your company to find low-hanging fruit for connection requests and conversations.",
+                        "category": "Prospecting",
+                        "why_it_works": "People who already follow your company are much easier to convert into accepted connection requests and engaged conversations.",
+                        "supporting_evidence": "Serves as an easy way to get more people to accept connection requests and engage."
+                    },
+                    {
+                        "recommendation": "Use past company filters combined with current company and job title filters to find people who used to work at a customer or competitor account.",
+                        "category": "Research",
+                        "why_it_works": "It establishes an immediate bridge and pathway to reference past work or shared experiences.",
+                        "supporting_evidence": "Allows referencing past work done at companies like HubSpot to build immediate relevance."
+                    },
+                    {
+                        "recommendation": "Reach out to people who recently viewed your profile by asking directly what prompted the view or offering a choice between services and content appreciation.",
+                        "category": "Messaging",
+                        "why_it_works": "Profile viewers are active, low-hanging fruit, and giving them a binary choice starts a dialogue quickly.",
+                        "supporting_evidence": "Allows starting a dialogue that can directly convert into a booked meeting if they are looking for services."
+                    },
+                    {
+                        "recommendation": "Create saved searches for high-intent signals like profile views and recent posts to act as an automated inbound engine.",
+                        "category": "Prospecting",
+                        "why_it_works": "It alerts you to new results automatically so you do not have to check manually every day.",
+                        "supporting_evidence": "Alerts you to new results in real-time when target accounts or specific personas view your profile or post."
+                    },
+                    {
+                        "recommendation": "Prospect using the 'connections of' filter to leverage mutual connections or client networks for introductions.",
+                        "category": "Prospecting",
+                        "why_it_works": "Utilizes established relationships and trusted peers to gain warm referrals into target accounts.",
+                        "supporting_evidence": "Enables getting introductions into target accounts through connections of trusted clients or contacts."
+                    },
+                    {
+                        "recommendation": "Build dedicated lead lists for recently accepted connections and a digital rolodex of past clients or colleagues who change jobs.",
+                        "category": "Prospecting",
+                        "why_it_works": "Recently accepted connections are primed for immediate messaging, and 1st-degree connections who change jobs represent a warm flywheel pipeline.",
+                        "supporting_evidence": "Creates a digital rolodex that generates flywheel pipeline when contacts change jobs."
+                    },
+                    {
+                        "recommendation": "Use InMails to nudge prospects to check another attempt, such as a previously sent email with a specific subject line or a short LinkedIn video.",
+                        "category": "Cold Email",
+                        "why_it_works": "Prospects are more willing to engage when an InMail references and drives attention to a separate, personalized touchpoint.",
+                        "supporting_evidence": "Seen to work with clients targeting mid-market to enterprise organizations ($200M to $1B)."
+                    },
+                    {
+                        "recommendation": "Screenshot company growth distribution, headcount shifts, or job openings from Account IQ and incorporate them into your messaging and subject lines.",
+                        "category": "Research",
+                        "why_it_works": "Hard growth metrics and hiring spikes provide undeniable triggers and relevance for outbound pitches.",
+                        "supporting_evidence": "Highlights department growth percentages and HR job opening increases as direct hooks for sales pitches."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Sales Navigator Lead Stacking System",
+                        "purpose": "To systematically filter Sales Navigator to find, prioritize, and reach out to high-probability decision-makers.",
+                        "steps": [
+                            "Filter by leads active on LinkedIn within the last 30 days.",
+                            "Stack the years in company filter, aiming for a tenure of 4 to 10 months.",
+                            "Filter for leads who follow your company.",
+                            "Layer in past company, current company, and targeted job title boolean searches.",
+                            "Target prospects who have viewed your profile recently."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Pipeline generated",
+                        "value": "$6 million+",
+                        "context": "Generated using the author's Sales Navigator system"
+                    },
+                    {
+                        "metric": "Closed business",
+                        "value": "$48 million+",
+                        "context": "Closed collectively by clients using the system"
+                    },
+                    {
+                        "metric": "Client usage rate benchmark",
+                        "value": "10% to 20%",
+                        "context": "Typical Sales Navigator usage rate seen with clients before implementing the coaching program"
+                    },
+                    {
+                        "metric": "Program duration",
+                        "value": "45 days",
+                        "context": "Length of the Sales Team 6 coaching program"
+                    }
+                ],
+                "common_mistakes": [
+                    "Treating the Sales Navigator home screen as useful",
+                    "Targeting brand-new job changers whom you do not know personally, exposing yourself to excessive noise",
+                    "Relying entirely on net-new prospecting without utilizing connections of trusted contacts for referrals"
+                ]
+            }
+        },
+        {
+            "filename": "02 - This Conversation Changed How I Think About Outbound Forever Muffins with.md",
+            "source_type": "YouTube",
+            "title": "This Conversation Changed How I Think About Outbound Forever | Muffins with Morgan",
+            "published": "2026-03-28",
+            "url": "https://www.youtube.com/watch?v=-C1nL7mr6YA",
+            "processed": true,
+            "processed_at": "2026-08-06T01:03:25.402729",
+            "extracted": {
+                "summary": "This source is a conversation between Morgan J Ingram and sales leader Britney Belli, discussing the evolution of outbound sales, why traditional tactics no longer work, and how sales professionals can adapt in an AI-driven world. They explore the importance of genuine human connection, conducting meaningful research, leveraging networks, using voice and video messaging without being overly salesy, and asking prospects for their opinions and feedback to build trust.",
+                "key_topics": [
+                    "Outbound",
+                    "AI",
+                    "Personalization",
+                    "Cold Email",
+                    "Cold Calling",
+                    "Discovery"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Leverage LLMs like Claude to research executives and understand their motivations based on their LinkedIn pages, podcasts, and interviews.",
+                        "category": "Research",
+                        "why_it_works": "It helps you get to the heart of the human and tailor your message beyond generic AI-generated content.",
+                        "supporting_evidence": "Execs get hundreds of messages a day and delete robotic ones; understanding their human motivations stands out."
+                    },
+                    {
+                        "recommendation": "Reach out to prospects to ask for their opinion, feedback, or perspective rather than pitching your product.",
+                        "category": "Messaging",
+                        "why_it_works": "It removes sales pressure, feels authentic, and establishes trust.",
+                        "supporting_evidence": "Buyers are willing to take calls and give opinions if there is no sales pitch attached."
+                    },
+                    {
+                        "recommendation": "Build an internal army by having conversations with people in product, engineering, and marketing.",
+                        "category": "Other",
+                        "why_it_works": "It builds internal champions and provides insider information and diverse perspectives.",
+                        "supporting_evidence": "Frontline leaders and reps can gain valuable insights and internal support by being curious and talking across departments."
+                    },
+                    {
+                        "recommendation": "Call out the awkwardness of a cold outreach message or a tense conversation directly.",
+                        "category": "Discovery",
+                        "why_it_works": "It shows self-awareness, builds trust, and disarms prospects who dislike salespeople.",
+                        "supporting_evidence": "Naming the perception directly helps clear external roadblocks and leads to more professional conversations."
+                    },
+                    {
+                        "recommendation": "Stop obsessing over activity dashboards and focus energy on feeding the pipeline creatively.",
+                        "category": "Productivity",
+                        "why_it_works": "It reduces anxiety and redirects focus toward inputs and behaviors that actually drive results.",
+                        "supporting_evidence": "Sales leaders note that stopping the constant metric-watching helps reps execute more effectively."
+                    },
+                    {
+                        "recommendation": "Send personalized voice notes on LinkedIn that incorporate light personal details (like travel or events) alongside relevant business triggers.",
+                        "category": "Personalization",
+                        "why_it_works": "It demonstrates real research, adds a human touch, and lowers resistance.",
+                        "supporting_evidence": "Voice notes that sound conversational and unbothered yield better engagement than rigid text pitches."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Outbound Voice Note System",
+                        "purpose": "To break through noise on LinkedIn using personalized, unbothered audio messages.",
+                        "steps": [
+                            "Open with a real, personalized observation or upcoming event (e.g., travel or local context).",
+                            "Reference a specific business trigger found through research (e.g., a new manager hire or team expansion).",
+                            "Tie the trigger to a common challenge and share a brief example of how you helped others solve it.",
+                            "Take the pressure off by telling them it is completely cool if they are not interested."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Touch points cadence",
+                        "value": "11 touch points in 20 days",
+                        "context": "Recommended sequence length, though approach depends heavily on the persona and region."
+                    },
+                    {
+                        "metric": "Response rate increase",
+                        "value": "30%",
+                        "context": "Increase achieved across campaigns after walking new reps through a 45-day outbound system."
+                    }
+                ],
+                "common_mistakes": [
+                    "Sending hundreds of identical, automated emails that go straight to spam",
+                    "Using M dashes and robotic phrasing generated by AI slop",
+                    "Being overly salesy and pitching products immediately in cold outreach",
+                    "Checking activity dashboards constantly instead of focusing on consistent execution",
+                    "Reaching out too many times (e.g., 25 to 30 times) and annoying prospects",
+                    "Blaming outbound as 'dying' instead of adapting to changing buyer behavior"
+                ]
+            }
+        },
+        {
+            "filename": "04 - The Sales Navigator System That Built $30M in B2B Pipeline.md",
+            "source_type": "YouTube",
+            "title": "The Sales Navigator System That Built $30M in B2B Pipeline",
+            "published": "2026-06-11",
+            "url": "https://www.youtube.com/watch?v=7VnSopgJhqI",
+            "processed": true,
+            "processed_at": "2026-08-06T01:03:38.586191",
+            "extracted": {
+                "summary": "Morgan J Ingram explains how to optimize LinkedIn Sales Navigator to generate pipeline by using three specific search filters: less than one year at the company (specifically targeting the 4 to 10 month window), connections of (leveraging executives, customers, and partners for referrals), and posted on LinkedIn in the last 30 days to target active users and increase response rates.",
+                "key_topics": [
+                    "Prospecting",
+                    "Research",
+                    "Personalization"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Use the 'less than one year at the company' Sales Navigator filter and target the 4 to 10 month window for new hires like VPs of sales.",
+                        "category": "Prospecting",
+                        "why_it_works": "Executives are looking to make an impact, have completed their initial 90-day internal survey period, and are building their tech stack and trying to multi-thread into enterprise accounts.",
+                        "supporting_evidence": "Execs take 90 days in fresh leadership to survey people internally; at 4 to 10 months they want to make an impact."
+                    },
+                    {
+                        "recommendation": "Have every account executive and SDR connect with all internal execs, customers, and partners, and ask them for referrals to build pipeline.",
+                        "category": "Prospecting",
+                        "why_it_works": "Leveraging existing relationships through warm referrals results in a high likelihood of getting a meeting set.",
+                        "supporting_evidence": "According to data, about 90% of people say yes when asked for a referral."
+                    },
+                    {
+                        "recommendation": "Use the 'posted on LinkedIn in the last 30 days' filter to find active users on the platform.",
+                        "category": "Prospecting",
+                        "why_it_works": "Active users on the platform have a significantly higher likelihood of responding to messages and accepting connection requests.",
+                        "supporting_evidence": "Response rates have been seen to go from 3% to 9% solely by clicking this filter and targeting active people."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Three-Filter Sales Navigator Playbook",
+                        "purpose": "To treat Sales Navigator as a low-hanging fruit research engine instead of a basic lead list in order to surface higher engagement and response rates.",
+                        "steps": [
+                            "Filter by less than one year at the company, specifically targeting the 4 to 10 month sweet spot.",
+                            "Filter by connections of (leveraging internal executives, customers, and partners) to ask for warm referrals.",
+                            "Filter by posted on LinkedIn in the last 30 days to engage with active platform users."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Pipeline generated via Sales Navigator plays",
+                        "value": "$30 million plus",
+                        "context": "Attributed directly to Sales Navigator tools and techniques across Morgan J Ingram's clients."
+                    },
+                    {
+                        "metric": "Referral agreement rate",
+                        "value": "90%",
+                        "context": "According to data, about 90% of people say yes when asked for a referral."
+                    },
+                    {
+                        "metric": "Response rate increase",
+                        "value": "From 3% to 9%",
+                        "context": "Observed when sales teams use the 'posted on LinkedIn in the last 30 days' filter to find active users."
+                    }
+                ],
+                "common_mistakes": [
+                    "Treating Sales Navigator as just another line item in the tech stack or a basic lead list rather than a low-hanging fruit research engine.",
+                    "Overwhelming internal executives with too many referral names at once instead of limiting requests to three or four names at a time."
+                ]
+            }
+        },
+        {
+            "filename": "05 - What’s Actually Working in Outbound Right Now (Even If LinkedIn Isn’t).md",
+            "source_type": "YouTube",
+            "title": "What’s Actually Working in Outbound Right Now (Even If LinkedIn Isn’t)",
+            "published": "2025-08-09",
+            "url": "https://www.youtube.com/watch?v=l-UKwVS8ENc",
+            "processed": true,
+            "processed_at": "2026-08-06T01:03:46.700549",
+            "extracted": {
+                "summary": "Morgan J. Ingram and guest Jill Bruno discuss current outbound sales strategies during a LinkedIn Labs session. They cover ineffective practices like generic personalization and meeting-for-meeting trades, and emphasize proven approaches including manual prospecting, personalized videos and voice notes on LinkedIn, tailored cold calling based on persona psychology, stacking industry-specific case studies, and leveraging AI for research and prompt-driven messaging.",
+                "key_topics": [
+                    "Prospecting",
+                    "ICP",
+                    "Cold Email",
+                    "Cold Calling",
+                    "Messaging",
+                    "Personalization",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Write 20 personalized emails a day for five days to total 100 manual messages instead of relying on rapid automation or spraying and praying.",
+                        "category": "Cold Email",
+                        "why_it_works": "Taking the time to craft intention-driven messages prevents your emails from being marked as spam, protects your domain reputation, and yields a higher return.",
+                        "supporting_evidence": "Avoid lazy volume metrics and take your time to write 20 really good emails a day to see a larger return."
+                    },
+                    {
+                        "recommendation": "Use LinkedIn connection requests followed by human-crafted voice notes and videos upon acceptance rather than sending standard InMails.",
+                        "category": "Personalization",
+                        "why_it_works": "Traditional InMails and dry-erase board pictures are overused and ignored, whereas voice notes and videos stand out as novel, guaranteed-deliverable human interactions.",
+                        "supporting_evidence": "LinkedIn InMails fail for the HR persona due to inbox saturation, but connection acceptance followed by genuine voice notes and videos captures attention because so few reps use them."
+                    },
+                    {
+                        "recommendation": "Tailor cold calling schedules based on the daily psychology and schedule of your specific buyer persona.",
+                        "category": "Cold Calling",
+                        "why_it_works": "Calling at times when buyers are less intensely occupied (such as early mornings at 6:00 or 7:00 AM for sales leaders, or evenings for technical personas) increases the likelihood of connecting.",
+                        "supporting_evidence": "Calling sales leaders in the middle of the day fails because they are in forecasts or live calls; reaching out at 6 or 7 AM catches them beforehand."
+                    },
+                    {
+                        "recommendation": "Memorize and leverage industry-specific case studies and stories during outbound conversations.",
+                        "category": "Messaging",
+                        "why_it_works": "Sharing relevant past successes gives buyers confidence that you understand their specific industry and reduces their fear of onboarding risks.",
+                        "supporting_evidence": "Memorizing case studies for specific industries dramatically increases conversion rates on cold calls because you have a concrete story to tell."
+                    },
+                    {
+                        "recommendation": "Feed AI tools comprehensive context, including websites, case studies, customer lists, and detailed prompts, then push back to refine the output using a 10-80-10 rule.",
+                        "category": "AI",
+                        "why_it_works": "Feeding detailed information into AI allows it to accurately handle heavy research tasks like mapping private equity portfolio companies or generating targeted messaging sequences.",
+                        "supporting_evidence": "Using Perplexity for research and ChatGPT for generative messaging with detailed prompts saves hours of manual work."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "10-80-10 AI Prompting Rule",
+                        "purpose": "To structure the workflow when using generative AI for sales tasks efficiently and accurately.",
+                        "steps": [
+                            "Put in 10% of the work by feeding detailed prompts, website links, case studies, and specific instructions.",
+                            "Let AI do 80% of the work by generating the initial sequence or research results.",
+                            "Spend the final 10% of your time reviewing, refining, and ensuring the human touch is maintained."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Daily manual email volume",
+                        "value": "20 emails per day",
+                        "context": "Recommended daily manual email output across five days to reach 100 targeted CEOs with intention."
+                    },
+                    {
+                        "metric": "Cold calling volume",
+                        "value": "50 to 100 calls per day",
+                        "context": "A reasonable sweet spot for a full prospecting role using click-to-dial or proper power dialers."
+                    }
+                ],
+                "common_mistakes": [
+                    "Focusing heavily on vanity metrics and high volume while compromising content quality and personal touch.",
+                    "Using generic, vanilla phrasing like 'I hope all is well' or 'Your profile caught my eye.'",
+                    "Attempting to snake into meetings using disingenuous icebreakers (e.g., asking about a college sports game and immediately pitching).",
+                    "Trading meetings as favors ('I'll take a meeting with you if you take a meeting with me') to hit artificial quotas.",
+                    "Jumping straight to AI and automation before learning the fundamentals of a good message.",
+                    "Failing to update your own LinkedIn profile to clearly communicate what you do.",
+                    "Hiding behind a screen and avoiding making phone calls."
+                ]
+            }
+        },
+        {
+            "filename": "06 - The One Outbound Shift That Gave Two SDRs 29% More Opportunities.md",
+            "source_type": "YouTube",
+            "title": "The One Outbound Shift That Gave Two SDRs 29% More Opportunities.",
+            "published": "2026-05-16",
+            "url": "https://www.youtube.com/watch?v=1Fo2pYofcNQ",
+            "processed": true,
+            "processed_at": "2026-08-06T01:03:54.857054",
+            "extracted": {
+                "summary": "This source features a discussion led by Morgan J. Ingram with SDRs Jacob and Ethan, and Sales Executive Ian from Cahooa. They share actionable advice, frameworks, and strategies for improving B2B SaaS outbound pipeline generation, focusing heavily on cold calling, Sales Navigator usage, LinkedIn blank connection requests, and creative email outreach.",
+                "key_topics": [
+                    "Cold Calling",
+                    "Messaging",
+                    "Personalization",
+                    "Prospecting",
+                    "Discovery",
+                    "LinkedIn"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Use blank connection requests on LinkedIn rather than crafting personalized notes.",
+                        "category": "Personalization",
+                        "why_it_works": "Most people do not read connection request notes, and sending a higher volume of blind connections yields better overall acceptance rates.",
+                        "supporting_evidence": "Ian tested 20 blind connects versus 6 perfect connects and found that sending higher volume yielded much better results."
+                    },
+                    {
+                        "recommendation": "Ask follow-up discovery questions and build rapport even after a meeting has already been successfully booked.",
+                        "category": "Discovery",
+                        "why_it_works": "It helps gather deeper context and information that prepares the account executives for the discovery call while strengthening the relationship.",
+                        "supporting_evidence": "Jacob does this consistently, and AEs get valuable context for their calls."
+                    },
+                    {
+                        "recommendation": "Keep personalization in reserve for a second contact or touchpoint rather than using it in the very first outreach.",
+                        "category": "Personalization",
+                        "why_it_works": "Using all tricks in the first email or outreach makes you look overprepared and needy.",
+                        "supporting_evidence": "Ian states that keeping personalization in reserve ensures you still have angles to use if the first contact is ignored."
+                    },
+                    {
+                        "recommendation": "Embed images with industry-specific imagery and value propositions directly into the body of cold emails instead of relying on links or PDFs.",
+                        "category": "Cold Email",
+                        "why_it_works": "Prospects' software screens out links/PDFs, and they simply will not click or download them.",
+                        "supporting_evidence": "Ian uses embedded images with text and value propositions because people won't click links or PDFs."
+                    },
+                    {
+                        "recommendation": "A/B test messaging variations by sending out batches of 300 to measure open and response rates.",
+                        "category": "Messaging",
+                        "why_it_works": "Measuring performance prevents guessing and allows reps to iterate in the direction of data-backed success.",
+                        "supporting_evidence": "Ian uses this method to test cartoons versus diagrams and different industry-specific messaging blocks."
+                    },
+                    {
+                        "recommendation": "Build target lead lists in Sales Navigator using filters for people who have recently switched roles or previously worked at a customer company.",
+                        "category": "Prospecting",
+                        "why_it_works": "It allows reps to call into warm accounts where the prospect already has familiarity with the product or company.",
+                        "supporting_evidence": "Jacob and Ethan leverage SalesNav filters to target people who moved from current clients to non-customer companies."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "PLA Method",
+                        "purpose": "To execute cold call introductions effectively and secure the first 'yes' from a prospect without putting up their guard.",
+                        "steps": [
+                            "P: Pattern interrupt (acknowledge you are interrupting their day out of the blue)",
+                            "L: Light humor / Disarm (acknowledge catching them at the wrong time with a bit of humor)",
+                            "A: The ask (ask for a quick moment to chat or secure the first yes)"
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Pipeline contribution",
+                        "value": "$21 million",
+                        "context": "Contributed via pipeline generation for a client using the Sales Team 6 program."
+                    },
+                    {
+                        "metric": "Opportunities increase",
+                        "value": "29%",
+                        "context": "Increase achieved for two SDRs after implementing outbound shifts and training."
+                    },
+                    {
+                        "metric": "Meetings booked increase",
+                        "value": "26%",
+                        "context": "Achieved through program implementation with clients."
+                    },
+                    {
+                        "metric": "LinkedIn activity increase",
+                        "value": "80%",
+                        "context": "Achieved through targeted outreach and SalesNav processes."
+                    },
+                    {
+                        "metric": "Weekly connection requests limit",
+                        "value": "200",
+                        "context": "The allowed weekly connection request quota on LinkedIn."
+                    }
+                ],
+                "common_mistakes": [
+                    "Overthinking and overcomplicating cold calls instead of focusing on being conversational and interrupting patterns.",
+                    "Performing heavy upfront research and leading cold calls with it, which causes prospects to put up their guard.",
+                    "Sending personalized connection notes on LinkedIn instead of sending blind connections in volume.",
+                    "Including links or downloadable PDFs in cold emails, which security software filters out and prospects refuse to click.",
+                    "Relying on assumptions without A/B testing messaging variations or measuring outreach data.",
+                    "Going straight into pitching without listening to prospect cues, tone, and exact words."
+                ]
+            }
+        },
+        {
+            "filename": "07 - 4 Claude Moves That Generated $1.8M in B2B Pipeline.md",
+            "source_type": "YouTube",
+            "title": "4 Claude Moves That Generated $1.8M in B2B Pipeline",
+            "published": "2026-06-25",
+            "url": "https://www.youtube.com/watch?v=aeu_fcrQM-w",
+            "processed": true,
+            "processed_at": "2026-08-06T01:04:01.367798",
+            "extracted": {
+                "summary": "This source teaches how a B2B seller can use Claude over 30 days to generate pipeline and become a top-performing rep through four main moves: making your ICP an unfair advantage, leveraging trigger points for relevant messaging, training Claude on your authentic voice rather than relying on generic AI output, and building an outbound rhythm based on existing data.",
+                "key_topics": [
+                    "ICP",
+                    "Cold Email",
+                    "Cold Calling",
+                    "Messaging",
+                    "Personalization",
+                    "AI",
+                    "Productivity",
+                    "Prospecting"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Ask Claude to identify the top five challenges, top five priorities, and board-level metrics for your specific buyer persona.",
+                        "category": "Research",
+                        "why_it_works": "It builds business acumen and helps you understand the buyer's world, allowing your messaging to hit relevant points and drive higher response rates.",
+                        "supporting_evidence": "Used across every persona for sales consultancy offers to know what keeps buyers up at night without asking."
+                    },
+                    {
+                        "recommendation": "Identify at least five company-level trigger points and three persona-specific activation points to build trigger lists instead of random outbound lists.",
+                        "category": "Prospecting",
+                        "why_it_works": "Compelling events open the door for you to prospect buyers with high relevancy.",
+                        "supporting_evidence": "A client followed this exact process leveraging Claude and generated $1.8M in pipeline."
+                    },
+                    {
+                        "recommendation": "Feed your top 10 to 20 winning messages into Claude and ask it to analyze common themes and threads to guide future messaging.",
+                        "category": "Messaging",
+                        "why_it_works": "It ensures Claude sounds like you and writes based on proven winning messaging rather than generating generic AI slop.",
+                        "supporting_evidence": "Training Claude on your voice prevents irrelevant output."
+                    },
+                    {
+                        "recommendation": "Analyze data from sales engagement tools and calling software to determine when buyers view/reply to emails and pick up the phone most often, then schedule your prospecting activities during those exact windows.",
+                        "category": "Productivity",
+                        "why_it_works": "It conditions behavior to prospect within high-activity time slots, ensuring you actually get opportunities to have conversations.",
+                        "supporting_evidence": "Calling in time slots with no activity yields no results regardless of seller skill level."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "The Four-Move Claude Outbound Framework",
+                        "purpose": "To build an efficient, AI-assisted outbound sales engine that drives pipeline.",
+                        "steps": [
+                            "Make your ICP an unfair advantage by researching buyer challenges, priorities, and board metrics using Claude.",
+                            "Build trigger lists based on compelling events and relevant activation points rather than random lists.",
+                            "Train Claude on your voice by feeding it winning messaging screenshots.",
+                            "Build an outbound rhythm by mapping calling and emailing activities to peak data-driven time slots."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Pipeline generated",
+                        "value": "$1.8M",
+                        "context": "Generated by a client using the described Claude outbound process."
+                    }
+                ],
+                "common_mistakes": [
+                    "Building random outbound lists without focusing on specific triggers or ICP research.",
+                    "Asking AI to write generic emails and cold call scripts without training it on your own voice.",
+                    "Calling and emailing during time slots that have no user activity or engagement data."
+                ]
+            }
+        },
+        {
+            "filename": "08 - Why Personalized Video is the Most Underutilized Outbound Tactic in B2B Sales.md",
+            "source_type": "YouTube",
+            "title": "Why Personalized Video is the Most Underutilized Outbound Tactic in B2B Sales (Full Breakdown)",
+            "published": "2026-04-09",
+            "url": "https://www.youtube.com/watch?v=HkppuJCC4ZM",
+            "processed": true,
+            "processed_at": "2026-08-06T01:04:10.796565",
+            "extracted": {
+                "summary": "This source teaches how to use personalized outbound video as an unscalable, high-converting tactic in B2B sales. Morgan J Ingram explains that executives receive very few video messages, making them a strong competitive advantage. The transcript outlines the math behind doing five videos a day, provides the 'movie trailer method' and '10-30-10' framework for structuring 35-to-45-second videos based on observations, and gives tactical recording tips using an iPhone.",
+                "key_topics": [
+                    "Prospecting",
+                    "Cold Email",
+                    "Messaging",
+                    "Personalization",
+                    "Cold Calling",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Send five personalized videos a day per rep to build pipeline through unscalable human touch.",
+                        "category": "Prospecting",
+                        "why_it_works": "Competitors rely heavily on AI automation and mass emails, making human-touch personalized videos stand out in crowded inboxes where executives receive very few videos.",
+                        "supporting_evidence": "Doing 5 videos a day takes about 45 minutes; 20 reps sending 100 videos each per month totals 2,000 videos, yielding 200 meetings at a 10% conversion rate."
+                    },
+                    {
+                        "recommendation": "Send personalized videos via LinkedIn to first-degree connections or via email to prospects who have shown high engagement by opening emails multiple times.",
+                        "category": "Personalization",
+                        "why_it_works": "First-degree connections on LinkedIn and highly engaged email openers have a higher chance of opportunity and responsiveness.",
+                        "supporting_evidence": "LinkedIn is cited as the best way to do it because you are first-degree connected, while email should target people who are already opening emails a couple of times."
+                    },
+                    {
+                        "recommendation": "Structure outbound videos using the 10-30-10 framework: a 10-second pattern interrupt observation, a 30-second value proposition/offer, and a 10-second low-friction call to action.",
+                        "category": "Messaging",
+                        "why_it_works": "Keeping videos between 35 and 45 seconds grabs interest without trying to hard-sell the product on the initial touchpoint.",
+                        "supporting_evidence": "Successful movie trailers and high-performing outbound videos are kept short to intrigue the prospect enough to book a call."
+                    },
+                    {
+                        "recommendation": "Base your initial observation on one of three specific areas: the person (e.g., recent post or blog), the company (e.g., new executive or product update), or the persona (e.g., common challenges and priorities).",
+                        "category": "Research",
+                        "why_it_works": "It ensures the outreach is relevant and avoids generic or creepy messaging.",
+                        "supporting_evidence": "Millions of outbound messages studied show there are only three observations you can make."
+                    },
+                    {
+                        "recommendation": "Record videos on an iPhone while standing up, ensuring good lighting, a smile, a professional presentation, and a maximum of three takes.",
+                        "category": "Productivity",
+                        "why_it_works": "Standing increases energy, and limiting takes prevents over-complicating the process while maintaining authenticity.",
+                        "supporting_evidence": "People ignore videos where the sender looks like they are taken hostage; keeping it simple on an iPhone ensures it gets done rather than striving for perfection."
+                    },
+                    {
+                        "recommendation": "Follow up on LinkedIn video messages 2 to 3 days later by asking the prospect for feedback.",
+                        "category": "Follow-up",
+                        "why_it_works": "Psychologically, people love giving feedback, making it easier for them to reply compared to other asks.",
+                        "supporting_evidence": "Asking for feedback yields higher response rates than asking for other things."
+                    },
+                    {
+                        "recommendation": "Pilot the video outbound motion with a small, committed group of 3 to 5 reps before scaling it across the organization.",
+                        "category": "Productivity",
+                        "why_it_works": "It allows the team to analyze response rates and assess whether the system works without distracting uncommitted reps.",
+                        "supporting_evidence": "A thousand videos generated by a small team is enough to assess effectiveness and track response rates."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Movie Trailer Method",
+                        "purpose": "To interest a prospect enough to book a call rather than attempting to sell the product directly within the video.",
+                        "steps": [
+                            "Keep the video length between 35 and 45 seconds (under 50 seconds total).",
+                            "Execute the first 10 seconds as a pattern interrupt using an observation.",
+                            "Spend the next 30 seconds explaining your offer and value proposition.",
+                            "End the final 10 seconds with a low-friction call to action that plants a seed."
+                        ]
+                    },
+                    {
+                        "name": "AMP Observation Outbound Framework",
+                        "purpose": "To gather relevant and non-creepy reasons for reaching out to a prospect.",
+                        "steps": [
+                            "Make an observation on the individual person (e.g., LinkedIn post, comments, blog post, YouTube interview).",
+                            "Make an observation on the company (e.g., new executive, product update).",
+                            "Fall back on the persona's common challenges, priorities, and obstacles if no specific company or personal data is found."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "executive video volume received",
+                        "value": "1 to 3 videos in the past 12 months (and 0 for some executives)",
+                        "context": "Responses from 50 executives including VPs of sales, CROs, CMOs, and CISOs when asked how many personalized videos they received last year."
+                    },
+                    {
+                        "metric": "recommended daily video volume",
+                        "value": "5 personalized videos a day per rep",
+                        "context": "Takes about 45 minutes of work per day."
+                    },
+                    {
+                        "metric": "monthly video output for a team",
+                        "value": "2,000 videos",
+                        "context": "Generated by 20 reps sending 100 videos each per month."
+                    },
+                    {
+                        "metric": "projected conversion rate and pipeline",
+                        "value": "10% conversion rate generating 200 meetings and $4M in pipeline",
+                        "context": "Based on 2,000 monthly videos sent by a team of 20 reps with an average deal size of $20,000."
+                    },
+                    {
+                        "metric": "successful video duration",
+                        "value": "35 to 45 seconds (less than 50 seconds)",
+                        "context": "The optimal time range for outbound prospecting videos based on movie trailer studies and successful execution."
+                    },
+                    {
+                        "metric": "program duration",
+                        "value": "45 days",
+                        "context": "The length of the Sales Team 6 program designed to integrate social selling and outbound channels."
+                    },
+                    {
+                        "metric": "client response rate benchmark",
+                        "value": "35% response rate",
+                        "context": "Achieved by a cybersecurity space client using personalized video to book meetings with CISOs."
+                    }
+                ],
+                "common_mistakes": [
+                    "Relying entirely on AI automation and mass efficiency without maintaining a human touch.",
+                    "Being creepy by referencing personal vacation details in outbound messages when you do not know the person.",
+                    "Using generic opening lines like 'let's talk about some synergies'.",
+                    "Trying to sell the entire product or solution inside a short prospecting video.",
+                    "Sending videos while looking unpresentable, stressed, or lacking energy (looking 'like you've been taken hostage').",
+                    "Spending excessive time trying to make videos perfect instead of recording a maximum of three takes and getting them done.",
+                    "Selecting uncommitted reps when running a pilot test for a new outbound system."
+                ]
+            }
+        },
+        {
+            "filename": "09 - The New Way to Win on LinkedIn in 2025 (Even If You’ve Been Selling for 10+.md",
+            "source_type": "YouTube",
+            "title": "The New Way to Win on LinkedIn in 2025 (Even If You’ve Been Selling for 10+ Years)",
+            "published": "2026-04-09",
+            "url": "https://www.youtube.com/watch?v=9TeOPGRn-MU",
+            "processed": true,
+            "processed_at": "2026-08-06T01:04:19.739389",
+            "extracted": {
+                "summary": "Morgan J Ingram presents a tactical, human-led B2B outbound sales strategy centered on LinkedIn for 2025. The session teaches sales professionals how to optimize SalesNav searches, replace traditional messaging with short video and voice notes, leverage behavioral insights, and utilize AI for content curation and research.",
+                "key_topics": [
+                    "LinkedIn",
+                    "Prospecting",
+                    "Cold Email",
+                    "Cold Calling",
+                    "Messaging",
+                    "Personalization",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Use five specific SalesNav filters: job titles, follows your company, profile views, less than one year active in the company, and posted in the last 30 days.",
+                        "category": "Prospecting",
+                        "why_it_works": "Focuses on users who are actively engaged on the LinkedIn platform, leading to a higher connection acceptance rate.",
+                        "supporting_evidence": "Posted in the last 30 days is the biggest filter to target active users and increase conversion rates."
+                    },
+                    {
+                        "recommendation": "Connect with all people who currently follow your company page and match your target account list.",
+                        "category": "Prospecting",
+                        "why_it_works": "They are low-hanging fruit with a higher propensity to accept connection requests and engage.",
+                        "supporting_evidence": "Increases network reach and acceptance rates for target accounts."
+                    },
+                    {
+                        "recommendation": "Upload past customer lists and exclude current client domains in SalesNav past-company filters to track when former users move to target accounts.",
+                        "category": "Research",
+                        "why_it_works": "Allows reps to leverage warm relationships with individuals who previously used and liked your product at a new target account.",
+                        "supporting_evidence": "Anyone who used your service in the past and liked it makes outbound conversion significantly easier."
+                    },
+                    {
+                        "recommendation": "Send blank connection requests without a personalized note.",
+                        "category": "Prospecting",
+                        "why_it_works": "Personalized connection requests often trigger immediate pitching and lower conversion rates.",
+                        "supporting_evidence": "Blank connection requests increase overall acceptance rates."
+                    },
+                    {
+                        "recommendation": "Send connection requests outside of normal working hours, such as afternoon or evening windows.",
+                        "category": "Productivity",
+                        "why_it_works": "Prospects check LinkedIn outside of core meeting hours when they are reviewing notifications.",
+                        "supporting_evidence": "Window of 4:00 PM to 6:30 PM local time captures prospects returning online."
+                    },
+                    {
+                        "recommendation": "Send video and voice notes on LinkedIn to stand out from automated text messaging.",
+                        "category": "Personalization",
+                        "why_it_works": "Humanizes outbound communication and demonstrates deliberate effort rather than bot behavior.",
+                        "supporting_evidence": "Generates strong response rates and positive sentiment from prospects."
+                    },
+                    {
+                        "recommendation": "Keep video outreach under 50 seconds, record them on an iPhone, and target five videos per day.",
+                        "category": "Cold Email",
+                        "why_it_works": "Maintains conciseness and builds a sustainable, high-converting outbound habit over time.",
+                        "supporting_evidence": "Doing 5 videos a day equals 25 a week and 100 a month, generating predictable AB test data."
+                    },
+                    {
+                        "recommendation": "Use a soft ask or low-friction question rather than pitching a meeting directly in initial outreach.",
+                        "category": "Messaging",
+                        "why_it_works": "Initiates a natural dialogue and uncovers context before pushing for a calendar invite.",
+                        "supporting_evidence": "Asking a conversational question like 'how are you using LinkedIn in your mix?' successfully opens discussions with executives."
+                    },
+                    {
+                        "recommendation": "Curate industry content by summarizing blog posts, white papers, or podcasts twice a month rather than trying to be a daily content creator.",
+                        "category": "Other",
+                        "why_it_works": "Saves time while building professional visibility and tagging sources to draw relevant industry eyes.",
+                        "supporting_evidence": "Avoids the burnout of traditional 'post daily' advice while leveraging network effects."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Observation-Led Messaging Framework",
+                        "purpose": "To create relevant, non-spammy outreach based on specific prospect data points.",
+                        "steps": [
+                            "Find an observation via recent posts, persona challenges, or company triggers (e.g., hiring or promotions).",
+                            "Open the message by acknowledging the observation without making aggressive assumptions.",
+                            "Ask a low-friction, conversational question related to their operational challenges."
+                        ]
+                    },
+                    {
+                        "name": "AI Message Training System",
+                        "purpose": "To replicate successful messaging patterns using large language models.",
+                        "steps": [
+                            "Take the transcripts of video or text messages that successfully generated a response.",
+                            "Input the successful transcripts into an AI tool (such as Claude or ChatGPT).",
+                            "Instruct the AI to analyze the psychological triggers, NLP, and phrasing that drove results to generate scaled templates."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Connection request limit",
+                        "value": "200 per week",
+                        "context": "Recommended limit when prospecting through SalesNav."
+                    },
+                    {
+                        "metric": "Video outreach volume",
+                        "value": "5 per day",
+                        "context": "Target volume to build a sustainable monthly sample size of 100 video messages."
+                    },
+                    {
+                        "metric": "Video duration limit",
+                        "value": "Under 50 seconds",
+                        "context": "Recommended maximum length for LinkedIn video messages to maintain prospect attention."
+                    },
+                    {
+                        "metric": "Response rate",
+                        "value": "30%",
+                        "context": "Typical response rate achieved with tailored video outreach."
+                    }
+                ],
+                "common_mistakes": [
+                    "Sending personalized notes inside connection requests",
+                    "Overthinking video messages and recording more than three takes",
+                    "Following generic creator advice to post daily, make 100 daily comments, and aggressively cold DM every profile viewer",
+                    "Pitching a direct calendar meeting immediately instead of starting a conversational dialogue"
+                ]
+            }
+        },
+        {
+            "filename": "10 - The New Way to Do LinkedIn Outbound in 2026.md",
+            "source_type": "YouTube",
+            "title": "The New Way to Do LinkedIn Outbound in 2026",
+            "published": "2026-05-04",
+            "url": "https://www.youtube.com/watch?v=TTPyth2jrcQ",
+            "processed": true,
+            "processed_at": "2026-08-06T01:04:29.297569",
+            "extracted": {
+                "summary": "This source teaches modern LinkedIn outbound prospecting strategies for B2B sales development. It covers transitioning from formal, email-like messages to short, humanized, and sometimes lowercase DMs. It also details leveraging personalized connection notes, targeted sports-related wagers or industry-relevant hooks, and follow-up sequences utilizing mobile video messages rather than text-only paths.",
+                "key_topics": [
+                    "Prospecting",
+                    "Cold Email",
+                    "Cold Calling",
+                    "Messaging",
+                    "Personalization",
+                    "Follow-up",
+                    "AI"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Send short, two to three sentence connection notes that acknowledge skepticism upfront.",
+                        "category": "Prospecting",
+                        "why_it_works": "It disarms the prospect and feels more human than a traditional sales pitch.",
+                        "supporting_evidence": "Leads to higher response rates compared to long paragraphs."
+                    },
+                    {
+                        "recommendation": "Treat LinkedIn like texting or a casual social media platform rather than a second email.",
+                        "category": "Messaging",
+                        "why_it_works": "Prospects ignore long-form paragraphs formatted like emails.",
+                        "supporting_evidence": "Eliminating paragraphs and treating it like a DM increases engagement."
+                    },
+                    {
+                        "recommendation": "Test sending messages in all lowercase letters.",
+                        "category": "Messaging",
+                        "why_it_works": "It makes the sender look busy and mimics how people reply when stepping out of a meeting.",
+                        "supporting_evidence": "Helps break through executive guard and increases responses."
+                    },
+                    {
+                        "recommendation": "Send blank connection requests without notes in the evening.",
+                        "category": "Prospecting",
+                        "why_it_works": "It yields a higher acceptance rate than sending an immediate pitch.",
+                        "supporting_evidence": "Higher acceptance rates lead directly into sending more videos."
+                    },
+                    {
+                        "recommendation": "Use mobile video messages as a follow-up avenue after initial text messages.",
+                        "category": "Personalization",
+                        "why_it_works": "Seeing a real, unpolished human face builds trust and stands out.",
+                        "supporting_evidence": "Prompted a direct response from a prospect who ignored previous text messages."
+                    },
+                    {
+                        "recommendation": "Tap into prospect locations, hometowns, or alma maters for personalization.",
+                        "category": "Personalization",
+                        "why_it_works": "People love when you compliment or relate to where they went to school or currently live.",
+                        "supporting_evidence": "Leads to prospects being more likely to learn more."
+                    },
+                    {
+                        "recommendation": "Remove AI-generated dashes and clear out generic AI emojis from automated message drafts.",
+                        "category": "AI",
+                        "why_it_works": "Dashes scream AI and trigger prospect skepticism.",
+                        "supporting_evidence": "Removing them prevents messages from looking like they were generated by AI."
+                    },
+                    {
+                        "recommendation": "Incorporate 'LinkedIn after dark' by sending messages during evening off-business hours.",
+                        "category": "Follow-up",
+                        "why_it_works": "Prospects are off the clock and more responsive on their couches.",
+                        "supporting_evidence": "Yields a high number of responses."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "LinkedIn Outbound Follow-Up Sequence",
+                        "purpose": "To systematically engage prospects on LinkedIn without being overly aggressive.",
+                        "steps": [
+                            "Send a short two-to-three sentence connection note calling out their work and acknowledging skepticism.",
+                            "Wait two to three days (Monday through Wednesday).",
+                            "Follow up with a personalized mobile video message on Friday.",
+                            "If no response, follow up with a final compact message, then pause outreach for 60 to 90 days before restarting with a fresh oneliner."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "increase in opportunities",
+                        "value": "29%",
+                        "context": "Achieved by a client 45 days post-program using Sales Team 6 methodology"
+                    },
+                    {
+                        "metric": "increase in meetings booked",
+                        "value": "26%",
+                        "context": "Achieved by a client 45 days post-program"
+                    },
+                    {
+                        "metric": "pipeline attributed",
+                        "value": "$21 million",
+                        "context": "Pipeline created for a B2B client following outbound training"
+                    },
+                    {
+                        "metric": "outbound meeting source breakdown",
+                        "value": "80% LinkedIn, 20% email",
+                        "context": "Proportion of meetings booked by the expert via different channels"
+                    },
+                    {
+                        "metric": "response rate for wager-based hooks",
+                        "value": "40%",
+                        "context": "Response rate from first LinkedIn message utilizing a sports wager hook"
+                    },
+                    {
+                        "metric": "response rate for cold outbound connection notes",
+                        "value": "30%",
+                        "context": "Response rate from standard cold outbound connection notes"
+                    }
+                ],
+                "common_mistakes": [
+                    "Treating LinkedIn like a second email by sending long paragraphs",
+                    "Overthinking video messages and striving for absolute perfection",
+                    "Using AI-generated dashes and generic emojis that scream automation",
+                    "Making up false locations or fabricated personal connections",
+                    "Following up too frequently within a short time span"
+                ]
+            }
+        },
+        {
+            "filename": "11 - How One Rep Cracked LinkedIn Outbound and Booked 19 Meetings Muffins with.md",
+            "source_type": "YouTube",
+            "title": "How One Rep Cracked LinkedIn Outbound and Booked 19 Meetings | Muffins with Morgan",
+            "published": "2026-03-23",
+            "url": "https://www.youtube.com/watch?v=LORxcZTCV2o",
+            "processed": true,
+            "processed_at": "2026-08-06T01:04:37.410876",
+            "extracted": {
+                "summary": "This source teaches how sales professionals can leverage LinkedIn video Direct Messages (DMs) and persistence to generate B2B outbound pipeline, book meetings, and close deals. Expert Morgan J. Ingram and guest Tco walk through real message examples, practical frameworks, and psychological triggers like leveraging personal milestones and open-ended calls-to-action.",
+                "key_topics": [
+                    "Prospecting",
+                    "Cold Email",
+                    "Cold Calling",
+                    "Messaging",
+                    "Discovery",
+                    "Personalization",
+                    "Follow-up",
+                    "AI",
+                    "Productivity",
+                    "Time Management"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Send native video DMs on LinkedIn holding the camera in your hand to show authenticity.",
+                        "category": "Prospecting",
+                        "why_it_works": "It differentiates you from automated AI bots and generic text messages, showing prospects you are a real human.",
+                        "supporting_evidence": "Tco reports that natural videos holding the phone in hand convert at a higher clip than professional button-up or tripod setups."
+                    },
+                    {
+                        "recommendation": "Send blank connection requests on LinkedIn rather than highly personalized notes.",
+                        "category": "Prospecting",
+                        "why_it_works": "Psychologically, people accept blank connection requests at higher rates than personalized ones.",
+                        "supporting_evidence": "Morgan J Ingram notes that blank requests yield higher acceptance rates across client campaigns."
+                    },
+                    {
+                        "recommendation": "Start video DMs with an open palm and a smile.",
+                        "category": "Prospecting",
+                        "why_it_works": "Psychologically, an open palm signals that you come in peace and are on the same team, whereas serious or closed thumbnails decrease click rates.",
+                        "supporting_evidence": "Tco compares it to law enforcement protocols ('put your hands up') and notes people do not click on 'gargoyle' thumbnails."
+                    },
+                    {
+                        "recommendation": "Use milestones like work anniversaries and birthdays as conversation starters.",
+                        "category": "Follow-up",
+                        "why_it_works": "It keeps you top of mind organically without pitching right away, making subsequent touchpoints feel warmer.",
+                        "supporting_evidence": "Tco successfully engaged a dormant prospect and closed a long-term deal by sending a 10-year work anniversary congratulation."
+                    },
+                    {
+                        "recommendation": "Move business conversations out of LinkedIn and into email as quickly as possible.",
+                        "category": "Follow-up",
+                        "why_it_works": "LinkedIn inboxes are cluttered with pseudo-personal noise, whereas prospects actively work in their business email inboxes.",
+                        "supporting_evidence": "Tco utilizes keyboard shortcuts via Text Blaze to request emails when the LinkedIn inbox gets too crowded."
+                    },
+                    {
+                        "recommendation": "Wear casual clothes like a t-shirt or hat in prospecting videos.",
+                        "category": "Personalization",
+                        "why_it_works": "It lowers the prospect's guard and feels less like a traditional sales pitch.",
+                        "supporting_evidence": "Tco received significantly more replies wearing casual clothes compared to button-ups or polos."
+                    },
+                    {
+                        "recommendation": "Space out your outreach activities instead of executing them all within a 24-hour period.",
+                        "category": "Follow-up",
+                        "why_it_works": "Just like email sequences, spacing out activities builds relevancy and associates you with a solution over time.",
+                        "supporting_evidence": "Tco spaces out likes, comments, and video messages over weeks to build credibility."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "The 10-20-10 Video DM Framework",
+                        "purpose": "To structure outbound video messages on LinkedIn for optimal length and conversion.",
+                        "steps": [
+                            "0-10 seconds (Trigger): Hook the viewer by asking for thoughts, hoping it feels different, or addressing the awkwardness.",
+                            "10-30 seconds (Value Prop): State the reason for reaching out using observation-based bucket questions (e.g., helping leaders tired of X).",
+                            "30-40 seconds (CTA): Ask an open-ended question or request open-mindedness for a chat."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Average phone call connection rate",
+                        "value": "2 to 5%",
+                        "context": "Traditional calling method results cited as a driver for turning to LinkedIn video DMs."
+                    },
+                    {
+                        "metric": "Pipeline and revenue generated",
+                        "value": "Over $2.5 million",
+                        "context": "Generated by Tco solely from doing video DMs over a career selling smaller and larger sales cycles."
+                    },
+                    {
+                        "metric": "Video DM campaign performance",
+                        "value": "288 video DMs sent, 57 replies",
+                        "context": "Tco's data showing the volume required for outbound success, noting that multiple persistent messages drove the majority of replies."
+                    }
+                ],
+                "common_mistakes": [
+                    "Sending video DMs with bad, unsmiling thumbnails ('gargoyles').",
+                    "Wasting precious video time introducing your name and company instead of jumping straight into the message.",
+                    "Over-engineering scripts to sound formal rather than talking like a normal human.",
+                    "Quitting after sending only one or two video DMs instead of committing to volume (e.g., 20 to 30) and persistent follow-ups."
+                ]
+            }
+        },
+        {
+            "filename": "12 - The Video Prospecting Playbook That Actually Works.md",
+            "source_type": "YouTube",
+            "title": "The Video Prospecting Playbook That Actually Works",
+            "published": "2026-04-09",
+            "url": "https://www.youtube.com/watch?v=81vTeS2Phu4",
+            "processed": true,
+            "processed_at": "2026-08-06T01:04:45.688072",
+            "extracted": {
+                "summary": "This source teaches a video prospecting playbook designed to make sales outreach simple, human, and scalable. It covers the psychological reframing of video messages as virtual handshakes or live cold calls, a 5-step video recording technique, the 103010 observation framework for structuring messages under 50 seconds without perfectionism or excessive editing, and strategies for tracking metrics and following up.",
+                "key_topics": [
+                    "Prospecting",
+                    "Cold Calling",
+                    "Messaging",
+                    "Personalization",
+                    "Follow-up"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Smile in your video message to appear approachable rather than looking interrogated or held hostage.",
+                        "category": "Personalization",
+                        "why_it_works": "It makes you look approachable and reasonable.",
+                        "supporting_evidence": "Most people look like they are being interrogated, which does not get replies."
+                    },
+                    {
+                        "recommendation": "Record videos while standing up.",
+                        "category": "Productivity",
+                        "why_it_works": "It opens up the diaphragm and makes you feel like you are talking directly to a person.",
+                        "supporting_evidence": "The expert found that videos recorded standing up are better than those recorded sitting down."
+                    },
+                    {
+                        "recommendation": "Record your initial video prospecting messages using your iPhone or Android front camera to start.",
+                        "category": "Prospecting",
+                        "why_it_works": "It is more natural, human, and easier to do, and correlates with higher opportunity conversion rates on LinkedIn.",
+                        "supporting_evidence": "Video messaging through LinkedIn is the best way to convert overall opportunities when started on a phone."
+                    },
+                    {
+                        "recommendation": "Look directly at the camera lens instead of looking at yourself on the screen while recording.",
+                        "category": "Personalization",
+                        "why_it_works": "It avoids the cringe of watching yourself record and makes you feel and appear like you are talking directly to the person.",
+                        "supporting_evidence": "Directing focus to the camera lens gives more confidence and clear direction."
+                    },
+                    {
+                        "recommendation": "Base your video outreach on the AMP outbound observation framework using company, personal, or persona research levels.",
+                        "category": "Research",
+                        "why_it_works": "It provides confidence in what you are saying and ensures relevance over automated AI slop.",
+                        "supporting_evidence": "Personal observation ranks highest in importance, followed by company insights and persona challenges."
+                    },
+                    {
+                        "recommendation": "Structure your video like a movie trailer using the 103010 framework, keeping the total length under 50 seconds.",
+                        "category": "Messaging",
+                        "why_it_works": "Keeping it short and structured drives higher engagement and responses.",
+                        "supporting_evidence": "The 103010 framework consists of 10 seconds for the reason for the video, 30 seconds for the value prop, and 10 seconds for a call to action."
+                    },
+                    {
+                        "recommendation": "Plant seeds with open-ended questions rather than always pitching a direct meeting.",
+                        "category": "Messaging",
+                        "why_it_works": "It starts conversations naturally and reduces pressure.",
+                        "supporting_evidence": "Open-ended questions lead into dialogues that eventually secure meetings."
+                    },
+                    {
+                        "recommendation": "Follow up on unresponsive video messages by asking for feedback.",
+                        "category": "Follow-up",
+                        "why_it_works": "Psychologically, people enjoy giving feedback (evidenced by Yelp and G2 reviews), whereas checking-in or bumping messages are annoying.",
+                        "supporting_evidence": "Asking for feedback reliably secures a response from prospects."
+                    },
+                    {
+                        "recommendation": "Send a personalized video via email only after an email gets multiple views as a heat trigger.",
+                        "category": "Cold Email",
+                        "why_it_works": "It targets prospects who have already shown baseline engagement rather than going straight to spam on touch one.",
+                        "supporting_evidence": "Emails typically get views that indicate engagement, making them ripe for video follow-up."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "AMP Outbound Observation Framework",
+                        "purpose": "To structure research and outreach insights for target accounts.",
+                        "steps": [
+                            "Observation: Identify an insight about the prospect (company, personal, or persona level).",
+                            "Context: Add context to the observation.",
+                            "Pain Point: Highlight the consequence of the issue.",
+                            "Solution: Explain how you can help.",
+                            "Call to Action (CTA): Request a response or meeting."
+                        ]
+                    },
+                    {
+                        "name": "103010 Framework",
+                        "purpose": "To structure prospecting video scripts like a movie trailer under 50 seconds.",
+                        "steps": [
+                            "First 10 seconds: State the reason for the actual video.",
+                            "Next 30 seconds: Deliver the value proposition.",
+                            "Last 10 seconds: Issue a call to action."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Video messaging video count",
+                        "value": "Over 10,000",
+                        "context": "Total number of video prospecting videos done by the expert."
+                    },
+                    {
+                        "metric": "Video message reply rate",
+                        "value": "20%",
+                        "context": "57 replies out of 288 total video messages sent."
+                    },
+                    {
+                        "metric": "Booked meeting conversion rate from video replies",
+                        "value": "33%",
+                        "context": "19 meetings booked out of 57 video message replies."
+                    }
+                ],
+                "common_mistakes": [
+                    "Letting perfectionism stop you from sending videos",
+                    "Looking like you are being interrogated or held hostage instead of smiling",
+                    "Overthinking video editing when no editing is necessary",
+                    "Sending AI slop and irrelevant messages instead of personalized observations",
+                    "Asking people for 'their thoughts' or 'checking in' during follow-ups instead of asking for feedback"
+                ]
+            }
+        },
+        {
+            "filename": "13 - The Prospecting Playbook Nobody Taught You Muffins with Morgan.md",
+            "source_type": "YouTube",
+            "title": "The Prospecting Playbook Nobody Taught You | Muffins with Morgan",
+            "published": "2026-03-14",
+            "url": "https://www.youtube.com/watch?v=4UZuTQBlCGg",
+            "processed": true,
+            "processed_at": "2026-08-06T01:04:53.994538",
+            "extracted": {
+                "summary": "This source teaches a modern B2B outbound prospecting strategy focused on leveraging personalized LinkedIn video messages sent via iPhone instead of traditional automated email blasts. The expert, Morgan J. Ingram, and guest, Ryan Ganet, discuss how to structure these short, human-centric video messages using a framework of observation, insight, and proof points to book higher-quality discovery meetings.",
+                "key_topics": [
+                    "Prospecting",
+                    "Cold Email",
+                    "Messaging",
+                    "Personalization",
+                    "AI"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Send personalized iPhone video messages on LinkedIn as an extension of cold calling.",
+                        "category": "Personalization",
+                        "why_it_works": "It cuts through spam and pattern-interrupts senior leaders who are flooded with generic outreach, showing that a real human wants to build a professional relationship.",
+                        "supporting_evidence": "Results in significantly higher reply rates than email (e.g., getting 2-3 replies and 1-2 meetings per week out of 20-25 videos sent)."
+                    },
+                    {
+                        "recommendation": "Use bullet points instead of a full script when recording video messages.",
+                        "category": "Messaging",
+                        "why_it_works": "Prevents the speaker from sounding robotic, scripted, or unnatural while ensuring key value points are still hit.",
+                        "supporting_evidence": "Helps maintain a conversational tone and natural delivery under a 60-second limit."
+                    },
+                    {
+                        "recommendation": "Send LinkedIn connection requests during the evening time (4:30 PM to 8:00 PM local time).",
+                        "category": "Prospecting",
+                        "why_it_works": "Prospects are more active on social media after finishing their workday, increasing acceptance rates.",
+                        "supporting_evidence": "Data shows higher acceptance rates during evening hours."
+                    },
+                    {
+                        "recommendation": "Send blank LinkedIn connection requests without adding a note.",
+                        "category": "Prospecting",
+                        "why_it_works": "It runs counterintuitive to traditional advice but yields a higher acceptance rate almost every single time.",
+                        "supporting_evidence": "Data proves higher acceptance rates for blank connection requests compared to notes."
+                    },
+                    {
+                        "recommendation": "Keep prospecting videos brief and under a minute long.",
+                        "category": "Messaging",
+                        "why_it_works": "Short videos force the sender to distill the message into key pain points and prevent the prospect from facing the mental hurdle of a long video.",
+                        "supporting_evidence": "Videos crossing the 55-second mark face lower completion and engagement due to perceived time investment."
+                    },
+                    {
+                        "recommendation": "Wait 3 to 5 days after a LinkedIn connection is accepted before sending a video message.",
+                        "category": "Follow-up",
+                        "why_it_works": "It avoids looking overly eager or like an automated AI bot that immediately pings upon connection.",
+                        "supporting_evidence": "Builds a natural pacing between the initial connection and the first real human touchpoint."
+                    },
+                    {
+                        "recommendation": "Follow up on unresponded LinkedIn videos after a week by asking for feedback on the video.",
+                        "category": "Follow-up",
+                        "why_it_works": "People naturally want to give feedback when asked, which brings the message back up in their feed and prompts re-engagement.",
+                        "supporting_evidence": "Prompts easy replies from prospects willing to share what resonated or did not."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "LinkedIn Video Messaging Framework",
+                        "purpose": "To structure short, high-converting video messages that secure prospect attention and meetings.",
+                        "steps": [
+                            "Start with a unique observation (e.g., a new job, recent company post, or open roles).",
+                            "Tie the observation to an insight or value-add regarding their business problem.",
+                            "Provide a relevant proof point or connective tissue showing past success with a similar partner.",
+                            "Deliver a low-friction ask to connect or explore further."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Target video volume",
+                        "value": "20 to 25 per week",
+                        "context": "Goal set for sending personalized LinkedIn video messages (4 to 5 per day)."
+                    },
+                    {
+                        "metric": "Video reply rate",
+                        "value": "2 to 3 replies per week",
+                        "context": "Out of 20-25 video messages sent weekly."
+                    },
+                    {
+                        "metric": "Meeting conversion rate from videos",
+                        "value": "1 to 2 meetings per week",
+                        "context": "Booked directly from weekly video prospecting efforts."
+                    },
+                    {
+                        "metric": "Video duration threshold",
+                        "value": "Under 60 seconds",
+                        "context": "Optimal length to prevent prospects from abandoning the video due to time constraints."
+                    }
+                ],
+                "common_mistakes": [
+                    "Sending automated email blasts and yelling into the void with feature-focused messaging.",
+                    "Reading a full written script verbatim on video, making the delivery sound robotic and unnatural.",
+                    "Reaching out immediately with a pitch the exact moment a prospect accepts a LinkedIn connection request.",
+                    "Sending video links inside LinkedIn connection requests or messages instead of native video/direct text formatting, creating too much click friction.",
+                    "Focusing a prospecting video on product features instead of the prospect's day-to-day problems and pain points."
+                ]
+            }
+        },
+        {
+            "filename": "14 - Pipeline Power Hour Office Hours with Nat and Morgan J Ingram.md",
+            "source_type": "YouTube",
+            "title": "Pipeline Power Hour: Office Hours with Nat and Morgan J Ingram",
+            "published": "2026-04-09",
+            "url": "https://www.youtube.com/watch?v=3xGhDAWgTAA",
+            "processed": true,
+            "processed_at": "2026-08-06T01:05:02.628838",
+            "extracted": {
+                "summary": "This source is an open office hours conversation between Morgan J. Ingram and Anthony (Senior AE at LinkedIn) discussing B2B pipeline generation, prospecting strategies, system frameworks, and practical sales tactics. They cover modern outbound approaches, dealing with difficult prospects, testing messaging via sample sizes, multi-channel alignment, and avoiding AI-generated spam filters.",
+                "key_topics": [
+                    "Prospecting",
+                    "Cold Email",
+                    "Cold Calling",
+                    "Messaging",
+                    "Personalization",
+                    "Follow-up",
+                    "AI",
+                    "Productivity",
+                    "Time Management"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Use the five by five prospecting system: every day, pick five accounts to target and five people within each account to reach out to.",
+                        "category": "Prospecting",
+                        "why_it_works": "It creates a repeatable system that prevents analysis paralysis and ensures consistent daily execution instead of pushing tasks off to the next day.",
+                        "supporting_evidence": "Anthony notes that without a system and framework he can follow every day, he simply will not do the work."
+                    },
+                    {
+                        "recommendation": "Define your top five reasons for reaching out based on problems you can solve, and identify the top five places to find that information.",
+                        "category": "Research",
+                        "why_it_works": "It streamlines the research phase and removes guesswork on where to look for data.",
+                        "supporting_evidence": "Structured prospecting systems prevent wasted time trying to figure out what to do."
+                    },
+                    {
+                        "recommendation": "Do the opposite of what AI enables by performing unscalable things, such as taking time to understand the business, sending personalized videos, and visiting target offices in person.",
+                        "category": "Personalization",
+                        "why_it_works": "Buyers are inundated with AI-generated spam and have built mental filters; unscalable human touches break through the noise.",
+                        "supporting_evidence": "Anthony notes that the bar for outreach is low because most reps rely on mass blast AI emails."
+                    },
+                    {
+                        "recommendation": "Send 35-to-45-second one-take selfie-style videos via LinkedIn DMs to prospects after connecting.",
+                        "category": "Messaging",
+                        "why_it_works": "LinkedIn DMs have 100% deliverability, and seeing a human face breaks through the noise and makes prospects feel uniquely addressed.",
+                        "supporting_evidence": "Morgan points out that high-level leaders like the VP of Sales Solutions at LinkedIn receive zero videos, representing a massive opportunity to stand out."
+                    },
+                    {
+                        "recommendation": "Use multi-channel outreach in unison rather than isolated steps (e.g., calling the same day a prospect opens an email multiple times).",
+                        "category": "Follow-up",
+                        "why_it_works": "Channels reinforce each other and maintain momentum when buying signals are detected.",
+                        "supporting_evidence": "Multi-channel means using channels together to work for you rather than waiting arbitrary days between steps."
+                    },
+                    {
+                        "recommendation": "Edit follow-up subject lines to 'Did I lose you?' when a prospect goes dark.",
+                        "category": "Follow-up",
+                        "why_it_works": "It triggers a psychological response that encourages prospects to reply.",
+                        "supporting_evidence": "Morgan uses this method as a creative way to get an answer."
+                    },
+                    {
+                        "recommendation": "Test a new messaging approach or tactic at least 100 times as an individual before deciding whether to pivot.",
+                        "category": "Messaging",
+                        "why_it_works": "You need a proper sample size to evaluate performance because you will naturally struggle during the first few weeks of any new approach.",
+                        "supporting_evidence": "Trying a strategy a couple of times does not provide enough data to judge its effectiveness."
+                    },
+                    {
+                        "recommendation": "Gather message copy directly from your current customers by asking top account executives why recent buyers agreed to talk or purchased.",
+                        "category": "Messaging",
+                        "why_it_works": "Copy is found, not written; using real customer language ensures you sound like a peer addressing genuine problems.",
+                        "supporting_evidence": "Customers buy based on what product features enable them to do and the problems they solve."
+                    },
+                    {
+                        "recommendation": "Leave a voicemail on the first cold call if the prospect does not answer.",
+                        "category": "Cold Calling",
+                        "why_it_works": "It provides context for why you are calling and prevents frustrating the prospect with repeated unknown calls.",
+                        "supporting_evidence": "Anthony states that receiving multiple calls from an unknown number without a voicemail is a major pet peeve that causes irritation."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Five by Five Prospecting System",
+                        "purpose": "To create a repeatable daily outbound routine that eliminates analysis paralysis.",
+                        "steps": [
+                            "Select 5 target accounts daily (or scale based on segment/role).",
+                            "Identify 5 specific people within each target account using SalesNav.",
+                            "Define the top 5 reasons for reaching out based on problems you can solve.",
+                            "Identify the top 5 sources to find that account information (CRM, SalesNav, job posts, etc.)."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Individual test sample size",
+                        "value": "100",
+                        "context": "The minimum number of times an individual sales rep must test a specific outreach method (such as videos or emails) before evaluating if it works."
+                    },
+                    {
+                        "metric": "Team sample size",
+                        "value": "1,000",
+                        "context": "The collective sample size required across an organization to truly determine if a messaging strategy works org-wide."
+                    },
+                    {
+                        "metric": "Video duration",
+                        "value": "35 to 45 seconds",
+                        "context": "The recommended length for personalized LinkedIn video outreach."
+                    }
+                ],
+                "common_mistakes": [
+                    "Relying entirely on silver bullet email templates or scripts instead of systems and frameworks.",
+                    "Making sales outreach about your product and company features rather than the prospect's problems.",
+                    "Quitting a new outreach strategy too early (e.g., trying a tactic only 5 times and abandoning it).",
+                    "Calling prospects repeatedly without ever leaving a voicemail."
+                ]
+            }
+        },
+        {
+            "filename": "AMP Observation Outbound Framework.md",
+            "source_type": "LinkedIn",
+            "title": "AMP Observation Outbound Framework",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-06T01:05:08.481569",
+            "extracted": {
+                "summary": "Morgan J. Ingram analyzes 127 failed LinkedIn outreach attempts and introduces the AMP Observation Outbound Framework. The method teaches outbound sellers to stop using generic introductions and instead build messages using specific business observations, context, connected pain points, value propositions, and low-friction calls to action.",
+                "key_topics": [
+                    "Personalization",
+                    "Messaging",
+                    "Research",
+                    "Cold Email"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Start every outbound message with a specific business observation such as a product launch, new executive hire, company expansion, recent announcement, or hiring activity.",
+                        "category": "Research",
+                        "why_it_works": "It shows the prospect that you have actually researched them rather than sending generic compliments.",
+                        "supporting_evidence": "After analyzing 127 failed LinkedIn outreach attempts, the biggest problem was found to be a lack of meaningful observations that demonstrate understanding of the business."
+                    },
+                    {
+                        "recommendation": "Explain the business significance behind the observed event in the context step rather than simply mentioning it.",
+                        "category": "Messaging",
+                        "why_it_works": "It helps the prospect understand why the observation matters.",
+                        "supporting_evidence": "Observation-based outreach creates more conversations because it connects business signals to meaningful business problems."
+                    },
+                    {
+                        "recommendation": "Connect your observation to a likely business challenge the prospect is experiencing, such as new products requiring new messaging, rapid hiring creating onboarding challenges, or expansion increasing pipeline pressure.",
+                        "category": "Messaging",
+                        "why_it_works": "It demonstrates that you understand their current situation.",
+                        "supporting_evidence": "Successful outbound messaging helps prospects feel understood before attempting to sell."
+                    },
+                    {
+                        "recommendation": "Focus on outcomes instead of features when presenting your value proposition.",
+                        "category": "Messaging",
+                        "why_it_works": "It explains how your solution helps solve the specific problem you identified.",
+                        "supporting_evidence": "Show them you know them before you show them what you do."
+                    },
+                    {
+                        "recommendation": "End your outreach with a simple, low-friction next step or thoughtful question.",
+                        "category": "Messaging",
+                        "why_it_works": "It makes it easy for the prospect to continue the conversation.",
+                        "supporting_evidence": "Better outreach references recent business events, explains why it matters, connects it to a challenge, and asks a thoughtful question."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "AMP Observation Outbound Framework",
+                        "purpose": "To structure outbound messages using business signals, context, pain points, value propositions, and calls to action so prospects feel understood before you sell.",
+                        "steps": [
+                            "Observation",
+                            "Context",
+                            "Pain Point",
+                            "Value Proposition",
+                            "Call to Action"
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Failed LinkedIn outreach attempts analyzed",
+                        "value": "127",
+                        "context": "Analysis conducted by Morgan J. Ingram to determine why outreach fails."
+                    }
+                ],
+                "common_mistakes": [
+                    "Using generic introductions or compliments",
+                    "Relying on poor outreach that lacks relevant observations",
+                    "Using messages that provide no reason for the prospect to respond, such as mentioning synergies and asking to connect",
+                    "Focusing on features instead of outcomes"
+                ]
+            }
+        },
+        {
+            "filename": "Former Customer Champion Sales Navigator Strategy.md",
+            "source_type": "LinkedIn",
+            "title": "Former Customer Champion Sales Navigator Strategy",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-06T01:05:17.589342",
+            "extracted": {
+                "summary": "Morgan J. Ingram outlines an outbound sales strategy using LinkedIn Sales Navigator to target former customer champions who have moved to new companies. By filtering for individuals who previously worked at current customer accounts and recently joined target accounts, sales teams can generate warm outbound opportunities and qualified pipeline.",
+                "key_topics": [
+                    "Prospecting",
+                    "ICP",
+                    "Research",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Target former customer champions who have moved to new companies using LinkedIn Sales Navigator lead filters.",
+                        "category": "Prospecting",
+                        "why_it_works": "They already understand your product, trust its value, bring credibility, and may have fresh problems your solution can solve again.",
+                        "supporting_evidence": "Buyers already understand your product, trust its value, and may now have fresh problems that your solution can solve again."
+                    },
+                    {
+                        "recommendation": "Filter for past company accounts where you currently have customers and current company accounts matching your target accounts or ABM list.",
+                        "category": "Prospecting",
+                        "why_it_works": "This narrows the search to customer champions who have joined accounts you want to penetrate.",
+                        "supporting_evidence": "Identifies people who previously worked at organizations already using your solution and narrows the search to accounts you want to penetrate."
+                    },
+                    {
+                        "recommendation": "Set the tenure filter to less than 1 year in the current role.",
+                        "category": "Prospecting",
+                        "why_it_works": "It ensures the prospect has had enough time to understand new challenges while being early enough to influence purchasing decisions.",
+                        "supporting_evidence": "Ensures the prospect has had enough time to understand their new company's challenges while still being early enough to influence purchasing decisions."
+                    },
+                    {
+                        "recommendation": "Save your Sales Navigator search to continuously identify former customer champions entering target accounts automatically.",
+                        "category": "Productivity",
+                        "why_it_works": "It eliminates the need to manually research every company.",
+                        "supporting_evidence": "Sales teams can continuously identify former customer champions entering target accounts without manually researching every company."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Former Customer Champion Sales Navigator Strategy",
+                        "purpose": "To identify and target former customer champions who have moved to target accounts using Sales Navigator.",
+                        "steps": [
+                            "Open Sales Navigator and navigate to Lead Filters.",
+                            "Under Past Company, add companies where you currently have customers.",
+                            "Under Current Company, add target accounts, strategic prospects, or companies from your ABM list.",
+                            "Add the filter for less than 1 year in current role."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Tenure in current role",
+                        "value": "Less than 1 year",
+                        "context": "Filter used to ensure prospects understand new company challenges while able to influence purchasing."
+                    },
+                    {
+                        "metric": "Time to promotion",
+                        "value": "Within three months",
+                        "context": "An SDR applied this strategy and was promoted from a Performance Improvement Plan (PIP) to an Account Executive role."
+                    }
+                ],
+                "common_mistakes": [
+                    "Selling completely from scratch instead of restarting relationships with people who already know your value",
+                    "Manually researching every company instead of using saved searches in Sales Navigator"
+                ]
+            }
+        },
+        {
+            "filename": "LinkedIn Social Selling Framework.md",
+            "source_type": "LinkedIn",
+            "title": "LinkedIn Social Selling Framework",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-06T01:05:23.558448",
+            "extracted": {
+                "summary": "Morgan J. Ingram outlines a five-step social selling framework that helps SDRs build familiarity, trust, and conversations on LinkedIn before asking for a meeting, resulting in higher conversion and warmer sales conversations.",
+                "key_topics": [
+                    "Prospecting",
+                    "ICP",
+                    "Personalization",
+                    "Cold Outreach"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Identify high-probability prospects by looking for companies your competitors sell to, newly hired executives around 4 months into the role, previous champions or closed-lost evaluators, and people connected to meaningful business events.",
+                        "category": "Prospecting",
+                        "why_it_works": "It allows you to gather a unique observation before every interaction.",
+                        "supporting_evidence": "The objective is to gather a unique observation before every interaction."
+                    },
+                    {
+                        "recommendation": "Engage before connecting by leaving thoughtful 1-2 sentence comments with meaningful insights on prospects' posts, or commenting on posts they engage with if they rarely post themselves.",
+                        "category": "Personalization",
+                        "why_it_works": "It builds familiarity and makes you recognizable before sending outreach.",
+                        "supporting_evidence": "The goal is to become recognizable before sending outreach."
+                    },
+                    {
+                        "recommendation": "Send a blank connection request for higher acceptance rates. If not accepted, withdraw it, wait approximately three weeks, and send another request later while continuing to engage.",
+                        "category": "Prospecting",
+                        "why_it_works": "It maximizes accepted connections within your Ideal Customer Profile.",
+                        "supporting_evidence": "Blank connection requests yield higher acceptance rates."
+                    },
+                    {
+                        "recommendation": "Start conversations without pitching by using a relevant observation, personalizing the opening message, sending a short video or voice note, and asking a thoughtful question about business events like recent hires, product launches, team growth, or industry trends.",
+                        "category": "Messaging",
+                        "why_it_works": "It makes the conversation feel natural rather than scripted and lowers resistance.",
+                        "supporting_evidence": "The conversation should feel natural rather than scripted."
+                    },
+                    {
+                        "recommendation": "Move conversations to a call only once a genuine pain point emerges by sharing your booking link, offering three available meeting times, or asking for their preferred calendar availability.",
+                        "category": "Other",
+                        "why_it_works": "It keeps scheduling simple and frictionless after trust has been established.",
+                        "supporting_evidence": "Once a genuine pain point emerges, transition the conversation off LinkedIn."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "LinkedIn Social Selling Framework",
+                        "purpose": "To gradually build familiarity, trust, and conversations on LinkedIn before asking for a meeting.",
+                        "steps": [
+                            "Identify High-Probability Prospects",
+                            "Engage Before Connecting",
+                            "Connect",
+                            "Start Conversations",
+                            "Move to a Call"
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Meetings booked",
+                        "value": "17 meetings in one month",
+                        "context": "Achieved by an SDR using Morgan J. Ingram's social selling system."
+                    }
+                ],
+                "common_mistakes": [
+                    "Sending more connection requests or more DMs without a structured process",
+                    "Leaving generic praise in comments instead of meaningful insights",
+                    "Immediately pitching after connecting"
+                ]
+            }
+        },
+        {
+            "filename": "Personalized Video Prospecting Framework.md",
+            "source_type": "LinkedIn",
+            "title": "Personalized Video Prospecting Framework",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-06T01:05:29.702678",
+            "extracted": {
+                "summary": "Morgan J. Ingram outlines a personalized video prospecting framework for B2B sales. By recording five 45-second personalized videos daily, reps can cut through AI-generated email noise, build authenticity, and generate significant pipeline. The source details the math, personalization principles, and a structured video framework.",
+                "key_topics": [
+                    "Prospecting",
+                    "Personalization",
+                    "Messaging"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Record and send 5 personalized videos per day.",
+                        "category": "Prospecting",
+                        "why_it_works": "It demonstrates genuine effort and authenticity, helping reps stand out from hundreds of AI-generated emails.",
+                        "supporting_evidence": "A sales rep generated $450,000 in pipeline using this volume of outreach."
+                    },
+                    {
+                        "recommendation": "Keep personalized prospecting videos under 45 seconds.",
+                        "category": "Messaging",
+                        "why_it_works": "Short videos maintain prospect attention and allow for concise delivery of observations, insights, and CTAs.",
+                        "supporting_evidence": "The framework specifies including a specific observation, a relevant insight, a simple call-to-action, and a friendly delivery within this timeframe."
+                    },
+                    {
+                        "recommendation": "Reference meaningful and authentic observations about the prospect or company, such as product launches, recent announcements, career milestones, hiring activity, or city-specific observations.",
+                        "category": "Personalization",
+                        "why_it_works": "It immediately signals that a real human invested time in research and creates a stronger connection.",
+                        "supporting_evidence": "Authentic observations increase relevance compared to generic introductions or scripted pitches."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "The 45-Second Video Framework",
+                        "purpose": "To structure personalized prospecting videos for maximum engagement and relevance in under 45 seconds.",
+                        "steps": [
+                            "Include a specific observation about the prospect or company.",
+                            "Include a relevant insight connected to your solution.",
+                            "Include a simple call-to-action.",
+                            "Maintain a friendly, natural delivery."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Pipeline generated",
+                        "value": "$450,000",
+                        "context": "Generated by a single rep after implementing personalized LinkedIn videos."
+                    },
+                    {
+                        "metric": "Daily video volume",
+                        "value": "5 personalized videos per day",
+                        "context": "Required output per rep, taking approximately 45 minutes of work."
+                    },
+                    {
+                        "metric": "Monthly video volume per rep",
+                        "value": "Around 100 videos per month",
+                        "context": "The output of doing 5 videos per day."
+                    },
+                    {
+                        "metric": "Team monthly video volume",
+                        "value": "300 personalized videos",
+                        "context": "Total output for a team of three reps."
+                    },
+                    {
+                        "metric": "Meeting conversion rate",
+                        "value": "5%",
+                        "context": "Conservative conversion rate applied to team video volume."
+                    },
+                    {
+                        "metric": "Meetings booked",
+                        "value": "15 meetings",
+                        "context": "Result of a 5% conversion rate on 300 team videos."
+                    },
+                    {
+                        "metric": "Average deal size",
+                        "value": "$30,000",
+                        "context": "Used in the pipeline calculation for the 3-rep team example."
+                    }
+                ],
+                "common_mistakes": [
+                    "Dismissing personalized videos as unscalable",
+                    "Using generic introductions or scripted pitches",
+                    "Prioritizing high production quality over relevance and authenticity"
+                ]
+            }
+        },
+        {
+            "filename": "Recovering Burned Accounts Framework.md",
+            "source_type": "LinkedIn",
+            "title": "Recovering Burned Accounts Framework",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-06T01:05:35.247139",
+            "extracted": {
+                "summary": "Morgan J. Ingram outlines a framework for recovering over-contacted and burned sales territories. Instead of repeating failed outreach to resistant prospects, reps should target newly hired or promoted stakeholders, leverage internal connections for warm introductions using LinkedIn Sales Navigator, and lead with value-driven educational content without a call to action to rebuild trust.",
+                "key_topics": [
+                    "Prospecting",
+                    "Personalization",
+                    "Research"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Target newly hired executives, recently promoted managers, new department leaders, and fresh decision-makers instead of repeatedly contacting the same resistant people.",
+                        "category": "Prospecting",
+                        "why_it_works": "Fresh decision-makers have not experienced previous outbound outreach.",
+                        "supporting_evidence": "Avoid repeatedly contacting the same people who respond with statements like 'You guys have been calling me for six years.'"
+                    },
+                    {
+                        "recommendation": "Use LinkedIn Sales Navigator's Connections Of filter to identify existing customers, internal executives, board members, or mutual connections.",
+                        "category": "Research",
+                        "why_it_works": "Warm introductions dramatically outperform another cold outbound attempt and borrowing trust reduces resistance.",
+                        "supporting_evidence": "Aim for introductions like 'Sarah suggested we connect' rather than asking for a meeting."
+                    },
+                    {
+                        "recommendation": "Lead with value such as interactive product demos, educational resources, helpful content, and no-pressure insights with no CTA.",
+                        "category": "Messaging",
+                        "why_it_works": "Educational content comes from a voice that isn't yours, can be consumed on their schedule, helps prospects build an internal business case without sales pressure, and shifts conversations from skepticism toward curiosity.",
+                        "supporting_evidence": "Give value first, knock second."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Recovering Burned Accounts Framework",
+                        "purpose": "To recover over-contacted territories and rebuild trust from scratch by creating new paths into the account instead of repairing damaged relationships.",
+                        "steps": [
+                            "Find new stakeholders such as newly hired executives or recently promoted managers.",
+                            "Borrow trust through internal connections using LinkedIn Sales Navigator's Connections Of filter.",
+                            "Enable before you sell by leading with value or educational resources with no CTA."
+                        ]
+                    }
+                ],
+                "metrics": [],
+                "common_mistakes": [
+                    "Continuing to contact prospects who have already repeatedly rejected previous outreach or stated they do not want to talk.",
+                    "Trying to repair exact relationships that were damaged by previous spray and pray outbound.",
+                    "Including a call to action when initially sharing educational value or resources."
+                ]
+            }
+        },
+        {
+            "filename": "Executive Transition Window for C-Suite Prospecting.md",
+            "source_type": "LinkedIn",
+            "title": "Executive Transition Window for C-Suite Prospecting",
+            "published": "",
+            "url": "",
+            "processed": true,
+            "processed_at": "2026-08-06T01:12:46.212109",
+            "extracted": {
+                "summary": "Morgan J. Ingram outlines a B2B outbound prospecting strategy targeting C-suite executives during their 4-10 month transition window at a new company. By utilizing LinkedIn Sales Navigator, connection requests, and observation-based outreach tied to business signals, sales teams can book executive meetings and generate qualified pipeline.",
+                "key_topics": [
+                    "Prospecting",
+                    "ICP",
+                    "Personalization",
+                    "Research",
+                    "Cold Email"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Identify new executives using Sales Navigator by filtering for leaders at the VP level and above who have been at the company for less than one year.",
+                        "category": "Prospecting",
+                        "why_it_works": "It targets leaders who are established enough to understand internal challenges but still motivated to make meaningful changes.",
+                        "supporting_evidence": "Used Sales Navigator filters for less than one year at company and VP level and above."
+                    },
+                    {
+                        "recommendation": "Target executives who have been in their role for approximately 4 to 10 months rather than reaching out immediately.",
+                        "category": "Prospecting",
+                        "why_it_works": "During this window, executives typically have a better understanding of internal challenges, the authority to drive change, and greater urgency to improve results.",
+                        "supporting_evidence": "Referred to as the Executive Transition Window."
+                    },
+                    {
+                        "recommendation": "Save the Sales Navigator search so new matching prospects appear automatically every day.",
+                        "category": "Productivity",
+                        "why_it_works": "It creates a repeatable pipeline instead of requiring manual searches.",
+                        "supporting_evidence": "Automates prospect discovery through saved searches."
+                    },
+                    {
+                        "recommendation": "Send a blank LinkedIn connection request before initiating outreach.",
+                        "category": "Personalization",
+                        "why_it_works": "Simple connection requests often achieve higher acceptance rates than heavily personalized ones.",
+                        "supporting_evidence": "Simple connection requests often achieve higher acceptance rates than heavily personalized ones according to Morgan."
+                    },
+                    {
+                        "recommendation": "Research recent company developments such as product launches, executive hires, office expansions, company announcements, and organizational changes after connecting.",
+                        "category": "Research",
+                        "why_it_works": "It provides observable business events to base personalized outreach on rather than generic compliments.",
+                        "supporting_evidence": "Use these observations to create personalized outreach."
+                    },
+                    {
+                        "recommendation": "Reach out using a personalized video under 40-50 seconds, a voice note, or a written message focusing on a meaningful business observation.",
+                        "category": "Messaging",
+                        "why_it_works": "Observation-driven outreach helps break through the noise and generate executive conversations.",
+                        "supporting_evidence": "One AE team booked 5 C-suite meetings in 7 days and generated approximately $200,000 in qualified sales pipeline."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Executive Transition Framework",
+                        "purpose": "To book C-suite meetings and generate qualified sales pipeline by targeting executives during their company transition.",
+                        "steps": [
+                            "Find New Executives using Sales Navigator by filtering for leaders at the VP level and above with less than one year at the company.",
+                            "Target the Right Timing by focusing on executives in their role for approximately 4-10 months.",
+                            "Build a Saved Search in Sales Navigator to automatically surface new prospects daily.",
+                            "Connect First by sending a blank LinkedIn connection request.",
+                            "Personalize Using Business Signals by researching recent company developments like product launches, executive hires, office expansions, company announcements, and organizational changes.",
+                            "Deliver Observation-Based Outreach via a personalized video under 40-50 seconds, a voice note, or a written message focused on a meaningful business observation."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "C-suite meetings booked",
+                        "value": "5 meetings",
+                        "context": "Booked by one AE team in 7 days using the framework."
+                    },
+                    {
+                        "metric": "Qualified sales pipeline generated",
+                        "value": "$200,000",
+                        "context": "Generated by one AE team using the framework."
+                    },
+                    {
+                        "metric": "Personalized video duration",
+                        "value": "Under 40-50 seconds",
+                        "context": "Recommended length for video outreach delivered to executives."
+                    }
+                ],
+                "common_mistakes": [
+                    "Reaching out immediately after an executive joins a company instead of waiting for the 4-10 month transition window.",
+                    "Using heavily personalized connection requests instead of simple connection requests.",
+                    "Using generic personalization instead of personalization based on observable business events."
+                ]
+            }
+        },
+        {
+            "filename": "03 - The 5C Social Selling System That Fixes Broken Outbound.md",
+            "source_type": "YouTube",
+            "title": "The 5C Social Selling System That Fixes Broken Outbound",
+            "published": "2026-04-16",
+            "url": "https://www.youtube.com/watch?v=-1GgA8LW4ks",
+            "processed": true,
+            "processed_at": "2026-08-06T01:14:32.509543",
+            "extracted": {
+                "summary": "Morgan J Ingram explains the AMP 5C Social Selling System designed to fix broken B2B outbound sales in the age of AI. Rather than relying on high-volume automated tactics or grinding harder with random activities, sales teams should use a structured social selling framework based on clarity, connection, conversation, comments, and content to humanize their outreach, earn buyer attention, and improve performance across all outbound channels like email and cold calling.",
+                "key_topics": [
+                    "Prospecting",
+                    "ICP",
+                    "Messaging",
+                    "Personalization",
+                    "Cold Email",
+                    "Cold Calling",
+                    "AI",
+                    "Productivity"
+                ],
+                "actionable_recommendations": [
+                    {
+                        "recommendation": "Walk your sales team through the exact industry background, product value, and specific reasons why target personas care about your solution during onboarding before teaching them how to make calls or write emails.",
+                        "category": "ICP",
+                        "why_it_works": "It gives reps the clarity needed to articulate value and understand who they are targeting and why, rather than operating with a blank stare or making random touches.",
+                        "supporting_evidence": "When onboarding SDR teams, breaking down the industry and persona motivations ensures reps understand why they are talking to these people and have clarity."
+                    },
+                    {
+                        "recommendation": "Use specific LinkedIn Sales Navigator filters including less than 1 year at the company (specifically targeting a sweet spot of 4 to 10 months), buyer personas who have posted on LinkedIn in the last 30 days, and buyers who used to work at a current customer company.",
+                        "category": "Prospecting",
+                        "why_it_works": "It leverages intentional intent signals and targets people who are typically looking to make change or are active on the platform, leading to higher response rates.",
+                        "supporting_evidence": "Clients booking five to six extra meetings per month by leveraging these three Sales Navigator filters."
+                    },
+                    {
+                        "recommendation": "Remove job titles like 'SDR at Company X' from LinkedIn profile headlines and replace them with clear headlines that talk about buyer outcomes and speak to buyer pain points.",
+                        "category": "Personalization",
+                        "why_it_works": "Buyers do not wake up looking to talk to an SDR, and LinkedIn profiles act as a first impression where 67% of people view the profile before taking a meeting.",
+                        "supporting_evidence": "According to LinkedIn, 67% of people view your profile before they decide to take a meeting with you."
+                    },
+                    {
+                        "recommendation": "Send blank LinkedIn connection requests and aim to send at least 25 to 30 requests per day.",
+                        "category": "Prospecting",
+                        "why_it_works": "Blank connection requests increase acceptance rates, allowing reps to build mutual connections and network reach over time.",
+                        "supporting_evidence": "Blank connection requests increase acceptance rates, and building mutual connections creates the weather effect."
+                    },
+                    {
+                        "recommendation": "Structure outreach conversations around three specific approaches: inviting prospects to an event or webinar, giving them an asset or assessment, or making an observation about their company, persona, or post to request a meeting.",
+                        "category": "Messaging",
+                        "why_it_works": "It gives reps a concrete framework instead of relying on empty phrases like 'pick your brain,' making them sound like humans that people want to talk to.",
+                        "supporting_evidence": "Giving B reps a good framework helps them become A reps, whereas unstructured outreach like asking to 'pick your brain' creates noise that buyers tune out."
+                    },
+                    {
+                        "recommendation": "Spend 15 to 20 minutes a day leaving comments on 5 to 10 posts made by people in your ideal customer profile.",
+                        "category": "Follow-up",
+                        "why_it_works": "It notifies the target person and their network that you exist, warming up LinkedIn DMs, cold calls, and cold emails without costing anything.",
+                        "supporting_evidence": "Doing this compounds over time, resulting in 200 comments a month that increase response rates and warm up other channels."
+                    },
+                    {
+                        "recommendation": "Act as a curator rather than a creator by finding validated blog posts or white papers from your company or others, and posting them weekly or bi-weekly with your own perspective while tagging the author.",
+                        "category": "Personalization",
+                        "why_it_works": "It turns the sales team into mini demand gen engines without requiring them to act full-time influencers or overcomplicate content creation.",
+                        "supporting_evidence": "Doing this once a week yields 52 posts a year, which helps sales reps stand out and elevates all other outbound channels."
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "AMP 5C Social Selling System",
+                        "purpose": "To fix broken outbound sales, earn buyer attention, and make cold calls, emails, and the overall outbound motion work better through systematic execution.",
+                        "steps": [
+                            "Clarity: Define exact buyer personas and use Sales Navigator filters (less than 1 year at company, active posters in last 30 days, former employees of customers) to know who to target and why.",
+                            "Connect: Transform rep LinkedIn profiles from resumes into demand engines by using outcome-focused headlines and sending blank connection requests.",
+                            "Conversation: Start conversations using structured frameworks such as inviting to an event, offering an asset or assessment, or making an observation.",
+                            "Comment: Spend 15 to 20 minutes daily commenting on 5 to 10 ICP posts to provide air cover and warm up other channels.",
+                            "Content: Act as a curator by sharing existing white papers or blog posts with your own perspective once or twice a week."
+                        ]
+                    }
+                ],
+                "metrics": [
+                    {
+                        "metric": "Extra meetings booked per month",
+                        "value": "5 to 6",
+                        "context": "Achieved by leveraging three specific Sales Navigator filters."
+                    },
+                    {
+                        "metric": "Profile view percentage before meeting decision",
+                        "value": "67%",
+                        "context": "According to LinkedIn, 67% of people view your profile before they decide to take a meeting with you."
+                    },
+                    {
+                        "metric": "Daily commenting time",
+                        "value": "15 to 20 minutes",
+                        "context": "Time spent picking 5 to 10 ICP profiles and leaving comments on their posts."
+                    },
+                    {
+                        "metric": "Monthly comment volume",
+                        "value": "200 comments",
+                        "context": "Total comments left over a month when dedicating 15-20 minutes daily."
+                    },
+                    {
+                        "metric": "Post-implementation channel split",
+                        "value": "40% LinkedIn, 40% cold calling, 20% email",
+                        "context": "HR space client channel distribution after implementing social selling, compared to previous state where 90% of meetings came from email."
+                    }
+                ],
+                "common_mistakes": [
+                    "Believing outbound issues can be fixed purely by increasing activity volume, making more dials, sending more emails, buying more tools, or hiring more reps.",
+                    "Blaming sales reps for poor performance before examining and fixing the underlying system first.",
+                    "Sending templated, lazy AI-automated emails and LinkedIn messages that bombard and insult buyers.",
+                    "Approaching LinkedIn with no research, connecting and immediately pitching.",
+                    "Using LinkedIn profile headlines that just state the rep's job title like 'SDR at Company X'.",
+                    "Sending connection requests that include generic pitch messages instead of keeping them blank.",
+                    "Using weak conversation openers like 'I'd love to pick your brain' or mentioning 'synergies'."
+                ]
+            }
+        }
+    ]
+}
