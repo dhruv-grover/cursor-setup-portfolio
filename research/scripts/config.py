@@ -35,8 +35,8 @@ SYNTHESIZE_PROMPT = PROMPTS_DIR / "synthesize_prompt.txt"
 # Master synthesis prompt
 MASTER_PLAYBOOK_PROMPT = PROMPTS_DIR / "master_playbook_prompt.txt"
 
-# Final output
-MASTER_PLAYBOOK = ROOT_DIR / "B2B_SaaS_Cold_Outreach_Playbook.md"
+# AI-generated playbook (used as the basis for editorial refinement)
+MASTER_PLAYBOOK = RESEARCH_DIR / "ai_generated_playbook.md"
 
 # ==========================================================
 # GEMINI SETTINGS
